@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-11-29T00:54:59Z",
+  "updated": "2026-11-29T01:19:41Z",
   "entries": [
     {
       "updated": "2026-11-08T05:00:16Z",
@@ -6950,23 +6950,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-11-27T14:52:20Z",
-      "urls": [
-        {
-          "sign": "20e4ae5865150ac991d2eea270b3c1f357a39f7314212f09b25dffbd7a44cae8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SKP:n varapuheenjohtaja haastateltu Kiinan valtionmediassa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-11-27T15:05:22Z",
       "urls": [
         {
@@ -7202,23 +7185,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-11-27T15:00:43Z",
-      "urls": [
-        {
-          "sign": "ba1d33d9de823bc61113524cfc149766757372a770695cad32cd85b39ab38fb3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kärppien ja Jokerien kannattajaryhmät protestoivat Liigan uusia tifosääntöjä sananvapauden nimissä",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-11-27T17:27:00+02:00",
@@ -13481,6 +13447,38 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-11-29T01:19:41Z",
+      "urls": [
+        {
+          "sign": "65256380beee3b6dbde55117d95ba90adf88b0e26b92cdba49f72e81e039779d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump syyttää hallintoaan ennen välivaaleja julkaistujen talouslukujen vääristelystä ja vaatii selvitystä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-11-29T01:12:57Z",
+      "urls": [
+        {
+          "sign": "8ed03b93b61ff9eaf5ff7ebb38ff4c0d89078cdab15179d30053ce5b3ec356a1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hybridiauto syttyi tuleen yöllä Helsinki–Lahti-moottoritiellä – kukaan ei loukkaantunut, liikenne häiriintyi tunneiksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
