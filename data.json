@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-11-29T01:19:41Z",
+  "updated": "2026-11-29T04:05:00+02:00",
   "entries": [
     {
       "updated": "2026-11-08T05:00:16Z",
@@ -329,7 +329,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-11-28T23:27:01Z",
+      "updated": "2026-11-29T01:33:58Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -338,7 +338,7 @@
           ]
         }
       ],
-      "title": "WP: Iran käytti SpaceX:n Starlink-satelliitteja iskuissa Yhdysvaltain joukkoja vastaan – IL seuraa",
+      "title": "Washington Post: Iran käytti Starlink-satelliitteja iskuissaan Yhdysvaltain joukkoja vastaan – IL seuraa Lähi-idän tilannetta",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -1036,23 +1036,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-11-26T07:00:00+02:00",
-      "urls": [
-        {
-          "sign": "04c2f06326dbe625eaf8fb00738c66d34e41af76ff63a7257244c0f60ccd7604",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-11-26T05:01:19Z",
@@ -13479,6 +13462,21 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-11-29T04:05:00+02:00",
+      "urls": [
+        {
+          "sign": "974d45d365285992f85ea0af442213eaea8241603daa4e3c5eec8ec997ad083c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Metan Muse-tekoälyavustaja sekoittaa ravintoloiden pöytävarauksia Britanniassa ja Yhdysvalloissa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
