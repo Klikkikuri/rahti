@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-11-30T00:58:20Z",
+  "updated": "2026-11-30T01:58:32Z",
   "entries": [
     {
       "updated": "2026-11-09T09:07:13Z",
@@ -1432,23 +1432,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-11-26T17:45:00+02:00",
-      "urls": [
-        {
-          "sign": "d8a112324a3ced329ce9db959ebaf9f7bbcad2e6302b37ab954a77b10c8a236a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-11-26T16:36:59Z",
@@ -7609,21 +7592,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-11-28T12:59:01Z",
-      "urls": [
-        {
-          "sign": "791b09a597c493d9ecbeb17f5a147aedec407bad74f9a6eb6678416ffb66c58f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "DNA-testi paljasti australialaisten serkusten olevan sisarpuolia – taustalla äidin epäilty suhde siskonsa mieheen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-11-28T15:19:22Z",
       "urls": [
         {
@@ -13448,6 +13416,36 @@
         }
       ],
       "title": "HS: Levain-leipomoravintolan entiset työntekijät kertovat työolojen epäkohdista – toimitusjohtaja kiistää monet väitteet",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-11-30T03:39:00+02:00",
+      "urls": [
+        {
+          "sign": "236fb372e26491705278fecb9576b23c97ce627cdaf2c50dffd01bc7891dad67",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ranska kaivoi entisen ministerin Robert Boulinin ruumiin haudasta – kuolemaa tutkitaan uudelleen 47 vuoden jälkeen",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-11-30T01:58:32Z",
+      "urls": [
+        {
+          "sign": "ad9dbd14d664604fe643bceef5cea007e55d5d96ebf29456137b0d7a8734f421",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iranin sota jakaa republikaanit vaalitappion jälkeen – Bannon kuvaa puoluetta ”sisällissodaksi”",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
