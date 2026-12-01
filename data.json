@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-01T01:06:17Z",
+  "updated": "2026-12-01T04:45:00+02:00",
   "entries": [
     {
       "updated": "2026-11-10T11:38:55Z",
@@ -1009,23 +1009,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-11-27T15:50:00+02:00",
-      "urls": [
-        {
-          "sign": "845ce16b6764d9ade43e9718ca189289eb648b41795cd3f6eec4189ab1f33e31",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-11-27T13:51:30Z",
@@ -13408,6 +13391,23 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-01T04:45:00+02:00",
+      "urls": [
+        {
+          "sign": "9e66d4469bc9bad52a8577a9cd14ea1ff25c0551abf8fd58f53a0279de8b2200",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Anthropic: julkaisemattomat tekoälymallit löysivät teoreettisen haavoittuvuuden kvanttitietokoneita kestävästä salauksesta – käytännön uhkaa nykyisille järjestelmille ei ole",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
