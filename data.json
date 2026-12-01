@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-01T00:11:41Z",
+  "updated": "2026-12-01T01:06:17Z",
   "entries": [
     {
       "updated": "2026-11-10T11:38:55Z",
@@ -6279,21 +6279,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-11-29T15:45:54Z",
-      "urls": [
-        {
-          "sign": "9c5f3742165ca3275ca8ea7ceca2f5e617cf840f4c9c6c68c139859c80635503",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lupa- ja valvontavirasto: Teuvan–Karijoen tuulivoimapuistolla olisi suuria kielteisiä vaikutuksia elinoloihin ja linnustoon",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-11-29T18:00:00+02:00",
@@ -13235,7 +13220,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-01T00:58:00+02:00",
+      "updated": "2026-12-01T02:22:00+02:00",
       "urls": [
         {
           "sign": "9a8521222c809458f63438c430e50a0929787e2af73a13446abd571f678d3aa3",
@@ -13244,8 +13229,8 @@
           ]
         }
       ],
-      "title": "Yhdysvalloissa liittovaltion piirituomari lykkäsi Fort Hoodin hyökkäyksestä tuomitun Nidal Hasanin ampumalla toteutettavaa teloitusta",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Yhdysvalloissa liittovaltion piirituomari lykkäsi Fort Hoodin hyökkäyksestä tuomitun Nidal Hasanin teloitusta",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -13408,6 +13393,21 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-01T01:06:17Z",
+      "urls": [
+        {
+          "sign": "c6a0ac38c882617528112edb24d28cf6848bdc25b1c97389515bc46d2a1aa8df",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain sisäisen turvallisuuden ministeriö: Viisuminsa ylittänyt suomalainen Sanna Ordonez pysyy säilössä karkotusmenettelyn ajan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
