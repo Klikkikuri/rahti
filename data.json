@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-01T04:45:00+02:00",
+  "updated": "2026-12-01T03:25:11Z",
   "entries": [
     {
       "updated": "2026-11-10T11:38:55Z",
@@ -823,21 +823,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-11-27T11:57:42Z",
-      "urls": [
-        {
-          "sign": "8ee3465460573c9b51d37727ae6c7356cfd61a3c901da4ca1351a375f0ec4069",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pääministeri Orpo suuttui EU-huippukokouksessa budjettikiistasta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-11-27T12:03:00Z",
       "urls": [
         {
@@ -928,21 +913,6 @@
       ],
       "title": "Poliisi tutkii laserosoitin-tapauksia Espoossa ja Kirkkonummessa",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-11-27T12:01:05Z",
-      "urls": [
-        {
-          "sign": "859657ed5604e65ce8c668b743fc538b18a9da8d5f00a32eff3129e4ca204287",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Belgian viranomaiset määräsi Googlen keskeyttämään datakeskuksen rakentamisen rakennusluvattomuuden vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
     },
@@ -1225,21 +1195,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-11-27T14:18:22Z",
-      "urls": [
-        {
-          "sign": "9f6e16160e6366701e17e314e397e66fc6539a746fa339c7c3fbfb40ef975365",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Norjalainen halpalentoyhtiö Norse Atlantic Airways hakee konkurssia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-11-27T14:10:57Z",
@@ -6023,23 +5978,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-11-29T15:50:03Z",
-      "urls": [
-        {
-          "sign": "e889df2a2f6448b0cd09b8661c230d8ff208b90528dc7757035ebc6fa4621b59",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Klæbo ja muut Norjan hiihtotähdet saivat Rukalla punaiset kortit – ne olivat joulukortteja",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-11-29T17:57:00+02:00",
@@ -13408,6 +13346,71 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-01T02:57:24Z",
+      "urls": [
+        {
+          "sign": "14719cf10cfdb667560f0832879bfb39914250fde13188fee36662a6b6be409c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kanada havaitsi verkoissaan ilmeisesti tekoälyavusteista hakkerointia – saattaa sulkea osan julkisista verkkosivuista ja -palveluista tietoturvapäivitysten ajaksi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-01T03:01:43Z",
+      "urls": [
+        {
+          "sign": "fc9a6bfeb385f4092f1689ff95c434a95e2fba20c46c28de1c100eb1d49449e6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mika Aaltola arvostelee uutuuskirjassaan Tarja Halosen Venäjä-linjan puolustuspuheita",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-01T03:25:11Z",
+      "urls": [
+        {
+          "sign": "e99a170c175354680d3f2b9cdb6e154bb4de014b4b639a6cdbab2bf79d8ba1f3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Presidentti Stubb isännöi veteraanien ja lottien itsenäisyyspäivän juhlaa Presidentinlinnassa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-01T03:15:17Z",
+      "urls": [
+        {
+          "sign": "19ed2eaadef6d4cb4b8b887ad4d99dedc30df861f6aadd637f876d53d4633049",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sadealue tuo vesisateet etelä- ja Keski-Suomeen, keskiviikkona jopa seitsemän astetta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
