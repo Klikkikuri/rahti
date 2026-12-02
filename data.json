@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-02T01:24:55Z",
+  "updated": "2026-12-02T04:00:00+02:00",
   "entries": [
     {
       "updated": "2026-11-11T11:39:58Z",
@@ -697,23 +697,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-11-28T19:11:00+02:00",
-      "urls": [
-        {
-          "sign": "50c68103dd5a1d065c1cf6d5d3b3e9f4f1db527891c83954e53252e89dce18c0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-11-29T09:02:00+02:00",
@@ -13375,6 +13358,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-02T04:00:00+02:00",
+      "urls": [
+        {
+          "sign": "8d2370bbdc2b945bd61c978931d724155afb3a9a3fe5502f93a5e5ea6696b2bc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain edustajainhuone hyväksyi lakiehdotuksen, joka voi pakottaa oikeusministeriön julkaisemaan lisää Epstein-asiakirjoja",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
