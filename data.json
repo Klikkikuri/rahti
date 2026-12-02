@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-02T05:03:00+02:00",
+  "updated": "2026-12-02T03:35:29Z",
   "entries": [
     {
       "updated": "2026-11-11T11:39:58Z",
@@ -1175,21 +1175,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-11-29T09:24:09Z",
-      "urls": [
-        {
-          "sign": "d52f6c0fb571250d6f695b8b2fab54bb3a395bd08119152e84b8756b67812cff",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "F1-valokuvaaja Kym Illman: Qatarin GP:n lehdistötilaisuuteen saapui ennätyksellisen vähän toimittajia",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-11-29T12:00:00+02:00",
       "urls": [
         {
@@ -1205,21 +1190,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-11-29T09:03:57Z",
-      "urls": [
-        {
-          "sign": "f0e2747b4421e7aed56c6836d57aad040987629f47fb90a392f37e0b9394240f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jyväskylän yliopisto siirtää turvallisuus ja strateginen analyysi -maisteriohjelman valintakokeen paperille tekoälyvilpin torjumiseksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-11-29T13:00:00+02:00",
@@ -5870,21 +5840,6 @@
       ],
       "title": "Irlantilaisen vaikuttajan pizzahintakohu toi Rovaniemen Kotipizzaan tilauksia ympäri maailmaa – pizzat lahjoitetaan hyväntekeväisyyteen",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-11-30T17:20:17Z",
-      "urls": [
-        {
-          "sign": "108c6b0f084c5d8838c656bf98f5baca4465212fdbfd4b806783ba32b2987b78",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kirpputoriharrastajat listaavat kuusi ajankohtaista trendiä – tiikkihuonekalut pitävät pintansa",
-      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -13371,6 +13326,54 @@
       "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-02T03:23:33Z",
+      "urls": [
+        {
+          "sign": "cb44d3a056eb38c1303479e905c3015d5cd370a7188bf69706b70f864bd43f51",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain kongressi kuuli Nvidian toimitusjohtajaa Jensen Huangia yli kymmenen tuntia – lainsäätäjät pitävät häntä naiivina",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-02T03:35:29Z",
+      "urls": [
+        {
+          "sign": "ff5f2a9421d7f40fffc5c038292c226dfacd96efa0ce81d355bd34b34a379c69",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "The Joulukalenteri palasi välivuoden jälkeen ohjelmistoon – katsojat ottivat sen Subilla ja Katsomossa vastaan ristiriitaisin tuntein",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-02T03:30:35Z",
+      "urls": [
+        {
+          "sign": "12d24c64a05d5c2a1369d0c6ab45dcede68e87a9976e475765a015f3c81ddd1b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yle selvitti: Keski-Suomen hyvinvointialue lakkautti Väinö Tuomijärven vammaiskyydit, Pohjois-Pohjanmaan hyvinvointialue vähensi Janne Oikarisen vammaiskyytejä – vammaispalveluiden valitukset kasvavat",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
