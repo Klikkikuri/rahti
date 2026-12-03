@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-03T01:25:45Z",
+  "updated": "2026-12-03T02:40:36Z",
   "entries": [
     {
       "updated": "2026-11-12T06:22:59Z",
@@ -5944,21 +5944,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-01T18:33:53Z",
-      "urls": [
-        {
-          "sign": "9d81079c7d4ff60c383159cd34da5a88933e079645120a3f10e465fe0ff2e69c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mika Aaltola: Putinin kaatuminen olisi Suomelle paras lopputulos sodassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-01T19:48:45Z",
@@ -13370,6 +13355,23 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-03T02:40:36Z",
+      "urls": [
+        {
+          "sign": "e3bcbb8cefb53d7e63b0269996101cc4de250d8c6d142a9df190c75744cc049f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Brookings Institution arvioi Yhdysvaltain väkiluvun laskevan ensimmäistä kertaa 108 vuoteen – syynä Trumpin maahanmuuttopolitiikka",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
