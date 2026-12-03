@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-03T00:29:23Z",
+  "updated": "2026-12-03T01:25:45Z",
   "entries": [
     {
       "updated": "2026-11-12T06:22:59Z",
@@ -1879,21 +1879,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-11-30T16:26:10Z",
-      "urls": [
-        {
-          "sign": "583410e7b7381c8b30a5d20d327f4c5c2c42fe8cdd5cd380e6eaddf4e5660833",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kotkan kaupunginvaltuusto valitsi Janne Antikaisen uudeksi kaupunginjohtajaksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-11-30T16:27:55Z",
@@ -13369,6 +13354,21 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-03T01:25:45Z",
+      "urls": [
+        {
+          "sign": "49c5f817e3b1d658a71e4b42c6ba946fe0f2b4c909c2ec3a651a13d365c44704",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Valiokunnan puheenjohtaja Mast: Nvidian Teterin lausunnot poikkesivat Jensen Huangin kertomasta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Yle Uutiset"
     }
   ]
