@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-03T00:01:15Z",
+  "updated": "2026-12-03T00:29:23Z",
   "entries": [
     {
       "updated": "2026-11-12T06:22:59Z",
@@ -1362,21 +1362,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-11-30T16:16:17Z",
-      "urls": [
-        {
-          "sign": "a3b7e2aa66b5232a546f9a6daa3978d9f39d04b55e7b90e713743ca77e169563",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Saksan poliisi sulki maanantaina Trierin joulumarkkinat väliaikaisesti mahdollisen turvallisuusuhan vuoksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-11-30T15:59:00+02:00",
@@ -13368,6 +13353,23 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-03T00:29:23Z",
+      "urls": [
+        {
+          "sign": "c50a5d94fb61797eb0df0304ec6b375dd9a04f2172637547ae0206dd1d4d46bd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain senaatin pankkivaliokunta kuulee torstaina Nvidian toimitusjohtajaa Jensen Huangia Kiina-epäilyjen vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
