@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-04T04:00:13Z",
+  "updated": "2026-12-04T04:26:38Z",
   "entries": [
     {
       "updated": "2026-12-03T12:10:23Z",
@@ -840,21 +840,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-01T13:21:00+02:00",
-      "urls": [
-        {
-          "sign": "299e0b483b5b68cfe885331d030842db1f60564f75a82a22cc82e4149f3cbeef",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SVT: Ruotsalaisen ammattilukion opiskelijat pelaavat GTA VI:ta ruotsin tunnilla ja analysoivat väkivaltapelien vaikutuksia esseessä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-01T14:15:00+02:00",
@@ -5306,21 +5291,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T18:46:49Z",
-      "urls": [
-        {
-          "sign": "2c28ebecbf90eee0225f6cfbb67f3bf8c485c2ffac1b06bdc4cd573cfdb312d0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Orpo pyysi podcastissa Sami Sykköä kokoomuksen ehdokkaaksi eduskuntavaaleihin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-02T20:29:00+02:00",
@@ -12865,7 +12835,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-03T22:14:27Z",
+      "updated": "2026-12-04T04:26:38Z",
       "urls": [
         {
           "sign": "45e3bacb721ea709e546913a415407c344380d1238ff727fe65057a49b6da97f",
@@ -12874,9 +12844,11 @@
           ]
         }
       ],
-      "title": "Karfin perhe löytyi Norjan Akershusista – äiti vastustaa luovuttamista Suomeen",
+      "title": "VG: Karfin perhe löytyi Akershusista – vanhemmat otettiin kiinni, lapset huostaan",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -13433,6 +13405,53 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T04:09:11Z",
+      "urls": [
+        {
+          "sign": "bbb2ca2bf863ac84239b2c16a35160a335728f2f02bc4bbb912519b3f653aba4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Selviytyjät Suomen uusi jakso siirtyy perjantaille itsenäisyyspäivän takia – Vain elämää tunnin myöhemmin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T04:00:53Z",
+      "urls": [
+        {
+          "sign": "03e2a2016f3f96e4f9fba7b2483a2368cd6498c65227b613adb45735beb5cd30",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Galaxie julkaisi kappaleen Galaxien avaruusjoulu ÄKS:n Joulumanteli-kalenteriin – ideoinnissa käytettiin tekoälyä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-04T06:00:00+02:00",
+      "urls": [
+        {
+          "sign": "84e31560b0a072f656256c5b9f121e937a9a3c79fc045bb3496fef9a071800b7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
