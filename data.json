@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-04T00:55:25Z",
+  "updated": "2026-12-04T03:38:00+02:00",
   "entries": [
     {
       "updated": "2026-12-03T12:10:23Z",
@@ -252,7 +252,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-04T00:09:18Z",
+      "updated": "2026-12-04T01:35:00Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -727,23 +727,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-01T13:15:00+02:00",
-      "urls": [
-        {
-          "sign": "099072a2d681e6612bb4d898916b7b90fb7b1af24b436491189370117dc4987e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-01T04:00:39Z",
@@ -13431,6 +13414,21 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T03:38:00+02:00",
+      "urls": [
+        {
+          "sign": "7f22a7f96e0080cf0082dd46d6fc7ed11bd8272d5e965a6bad9c9b1d56afa129",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain maahanmuuttovirasto pidätti venäläisen Channel One -kanavan kirjeenvaihtajan Washingtonissa – Venäjän ulkoministeriö varoittaa vastatoimista",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
