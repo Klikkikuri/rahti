@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-04T14:26:11Z",
+  "updated": "2026-12-04T17:14:15Z",
   "entries": [
     {
       "updated": "2026-12-04T13:35:08Z",
@@ -17,21 +17,6 @@
       "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-11-13T19:15:11Z",
-      "urls": [
-        {
-          "sign": "1933ebf6db7cae8b1f71bbac54ff6e650136ab68f7b6a642a845b5d5d1221bf8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hanna-Mari Laitila palkittiin Äänekosken Vuoden Yrittäjänä 2026",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-11-14T08:04:40Z",
@@ -733,21 +718,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-02T08:07:00+02:00",
-      "urls": [
-        {
-          "sign": "6d523755b58aa611e81df74e812f07a7cf0b31c0f0871185869412e78a698cf3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Nvidian Jensen Huang kiisti kongressissa luovuttaneensa arkaluonteisia tietoja Alice Huangille – kertoi jättäneensä laitteitaan tämän haltuun",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-02T13:32:00+02:00",
       "urls": [
         {
@@ -762,118 +732,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "6ea1b20611b8d45b9e4f3d9b6b770f568605946d95e2be8b9927a8660e42dd2c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kirurgiylilääkäri Jaakko Permi kuoli 84-vuotiaana Lappeenrannassa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "7a8874533353eed1acaac12db853f1be60a59c702e63724b9975ee864a413b67",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "0cc3ec900bda28fec0bdea28bf35d99f17be4d71fd3bab16bc761c4f4b29a636",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukijan mielipide: Lupa- ja valvontaviraston ryhmäpäällikkö kiistää psyykkisen työsuojelun unohtamisen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T05:51:00+02:00",
-      "urls": [
-        {
-          "sign": "00bee5a9cefd45d6cd4c4fe80fc6ff14cae3764c7aff711027560d4d98648f77",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Berkshire Hathaway kertoo pääomistajansa Warren Buffettin kuolleen 96-vuotiaana",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T04:00:00+02:00",
-      "urls": [
-        {
-          "sign": "8d2370bbdc2b945bd61c978931d724155afb3a9a3fe5502f93a5e5ea6696b2bc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain edustajainhuone hyväksyi lakiehdotuksen, joka voi pakottaa oikeusministeriön julkaisemaan lisää Epstein-asiakirjoja",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T04:57:11Z",
-      "urls": [
-        {
-          "sign": "cb44d3a056eb38c1303479e905c3015d5cd370a7188bf69706b70f864bd43f51",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Nvidian toimitusjohtajan Jensen Huangin vastaukset suhteestaan Kiinalle vakoilusta epäiltyyn Alice Huangiin eivät vakuuttaneet Yhdysvaltain kongressia",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T06:00:00+02:00",
-      "urls": [
-        {
-          "sign": "5b3d97f70456aec3998a08643ca3c7ec4309b718d6e08345e48a828e1e25210b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HS:n uusi podcast-jakso käsittelee miesten hedelmällisyyttä – puolet lapsettomuustapauksista liittyy miehiin",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -892,299 +750,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T07:13:00+02:00",
-      "urls": [
-        {
-          "sign": "57e2fd94a442caca000269f10815668566945fb987bc4a0a25952521c07b45b8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kalifornian Orangen piirikunnan hallitus päätti tiistaina poistaa John Waynen nimen lentoasemalta rasististen lausuntojen vuoksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T05:07:00Z",
-      "urls": [
-        {
-          "sign": "46854fd85445670d9ea97f6abc5b5ab6ac4513fc2b2c1a3333aed45d37931c2a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin hovioikeus hylkäsi Mike Soldierin kantelun tutkintavankeuden kohtuuttomuudesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T07:00:00+02:00",
-      "urls": [
-        {
-          "sign": "5a45e7f9a9e7315c4c19aec9bddd77f0ee3214b23718010ef6aac849b01f632c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T05:35:13Z",
-      "urls": [
-        {
-          "sign": "50636afbb09fe25797ab8173d87a2ad28fc84e862e867fda68823939b7a09140",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Barkov sai kauden ensimmäiset syöttöpisteensä, Panthers voitti Islandersin – Maurice: joukkue ei ole vielä täydessä terässä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T06:11:00Z",
-      "urls": [
-        {
-          "sign": "7a1a6795c0898b512225399592b983b4bd8a0dacbffd84a8ef9cf3255cdb377e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kysely: Lähes 80 prosenttia suomalaisista pitää joulukinkun kotimaisuutta tärkeänä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T05:32:00Z",
-      "urls": [
-        {
-          "sign": "bc58b1b3a2501596d9956c6c1a92d5ea211cc151bc402b563345ac091583b8ba",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV:n vaalitentit alkavat tänään – RKP:n, KD:n ja Liike Nytin puheenjohtajat kohtaavat Asian ytimessä -ohjelmassa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T06:19:01Z",
-      "urls": [
-        {
-          "sign": "4a4ce27146a9b6b45a26cc370729a121a6fc131384e325d0296e62e123238438",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Podcastissa Martina Aitolehti kertoo yllättyneensä ennakkoluuloistaan islaminuskoa kohtaan, kun kumppani Hajji Muhis rukoili hänen edessään",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T08:53:00+02:00",
-      "urls": [
-        {
-          "sign": "02aa1aaad3e1bd7a6a748bd4af4b7585c9b9776ade603f57d11c5254943f04c1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pääministeri Orpo jääväsi itsensä Valmet Automotiven lisärahoituksesta sidonnaisuusselvityksen vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T07:41:32Z",
-      "urls": [
-        {
-          "sign": "dae140d10a205bd7544b7cce588ae04315c0e38e24a149d6fd39f6378e8ce251",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Valtio ja yksityissijoittajat sijoittavat 35 miljoonaa euroa Valmet Automotiven puolustusliiketoimintaan – Orpo jääväsi itsensä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T06:15:00Z",
-      "urls": [
-        {
-          "sign": "c1d4484a57c1f27e1fb35d963f8fea4d9036ea83114daffa750d5e71509a2577",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Traficom rajoittaa uusien nastarenkaiden aiheuttamaa tien kulumista ensi vuonna – vanhoja renkaita saa yhä käyttää",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T06:24:17Z",
-      "urls": [
-        {
-          "sign": "866334515eb1c3c6af64125fb14c2e7070d511ac0d471fda37914f1e9da4af71",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kysely: Yli puolet työssäkäyvistä suomalaisista työskentelee sairaana – Ifin mukaan etätyö ei saisi korvata sairauspoissaoloa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T08:41:00+02:00",
-      "urls": [
-        {
-          "sign": "84d086f2e3f630b5c373fc9b54638d8b4731c8fc39fa2652839f92f53fd5188e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Turkulaisvuokranantaja Tuukka Mård: Menehtyneiden vuokralaisten asuntojen kunnosta näki elämänhallinnan repsahtaneen – ehdottaa säännöllisiä tarkastuksia",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T07:11:01Z",
-      "urls": [
-        {
-          "sign": "58d84ceb29ead3fe290cb4b3618a09bd814c7e2e19d073783bcd8cfefdfaeefc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Xi ylisti tapaamista Pohjois-Korean johtajan Kim Jong-unin kanssa erittäin tärkeäksi – Kimin ensimmäinen täysimittainen valtiovierailu Kiinaan",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T09:00:00+02:00",
-      "urls": [
-        {
-          "sign": "1c73dd982c739f4df5e07637962006ea0b81d8b162623c548d1a3a605ab13141",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T09:30:00+02:00",
-      "urls": [
-        {
-          "sign": "af815eb72b2c64a66fd0d019c09ebb3a876d220e7a7a7585ceadeb9487497335",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ranskalainen luontokuvaaja Olivier Larrey arvostelee Suomen susien metsästyspäätöstä – kansainväliseen vetoomukseen lähes 60 000 allekirjoitusta",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T06:53:12Z",
-      "urls": [
-        {
-          "sign": "66d9def5d96148bf1e99934c6f13a13fb7f9e98e11fe281ffa2756a24f3ea468",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "STEA esittää avustusleikkauksia – yli sata järjestöä jäisi kokonaan ilman rahoitusta",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T07:33:48Z",
-      "urls": [
-        {
-          "sign": "5f57075a933771dca166d4cebbb0ddcb77848342a4da0f1faf74f0550aec528d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin yliopisto perusti tekoälyn oikeudellista asemaa tutkivan keskuksen – Macroscopic Ventures rahoittaa hanketta yli 1,1 miljoonalla eurolla",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T06:15:03Z",
-      "urls": [
-        {
-          "sign": "55cafee1a82258be3a9fcc45f02c467974cc53a562e420185f845bfe6f6332dd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lucas Raymondin maila juuttui maalin verkkoon ja heitti hänet laitoja päin – Red Wings hävisi Calgarylle",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-02T08:58:38Z",
@@ -1548,21 +1113,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-02T11:17:52Z",
-      "urls": [
-        {
-          "sign": "c289e53552558cba8ecd9b1b76e29630830cabb97309ccf1ee064632183caa31",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Paavi Leo XIV tuomitsi siirtokuntalaisten iskut kristillisiin pyhiin paikkoihin Länsirannalla rasistisiksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-02T16:55:24Z",
       "urls": [
         {
@@ -1580,21 +1130,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-02T10:57:14Z",
-      "urls": [
-        {
-          "sign": "d92460e46f6e0fae51c9c127091bb22584b06fb68d6e8c5dd9f9316b8b0dd056",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomen työttömyysaste pysyi lokakuussa EU-maiden korkeimpana",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-02T11:45:00+02:00",
       "urls": [
         {
@@ -1608,51 +1143,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T11:31:20Z",
-      "urls": [
-        {
-          "sign": "ffa2cef9b70b40349289e3d425cd0993ddc4f4f4463607c1d155e2b219aef8b2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SOK: Juha Kivelä ei siirry neuvonantajaksi Helsingin Sanomien käytösepäilyistä kertovan artikkelin jälkeen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T10:05:43Z",
-      "urls": [
-        {
-          "sign": "55f47108f8cac6b812695fed3eb9d6ddc62e9525d7b24cb5a970ea6850b1c754",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Finnish funding agency proposes €84m cut to health and social NGO grants, 112 groups would lose all funding",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T11:00:58Z",
-      "urls": [
-        {
-          "sign": "b7a602f2c49c1394670f81bae3ba2479f90333e5277c1faa95906c00c6dfdb91",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Anthropic: tekoäly löysi heikkouksia kvanttiturvallisesta salauksesta – asiantuntijat pitävät uhkaa toistaiseksi teoreettisena",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-02T11:36:00+02:00",
@@ -1670,21 +1160,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-02T10:26:23Z",
-      "urls": [
-        {
-          "sign": "9c4e807f730076200e387299277706b50d20effceebca39314b022ee8737c9dd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Satakunnan hyvinvointialueen yt-neuvottelut päättyivät erimielisinä – työnantaja tavoittelee edelleen enintään 400 tehtävän vähennyksiä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-02T10:55:56Z",
       "urls": [
         {
@@ -1700,23 +1175,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T10:45:16Z",
-      "urls": [
-        {
-          "sign": "a9d5ba6c971a8517099441576576eee9da0ccb9e4206b3b3c7a7c5fc752a7a2a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pormestarimalli ei yleistynyt Suomen kunnissa – Kunnallisalan kehittämissäätiön Jenni Airaksinen pitää kaupunginjohtajamallia aika hyvänä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-02T14:27:23Z",
@@ -1847,38 +1305,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-02T11:06:08Z",
-      "urls": [
-        {
-          "sign": "fff876794d02e9303e9a46a9dde599091db1b52269b06afd50de6bafd345e2bc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pääministeri Orpo avaa lasten itsenäisyysjuhlan Säätytalossa – Yle välittää suorana",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T10:54:14Z",
-      "urls": [
-        {
-          "sign": "b52d0ffe41a44f748152367c4d066b04748c2c2cf0e0120a8bc938a99cc44f8f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Arkeologit löysivät Antalyan Pergestä noin 1 800 vuotta vanhan naista esittävän marmoripatsaan",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-02T11:07:39Z",
       "urls": [
         {
@@ -1909,66 +1335,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T09:35:47Z",
-      "urls": [
-        {
-          "sign": "65459efdb24af638eba84c8f630a7bf1982f601383488257d6d19c3dc43e6ddc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Madonna poseeraa V Magazinen kuvissa suomalaisen suunnittelijan Sandra Hagelstamin kengissä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T10:45:44Z",
-      "urls": [
-        {
-          "sign": "33f7e3dcca8221053ecb4c68e78c5ce65aee251d47c4b51fc13d434c11006fb5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Globalconnect: Ahvenanmaan ja Ruotsin välinen uusi merikaapeli parantaa Suomen ja Ruotsin tietoliikenteen varmuutta",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T11:17:53Z",
-      "urls": [
-        {
-          "sign": "d0be0bee661add59dacd8393689227ecbe038619aad909f3d660c37e567c7521",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vantaan kaupunginhallitus myönsi 40 000 euroa ratikkatyömaasta kärsiville yrityksille – yrittäjäjärjestön toimitusjohtaja pitää summaa marginaalisena",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T10:01:32Z",
-      "urls": [
-        {
-          "sign": "d8d88868cc35aa24664481cf7eb4b28afde80bafc248a3203469a237296db507",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Olympiamitalisti Matti Mattsson jatkaa uraansa ja tavoittelee viidettä olympiapaikkaa Los Angelesissa 2028",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-02T13:41:07Z",
@@ -2003,21 +1369,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T11:51:26Z",
-      "urls": [
-        {
-          "sign": "23591b3f471aa689aa7d91f2752024f2058fd69d0623d983f33ecdd111824567",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Antti J. Jokinen ohjaa Ulla-Lena Lundbergin Finlandia-palkitun Jää-romaanin elokuvasovituksen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-02T15:00:00+02:00",
@@ -2067,21 +1418,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-02T12:07:14Z",
-      "urls": [
-        {
-          "sign": "ab4d064c1c930953057ea571b81249e6087d028c2f23ed743b88210d9f91d563",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Warren Buffett varoitti sijoittajia luottokorttiveloista ja pikavoitoista – tässä hänen tunnetuimmat sijoitusneuvonsa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-02T10:22:43Z",
       "urls": [
         {
@@ -2129,38 +1465,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-02T12:02:56Z",
-      "urls": [
-        {
-          "sign": "c7cbb86be49a3e383aa496a402b161d5d95751562187fdf9aede4f8ff9fc2c14",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kolme kaivosyhtiötä aikoo tiivistää yhteistyötä teknologiayritysten kanssa automaation ja tekoälyn käyttöönotossa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T11:41:45Z",
-      "urls": [
-        {
-          "sign": "21bd3218dde0fb67de3a3c9cf15c90739f9b407777855f737e32a4f95a4aab2b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jetta-Talo solmi 20 vuoden lisenssisopimuksen brittiläisen TALOn kanssa – uusi talotehdas Wolverhamptoniin",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-02T14:55:00+02:00",
       "urls": [
         {
@@ -2202,21 +1506,6 @@
       ],
       "title": "Finns Party proposes 10-year residency requirement for benefits, zero refugee quota ahead of Finnish election",
       "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T11:50:17Z",
-      "urls": [
-        {
-          "sign": "55075950eaeee798c98b7fe86159812b253b53482f775b4cf9c18e9b1a9a3423",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lietolainen Salon Lakkitehdas osti Myssy-brändin Myssyfarmin konkurssipesästä",
-      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
     },
@@ -3260,21 +2549,6 @@
       ],
       "title": "Naantalin matkailujohtaja suhtautuu rauhallisesti Tampereen ja Rovaniemen muumihankkeisiin",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-02T10:25:11Z",
-      "urls": [
-        {
-          "sign": "a24bcf541d3b3f11dc7912795ea5fddee64e02c7a1ccf0152d4af83efd7ae357",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Stubb myöntää Eppu Normaalin jäsenille Suomen Leijonan ritarimerkit itsenäisyyspäivänä",
-      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
     },
@@ -4591,21 +3865,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-03T10:17:11Z",
-      "urls": [
-        {
-          "sign": "3217a9e88b8c3c325cb463e300d0dc4f86a9b3954186dc7fe37e49156e18744f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Asiantuntija: Kuningas Charles haluaa prinssi Harryn lopettavan haastattelut ja pitävän perhekeskustelut salassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-03T06:39:01Z",
       "urls": [
         {
@@ -4811,21 +4070,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-03T10:00:00Z",
-      "urls": [
-        {
-          "sign": "cd60b9971609aff4bd2584a7161463f9bd7357ef513060bc36e122793f7caadf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentin kanslia: Maanpuolustuskurssin pinssi on etiketin vastainen Linnan juhlissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-03T08:39:23Z",
       "urls": [
         {
@@ -4938,24 +4182,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-03T09:44:42Z",
-      "urls": [
-        {
-          "sign": "a51ca13ec1819fee35e202ef12c8978f3294363d6ad34a274e734f0f1dc020ee",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Syyttäjälaitoksen mukaan Itä-Uudenmaan poliisia epäillään kahdesta pahoinpitelystä Tuusulan mopomiitissä – asia etenee syyteharkintaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-03T10:29:00+02:00",
@@ -5195,7 +4421,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-03T09:20:00+02:00",
+      "updated": "2026-12-04T17:48:00+02:00",
       "urls": [
         {
           "sign": "2bed109a112c9780464f161ad82b643e6624fbf84e7ad039d4050d7365d81bfb",
@@ -5204,8 +4430,8 @@
           ]
         }
       ],
-      "title": "Pilapiirtäjä Ville Rannan Helsinki-piirroksia myydään joulukortteina Sanomatalossa – esillä myös piennäyttely",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "HS:n pilapiirtäjän Ville Rannan Helsinki-piirroksia myydään joulukortteina Sanomatalossa – pieni näyttely, Ranta signeeraa kirjaansa lauantaina",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -5225,23 +4451,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-03T10:32:18Z",
-      "urls": [
-        {
-          "sign": "cef6b72bdd150b88f93155e08fdf6de1e41d6db049dab7385e1d33f65e3f3dcb",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vantaalainen leipuri Liisa Tirronen: karjalanpiirakoita saa leipoa kuka tahansa",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-03T09:21:56Z",
@@ -5274,38 +4483,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-03T11:00:14Z",
-      "urls": [
-        {
-          "sign": "661385ccdda973ee0a55d1f36e5a6e0ffb478a3918b71d52e94daccd4f40f3db",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yle: Vastaamo-hakkeri Aleksanteri Kivimäki luovutettiin Espanjasta Suomeen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-03T10:23:53Z",
-      "urls": [
-        {
-          "sign": "4b06339a4e26f113aea74813ba30b3056af81cd65fde112644bfb6e89c5199d7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-03T15:14:00+02:00",
       "urls": [
         {
@@ -5332,36 +4509,6 @@
       ],
       "title": "Kysely: 61 prosenttia uskoo Lindtmanin nousevan seuraavaksi pääministeriksi – Orpoon uskoo 8 prosenttia",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-03T09:41:49Z",
-      "urls": [
-        {
-          "sign": "5287032a458f23146170be3c80b73c94ce39ca8a9f73bdf102173ae6f07fe9cd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Eduskunta hyväksyi lain kuolinpesien sähköisestä asioinnista – uusien kuolinpesien perunkirjoituksessa sukuselvitystä ei enää tarvita vuonna 2027",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-03T10:47:35Z",
-      "urls": [
-        {
-          "sign": "871b7738570c5891c5b86d684acf29d4aabe0ec693bf48300eacf4a12ac2a6d9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Etelä-Karjalan käräjäoikeus asetti Luumäen pellettitehtaan tuotannosta vastaavan SEF Operationsin konkurssiin",
-      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -5411,21 +4558,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-03T10:34:46Z",
-      "urls": [
-        {
-          "sign": "3cfa1a7e7f0780eba14597d8d996373c1bec9d59a245546e58e01976861e225c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Edvinsson allekirjoitti tarjoussopimuksen Seattleen – kertoo kokeneensa Detroitissa epäkunnioitusta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-03T10:15:59Z",
       "urls": [
         {
@@ -5458,21 +4590,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-03T10:31:21Z",
-      "urls": [
-        {
-          "sign": "e0126f36795e87ac5b68d124c7f182d141dd4ae11bbfdc7ad98cdb755d11bb26",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Miestä epäillään vammaisen siskonsa taposta Teneriffalla – nainen kuoli pudottuaan rotkoon",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-03T11:12:00+02:00",
       "urls": [
         {
@@ -5486,21 +4603,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-03T10:00:59Z",
-      "urls": [
-        {
-          "sign": "2f4f2922d20a36e32512643eec2a9af584b4b3b884ed359b44dd98acea9c2e1e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SM-liigan yleisökeskiarvo on noussut viime kaudesta – Jokerit kerää eniten katsojia ottelua kohden",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-03T12:09:00+02:00",
@@ -5561,53 +4663,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-03T10:00:41Z",
-      "urls": [
-        {
-          "sign": "abc4e0b7938ac75919ed51aa5b6662a00eae7b9f8ef5578c7fab345c770b9f85",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehti kokosi arkistostaan 1980-luvun Linnan juhlat – Kekkosen kättely, Koivistojen kansanläheisyys ja Marjatta Potilan pukuhuhu",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-03T10:20:14Z",
-      "urls": [
-        {
-          "sign": "833d8bff1c5af54476ea456cf3a2c14e4a4adca535e2235c97e0e03e5a67c193",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sohvaperunoista tuttu Riku-Matti Huttunen liittyy NRJ:n aamulähetykseen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-03T10:59:16Z",
-      "urls": [
-        {
-          "sign": "9419ee32ab503c49a888d5586a482634b231172ae3daddaebd435fb2b6472119",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pohjois-Karjalan osuuskaupan hallintoneuvosto käsittelee toimitusjohtaja Juha Kivelän toimintaa ylimääräisessä kokouksessa perjantaina",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-03T09:27:10Z",
@@ -5788,23 +4843,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-03T11:03:35Z",
-      "urls": [
-        {
-          "sign": "ff02feeab6303244fdaa5cde6d28825f5593af577777dc47b1a3ffddc0c193f7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "YK:n hätäapukoordinaattori Tom Fletcher kutsui Suzanne Innes-Stubbin edistämään vammaisten henkilöiden osallisuutta humanitaarisessa toiminnassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-03T14:13:00+02:00",
@@ -6191,21 +5229,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-03T11:17:39Z",
-      "urls": [
-        {
-          "sign": "fe61d43d9c879e3b0b12f0896924165f6be432094a67f532b147b666a56a896b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yle siirtää UMK:n Tampereelta Helsinkiin vuonna 2028",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-03T11:38:18Z",
       "urls": [
         {
@@ -6352,21 +5375,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-03T11:09:37Z",
-      "urls": [
-        {
-          "sign": "3016d58cc78017497adbf07d5164b9ae21a83c2455f8d57c5495ccea22c2c2c0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Merikarvialaisen yrittäjän S-Pankin yritystilillä näkyi hetkellisesti 932 biljoonaa euroa – summa katosi, eikä S-Pankilla ole tietoa tapauksesta",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-03T11:50:52Z",
       "urls": [
         {
@@ -6429,21 +5437,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-03T11:02:08Z",
-      "urls": [
-        {
-          "sign": "9cad32d0558d55d6bdb521053b1a1814e2cacbd1eb5106480f5600005e9bc4d7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläishiihtäjät joutuivat kokkaamaan itse Rukalla – ostoskoriin päätyi pussi donitseja",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-03T11:29:59Z",
@@ -9664,7 +8657,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-04T01:13:00+02:00",
+      "updated": "2026-12-04T19:02:00+02:00",
       "urls": [
         {
           "sign": "47d88503896f03f08574b6b90346d6535ef38f6c3b950955437714192bee00b3",
@@ -9673,7 +8666,7 @@
           ]
         }
       ],
-      "title": "Vatikaanin komission raportti: Nunnien ja munkkien esihenkilöt käyttävät heitä yhä seksuaalisesti ja hengellisesti hyväksi",
+      "title": "Vatikaanin komission raportti: Katolisen kirkon esihenkilöt käyttävät nunnia ja munkkeja yhä seksuaalisesti ja hengellisesti hyväksi",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
@@ -10462,7 +9455,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-04T13:25:19Z",
+      "updated": "2026-12-04T16:37:38Z",
       "urls": [
         {
           "sign": "71cb7ac7421fae0346df05f9795bc609cf1c0b3ae6e2686c1959840406734a4d",
@@ -10471,7 +9464,7 @@
           ]
         }
       ],
-      "title": "56-vuotias nainen ja 36-vuotias mies vastaavat perjantaina Pirkanmaan käräjäoikeudessa syytteeseen Sastamalassa asunnossa tehdystä murhasta",
+      "title": "Syyttäjä vaatii elinkautista 56-vuotiaalle naiselle ja 36-vuotiaalle miehelle 53-vuotiaan miehen murhasta Sastamalassa",
       "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -11218,7 +10211,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-04T13:51:00+02:00",
+      "updated": "2026-12-04T17:24:00+02:00",
       "urls": [
         {
           "sign": "700b241c2f362dd1d8fbdb73d58e73388ba455f21582bfb36baff69f9c6c43d5",
@@ -11393,7 +10386,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-04T15:46:00+02:00",
+      "updated": "2026-12-04T18:28:00+02:00",
       "urls": [
         {
           "sign": "d08cf1f112190a661dac2e16fd1bf2365ffe9a6479c558f54e7b10b20e01962a",
@@ -11402,7 +10395,7 @@
           ]
         }
       ],
-      "title": "Norjan poliisi otti Karf-perheen vanhemmat kiinni – oikeusavustajan mukaan he vastustavat luovutusta Suomeen, vangitsemiskäsittely siirtyi tulkkiongelman vuoksi",
+      "title": "Norjan poliisi otti kiinni Suomen viranomaisia 2,5 vuotta pakoilleen Karf-perheen vanhemmat – lapset otettiin huostaan, vangitsemiskäsittely siirtyi tulkkiongelman vuoksi",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -12890,7 +11883,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-04T16:14:00+02:00",
+      "updated": "2026-12-04T17:40:00+02:00",
       "urls": [
         {
           "sign": "2e883be9762cb8e994d7f426ea6b0d77c690ab1bb09bda447d7d035972009386",
@@ -12899,8 +11892,8 @@
           ]
         }
       ],
-      "title": "Helsingin Sanomat löysi Norjasta talon, jossa kateissa ollut Karfin perhe asui – poliisi epäilee vanhempia törkeistä rikoksista",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Helsingin Sanomat löysi Norjasta talon, jossa Karfin perhe piileskeli – Pohjanmaan poliisi epäilee vanhempia törkeistä rikoksista",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -13089,7 +12082,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-04T14:17:40Z",
+      "updated": "2026-12-04T14:55:28Z",
       "urls": [
         {
           "sign": "1a7970a0d4e939e77afabbe638cfc411704ccd0c1a6f1deeb4fa4132e73217a2",
@@ -13098,7 +12091,7 @@
           ]
         }
       ],
-      "title": "Asianajaja: Tommy Karf vastustaa luovutusta Suomeen eikä ole kertonut pakomatkasta – oikeuskäsittely siirtyi lauantaille",
+      "title": "Asianajaja: Tommy Karf voi olosuhteisiin nähden kohtuullisen hyvin eikä halua luovutusta Suomeen – oikeuskäsittely Norjassa siirtyi lauantaille",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -13362,7 +12355,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-04T14:25:48Z",
+      "updated": "2026-12-04T15:47:19Z",
       "urls": [
         {
           "sign": "d3ce3d1adb219621966a0770e0600b3652fa602704d409e1c875fc9afeceae41",
@@ -13371,8 +12364,8 @@
           ]
         }
       ],
-      "title": "Norjalainen käräjäoikeus siirsi Karfien oikeuskäsittelyt lauantaille tulkki- ja tekniikkaongelmien vuoksi",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Norjan käräjäoikeus siirsi Karfin perheen käsittelyn lauantaille tulkki- ja tekniikkaongelmien vuoksi – vuokranantajan Google-haku johti kiinniottoon",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -13424,6 +12417,1012 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T16:56:42Z",
+      "urls": [
+        {
+          "sign": "f1a4725c6e5b0830e2fe05b1c3a5789edfa9a8e3ab1c8db87da20a8de0afff87",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Akatemiatutkija Pekka Kolehmainen: Trumpin eroaminen epätodennäköistä – uskoo tämän jatkavan kautensa loppuun",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T16:15:31Z",
+      "urls": [
+        {
+          "sign": "a6b1d73a671f6badc6b3c91e930ba3c5cde174ed0bae829f27ef16a295e73d13",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jysk vetää Larvikit-koristetontut takaisin – sisällä oleva hiekka voi sisältää asbestia, ehjä koriste ei aiheuta terveysriskiä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T16:46:45Z",
+      "urls": [
+        {
+          "sign": "5b9e6e6b21af45f870d01c2c55aef4c33f478c7c1d568fd966dbce062a52043b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lähes kaikki eduskuntapuolueet kritisoivat SDP:n sopeutuspakettia – hallituspuolueet pitävät sitä sumutuksena",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T15:04:23Z",
+      "urls": [
+        {
+          "sign": "206aa200d3daff7760580c898576b8961e1f5b8ec90571c75375bd7c231411da",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Äärijärjestö Hizbollahin mielenosoitukset Beirutissa kärjistyivät yhteenotoiksi – taustalla Libanonin hallituksen päätös viedä 13 jäsentä oikeuteen, Israel vaatii Hizbollahin aseistariisuntaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T16:49:53Z",
+      "urls": [
+        {
+          "sign": "b0155942e539aaafc5dd03838fcf8c7cd2ad5a12496222ead72e0985fd21c256",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nvidia-johtajan Huangin senaattikuuleminen ei vakuuttanut – Trump puolustaa häntä ja haluaa kuulemisten päättyvän",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T16:03:40Z",
+      "urls": [
+        {
+          "sign": "2777a1570bc859605c1b2a9b60a7c0f7a45810d9b0018471f37309e312845c5f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Garden Helsinki vahvisti rahoituksensa ja sai strategisiksi kumppaneikseen Levyn ja Warner Music Liven – Vapaavuori odottaa hankkeelle merkittävää valtiontukea",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T19:00:00+02:00",
+      "urls": [
+        {
+          "sign": "711af4286b4b0028f4d12fe2bf29edb8af63b8fc4a671b554bb4c6c285781627",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T14:34:44Z",
+      "urls": [
+        {
+          "sign": "8d12cd83f4e15a24f41a93a89ddb99f7062c6383719112387cbdd252caf2853a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yle: Suomalaisnainen kertoo tavanneensa Karfin perheen Oslossa kesäkuussa 2025 – ensimmäinen julkinen havainto katoamisen jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T16:34:50Z",
+      "urls": [
+        {
+          "sign": "de7551cf232108723f43eb1b0c88799255b8a29f260f7fe0b78b43e4e7b8c06e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T16:11:00Z",
+      "urls": [
+        {
+          "sign": "6e510cc1c33650fcc31fe9f2fb4f25783f0ab4179c65d5cdb5b71d05eaa2f9d5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SPEK kehottaa ikääntyneitä päivittämään kodin paloturvallisuustiedot – heidän osuutensa palokuolemissa korostuu",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T16:00:11Z",
+      "urls": [
+        {
+          "sign": "1c58af679c8bf237c42f6c5939f8b29dc2a16d4a864de5d3aaca4c728bff3126",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Katri Ylander kertoo unohtaneensa hittinsä sanat kesken keikan Espoon Sellosalissa",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T18:00:00+02:00",
+      "urls": [
+        {
+          "sign": "9c81b30959a03d646d88e8d605f59b43237adf769afa60faf6b2c1862f749959",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pääkirjoitus | Hallitus ja hyvinvointialueet heikentävät vammaispalvelujen leikkauksilla vammaisten itsemääräämisoikeutta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T15:49:55Z",
+      "urls": [
+        {
+          "sign": "ed68df394fb8aaa555deace7819b41a8fe4aed4aa7ec2611bfd9d3e5befccf62",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yrittäjä ja tietokirjailija Lenita Airisto haudattiin Helsingissä – lähipiirilähde: hautajaiset järjestettiin hänen toiveidensa mukaisesti",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T14:57:52Z",
+      "urls": [
+        {
+          "sign": "b1d26782b89a64ff80eba1bd5ebfc4804b817f4676eed9fc733746deaa297d6f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kilpailukiellosta palannut Victoria Carl sijoittui neljänneksi Trondheimin 10 kilometrillä – Frida Karlsson voitti",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T15:19:35Z",
+      "urls": [
+        {
+          "sign": "08c64916c3daf976eae1d1d545e19ef716bc723ef0200736b47d5c69eb656a42",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tyyliasiantuntija Mirva Saukkola: Linnan juhlien koronan varjostamat vuodet ovat ohi – edessä kimallusta ja vintagepukuja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T15:45:55Z",
+      "urls": [
+        {
+          "sign": "174119327f51cd55ccde2be1ccf56c08694d8e47f16a8c8e3010a054e815e1fc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Analyysi: SDP:n yleispiirteinen leikkauslista altistaa puolueen kritiikille vasemmalta ja oikealta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T16:27:45Z",
+      "urls": [
+        {
+          "sign": "dbf9509ee56ada3fb4c3636ba6285f3cb927393946e59708cbe6446e4d5fd866",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Norjasta löydetty Karoliina Karf kertoo ensimmäistä kertaa perheensä kiinniotosta: šokeeraava mutta rauhallinen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T17:53:00+02:00",
+      "urls": [
+        {
+          "sign": "ed9a58a80fcc4db4889e3bb00525a63d63e88d2c94382c1c891bee730cace1c6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tutkija: Spotifyn globaalit tilastot eivät kerro koko maailman musiikinkuuntelusta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T16:46:58Z",
+      "urls": [
+        {
+          "sign": "6ca4f113c6bd2a86197bbe09264a51a432bbef3a38691382ea8c76b440e764ac",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Potkut saanut Jacob Friis: ei koe tulleensa loukatuksi – ”Bussin alle” -heittelystä tuli vakiovitsi leirillä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T15:09:22Z",
+      "urls": [
+        {
+          "sign": "3ad2a14eb423828bcbb491e5f80ae53526c05cd2ddcfac28b49eaec7a0ae04a4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "WSJ: Taiwan aikoo torjua Kiinan maihinnousun drooniparvilla",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T15:12:17Z",
+      "urls": [
+        {
+          "sign": "ce19bedf9af38f9221b4d86c41433ca975a3dddba3a64a92d68614e09bfefbc2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi epäilee ulkomaisten ja kotimaisten matkailuyritysten kuljettaneen turisteja luvatta linja-autoilla Lapissa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T15:23:41Z",
+      "urls": [
+        {
+          "sign": "01d06e116fe4a80d74b24210c76b407a20168821c58986980d605d881a5ebbce",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ministeri Rydman ei kerro, jäävätkö Seta ja maahanmuuttajajärjestöt ilman STEA-avustuksia – avustusten jaosta valmistellaan uutta poliittista ehdotusta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T16:31:14Z",
+      "urls": [
+        {
+          "sign": "e796f01699a7c2c61fc49b4da03ea0623ddb4ee6be326a9ff1ace4bde4c44304",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sami Pajari ajoi ulos Ranskan Alpeilla testierikoiskokeella – selostaja syyttää katsojaa tielle lapioidusta lumesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T17:07:00+02:00",
+      "urls": [
+        {
+          "sign": "9c6be83158d20f8bef6b2fc74c21e4f785441037c04c8ef6b9cf81d9867c07f5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HS maistatti Linnan juhlien rusinamakkaraa Helsingissä – osa piti mausta, osa kieltäytyi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T16:57:35Z",
+      "urls": [
+        {
+          "sign": "dd1040c898f291ba87023f5450fffb0fe99d89aafae95a8d180f6d39a549a1b5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nord Poolin mukaan pörssisähkön päivän keskihinta on lauantaina 1,51 senttiä kilowattitunnilta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T15:23:44Z",
+      "urls": [
+        {
+          "sign": "11a6aca546363479d9c24e38e325c944fc6e29248b51a4503af764464e1ec186",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuningatar Katariina Saksilaisen pronssipatsas leikattiin poikki Helsingin Vanhassakaupungissa – poliisi kirjasi rikosilmoituksen",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T16:59:44Z",
+      "urls": [
+        {
+          "sign": "75d207896a5126fee280cb0e1c1a8ada4505db7e907b5bdd013841bbfce5ccd2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kommentti: Ruotsin uusi vähemmistöhallitus nojaa epävarmaan tukeen – keskustan puolenvaihto jakoi puolueen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T15:47:01Z",
+      "urls": [
+        {
+          "sign": "4abb27f134b95326dd94a02776a0ccb9dc36d059ae8f5088e2b6bdd2379ad131",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Viranomaisilta piilotellut Karfin suurperhe otettiin kiinni Norjassa – äiti kertoo Ylelle kiinnioton tulleen shokkina",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T17:42:00+02:00",
+      "urls": [
+        {
+          "sign": "54aaa7b0de6be993cb2ffa64f03df46f13c6d1f24afee3e2533ad20c57da5889",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Näyttelijä Peter Haber kertoi jättävänsä Beck-elokuvien pääroolin 30 vuoden jälkeen",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T16:53:38Z",
+      "urls": [
+        {
+          "sign": "46ee00843c0ba7583fcdee31de35b983db57306c505694a72b87648ff445be9d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "IL seuraa perjantain SM-liigakierrosta: Lukko isännöi Raumalla tappioputkessa olevaa Kärppiä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T16:30:31Z",
+      "urls": [
+        {
+          "sign": "4edf691a20460d3cdbb7aeaa1a08c7dcba662c221efd230d7a30048bf453a031",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lupa- ja valvontavirasto sai uusia kanteluja yläkoululaisten liian pitkistä koulupäivistä ainakin kahdessa kaupungissa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T17:00:00+02:00",
+      "urls": [
+        {
+          "sign": "651eac29505b078c91113fdbfdd5da66229c437abe1a4f31687f758877b9eb1e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T15:30:54Z",
+      "urls": [
+        {
+          "sign": "9d896e7484b0baad78e85b9cdca978b03a5a42fe35c62256ef12f8671b622c24",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jyväskylän nuortentalo Katutaso myöntää nuorille aikuisille avaimia päihteettömään tilaan myös öisin – Taavi Luomajoki: avain pitää minut hengissä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T16:02:00Z",
+      "urls": [
+        {
+          "sign": "496c408947a4b61070b1afd23d91e70e118f9811787c0e9369c084ea6bff33c0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tanssinopettaja Kia Lehmuskoski kertoi Instagramissa ultrassa käynnistä – kaikki näytti hyvältä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T14:55:00Z",
+      "urls": [
+        {
+          "sign": "06d2b3f898743f1e5ba598f80a7aab5e2d1aa14df5a78b3eb82c38f758e6119d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Artturi Lehkonen on NHL:n maalipörssin viides 19 maalilla – Colorado voittaa tähtipelaajien loukkaantumisista huolimatta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T17:02:00+02:00",
+      "urls": [
+        {
+          "sign": "7ff86b6d17570f2f07fa696b6afe0c3662060bc5c554aa74c31eb32056d6bd8b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Olli Rehn: EKP:llä on perusteet nostaa korkoa joulukuussa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T16:15:20Z",
+      "urls": [
+        {
+          "sign": "0fd7faae8cdf4b0728b41827248b2f2aaa376aded05fc9ead4b3f79f9b8fcea6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Karfin perhe löytyi Norjasta 2,5 vuoden pakoilun jälkeen – entisen kotiseudun asukkaat pohtivat lasten hyvinvointia",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T16:47:22Z",
+      "urls": [
+        {
+          "sign": "8ad0da88ea2cb50bc424993ccd9bfa190eb8b9978258cbc8dad70972990fe676",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Noin 40 maata sopi Pariisissa Venäjän varjolaivastoa koskevien pakotteiden kiristämisestä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T16:36:44Z",
+      "urls": [
+        {
+          "sign": "5df4d1c8c771147ae35b827d3fe308fb9875b6c16156bb23dfd29096e1831847",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Muotisuunnittelijat: Linnan juhlissa nähdään aiempaa enemmän korsettimuotia ja Bridgerton-tyyliä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T16:45:00+02:00",
+      "urls": [
+        {
+          "sign": "67cda2b85e55cf23571d5ae7948297b0f1d9877b608944567987c85f6cb9e771",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yleislääkärit: Hallituksen esitys terveyskeskusmaksujen korotuksesta vaarantaa yhdenvertaisen hoitoon pääsyn",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T15:37:29Z",
+      "urls": [
+        {
+          "sign": "60d7911fce440230d125dc5b6a8c188161d8cf33aeab924c917417878d325924",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        },
+        {
+          "sign": "8c9e3b49faaba44225472bf813857d3f7e5f83484d3c277e50afc8ac98a65e57",
+          "labels": []
+        }
+      ],
+      "title": "Stean esitys lopettaisi Dopinglinkin rahoituksen – palvelun toiminta puolittuisi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T15:40:57Z",
+      "urls": [
+        {
+          "sign": "31287f5ddf30f10eefe4f88f3dd8eda6308440cb63081e9c974077b6b9420e0c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sonja Leinamo sijoittui parhaana suomalaisena yhdeksänneksi ampumahiihdon maailmancupin pikakilpailussa Hochfilzenissä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T14:52:00Z",
+      "urls": [
+        {
+          "sign": "6323ec9f56beadcb8c1be89eaa5d8acdce9183eaa43b54a6977ea3df368fe7c6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sotavuosien lotta Eva Lintunen, 102, iloitsee, että tytöt pääsevät armeijaan – kannustaa nuoria naisia asepalvelukseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T18:53:00+02:00",
+      "urls": [
+        {
+          "sign": "84c7713d695f00e2ff245a019c7e69e8f7d9d20893ce07d79686a92dd659b2c5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T15:39:42Z",
+      "urls": [
+        {
+          "sign": "a3ed34b70cf7fd4e6b772c3bb68ce6fdc3225973513ecd50ad325f77ce603d06",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Karoliina Karf Svenska Ylelle: Perhe on eristetty toisistaan – arvostelee Suomen poliisin toimintaa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T14:46:00Z",
+      "urls": [
+        {
+          "sign": "dd153c4e916f4490fb03ca6809cac061516e6f071823bcbf15d1a064efcf7e23",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Politiikan puskaradio: Toimittajat arvostelevat SDP:n talousohjelman kiertoilmaisuja – SDP kutsuu leikkauksia menotoimiksi, veronkiristyksiä verotoimiksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T18:33:00+02:00",
+      "urls": [
+        {
+          "sign": "0e6aead5e4e1509be3b6470b2dcea616b7e41a0217971810f0b72cf3b88b8db5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Bloomberg: Abramovitš toimi välimiehenä eräiden Euroopan maiden ja Putinin välillä ennen Stubbin ja Støren puhelua",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T15:10:49Z",
+      "urls": [
+        {
+          "sign": "0ad6d02bea2866017b1f20bfbe8a757a61b22707e9efdc297d8e5bce818f2134",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Testaa, osaatko viroa – lähisukukielissä on paljon yhteistä mutta myös eroja",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T14:56:04Z",
+      "urls": [
+        {
+          "sign": "7bd1e1cde3790cf97fc78a436be631ae064dfe03ec18e827f4fbf8da270fe77b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuntaliiton toimitusjohtaja Minna Karhunen pitää SDP:n 400 miljoonan euron indeksileikkausta mahdottomana ilman leikkauksia perusopetukseen tai varhaiskasvatukseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T18:45:00+02:00",
+      "urls": [
+        {
+          "sign": "88690fe4aeb93b54ddd582707afdcd56158d6ccc53d28b6bb82ddb9ea1adc5cb",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukijan mielipide | Suomen luonnonsuojeluliiton kysely: Suomalaiset haluavat vahvistaa metsien hiilinieluja ja turvata luonnon monimuotoisuutta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T16:33:00Z",
+      "urls": [
+        {
+          "sign": "e2ba09359bf601a98cdce4203e448602804e930a4a180ceb10ec4512a61b764d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hongkongin tuomioistuin tuomitsi Abby Choin ex-miehen, tämän isän ja isoveljen elinkautiseen vankeuteen murhasta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-04T18:00:00+02:00",
+      "urls": [
+        {
+          "sign": "cb90011b2183813b9075f82d6291a448cf08f20c40869614a987787d446c18de",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T14:47:35Z",
+      "urls": [
+        {
+          "sign": "553b0480c01fad1ee072375d46ad5bab729fcbe044e2b8f8e415453112a93528",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Salibandyn miesten MM-kisat alkavat Tampereella lauantaina – pääsihteeri Kati Voutilainen: ilman vapaaehtoisia kisoja ei järjestettäisi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T17:14:15Z",
+      "urls": [
+        {
+          "sign": "379726033334dad5fc9478362f9a6d6c2ee702401b37c2b9e99d7c2fdef214a9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pääkirjoitus: Suomi tietää puolustuksen uhat, mutta hyvinvointivaltion ja talouskasvun suunta on yhä auki",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T15:54:51Z",
+      "urls": [
+        {
+          "sign": "abf047b796200cea2c0f2cb846108fafc3224dd740e02897c9edb9f52b81af69",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin Herttoniemessä tapahtui perjantaina väkivallanteko yksityisasunnossa – ihminen loukkaantui, poliisi otti epäillyn kiinni",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T17:07:41Z",
+      "urls": [
+        {
+          "sign": "a677db822f5f530aa97df9fa9d964e286649d6b3a6355384afc2f5350d9d1e62",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tampereen yliopiston dekaanit vetoavat epäasiallista käytöstä vastaan – ylioppilaskunnan puheenjohtaja kertoo kokeneensa naisvihaa ja seksuaaliväkivaltaa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T15:04:07Z",
+      "urls": [
+        {
+          "sign": "0c78eec6cdc246dfb08a81c5837b2867a2e5b8e06051c797c2df4453a2c06c17",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tutkimus: Osa tekoälymalleista suositteli ydinaseuhkailua joka viidennessä kriisiskenaariossa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T18:28:00+02:00",
+      "urls": [
+        {
+          "sign": "84279bc9b527c04ae074bef29db4573ea0b5bdca3c96703584d0c123e6942c12",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä synnytti diplomaattikriisin väitteillä Macronin ja Burnhamin puhelusta – Ranska ja Britannia pitävät litterointia valeuutisena",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-04T16:53:07Z",
+      "urls": [
+        {
+          "sign": "4be0d243a6d2b6e48e2deea1ff5577aec599656700ec5346ae8eccd6fbb01392",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yle Norjassa: Karf-perhe asui taajaman lähellä naapureiden keskellä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T15:22:07Z",
+      "urls": [
+        {
+          "sign": "74607594ef31e58ac39be9bcc98293f43745f3f478a1bc3db4d26c4996faff94",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Eduskunnan oikeusasiamies pyytää selvitykset Lupa- ja valvontavirastolta sekä Muhoksen ja Kajaanin kunnilta Googlen datakeskustyömaita koskevista kanteluista",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T16:18:12Z",
+      "urls": [
+        {
+          "sign": "7356a2d982eef8258368f5524e000cdaed5ac9ed37610ef563de414e67ae3e45",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pienkone loukkasi perjantaina Kuuban ilmatilaa, pudotti lentolehtisiä Havannan keskustaan – Kuuban presidentti pitää tekoa provokaationa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-04T14:42:42Z",
+      "urls": [
+        {
+          "sign": "060cb4e772a69f871a5ba230b0df217447fe4eee5de7d9a5508f2d667fa3d24c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vapaaottelija Abdul Hussein onnistui UFC-punnituksessa Riadissa – keräsi seitsemän kiloa nesteitä ennen otteluaan Hecher Sosaa vastaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-04T14:56:40Z",
+      "urls": [
+        {
+          "sign": "9a2cf629909d45cab70ec08e0cf2b89a100b203fcce24a3019eb4edf9a5ae20e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Norjan suojelupoliisi: Venäjän tiedustelu kuulustelee ja painostaa Venäjälle matkaavia",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
