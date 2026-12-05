@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-05T00:00:07Z",
+  "updated": "2026-12-05T00:38:10Z",
   "entries": [
     {
       "updated": "2026-12-04T13:35:08Z",
@@ -4633,23 +4633,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-03T15:33:23Z",
-      "urls": [
-        {
-          "sign": "c0878e06cbdd4f04c5ff578ec1e676638e438d484e35cd7e30c7266bb0c2656a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Valtioneuvosto vahvisti: Veikkaus maksaa valtiolle 664 miljoonaa euroa rahapelien yksinoikeudestaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-03T13:25:23Z",
@@ -13478,6 +13461,23 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-05T00:38:10Z",
+      "urls": [
+        {
+          "sign": "0078821db179068ad7e4c98dd84b98760580961f1c181f95c431984cd32cdf96",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Than Nhon pelasti tajuttoman miehen raiteilta sekunteja ennen junaa Vietnamissa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
