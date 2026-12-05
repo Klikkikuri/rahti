@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-05T01:10:38Z",
+  "updated": "2026-12-05T01:19:33Z",
   "entries": [
     {
       "updated": "2026-12-04T13:35:08Z",
@@ -1305,23 +1305,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-02T15:45:10Z",
-      "urls": [
-        {
-          "sign": "26b3f1a0f6fdd11180144b000704bd91eb5de2cf5877bdeb34906d8428784b7a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Europarlamentaarikot vaativat EU-sääntöjä Amazonin varastojen algoritmiseen työnjohtoon",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-02T17:00:00+02:00",
@@ -13474,6 +13457,21 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-05T01:19:33Z",
+      "urls": [
+        {
+          "sign": "edb618bfc7a3c126cc374d009aa7c24ccd9036b25d8aed99dde42ed1b33a4c57",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kanadalaismies pudotti pienkoneesta vapaita vaaleja ja sananvapautta vaativia lentolehtisiä Havannaan – Kuuban presidentti tuomitsi tempauksen provokaatioksi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
