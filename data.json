@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-05T04:03:00Z",
+  "updated": "2026-12-05T04:40:08Z",
   "entries": [
     {
       "updated": "2026-12-04T13:35:08Z",
@@ -893,23 +893,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-02T12:01:22Z",
-      "urls": [
-        {
-          "sign": "e0985e7cdc4bca9fce0622d0b0bcf2e28caf066f4d0a9d9923c69b70c655d871",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ensi- ja turvakotien liitto varoittaa: ehdotettu noin 80 prosentin leikkaus järjestöavustukseen johtaisi suurimman osan henkilöstöstä irtisanomisiin ja vaikeuttaisi avun saantia",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-02T14:22:32Z",
       "urls": [
         {
@@ -1132,21 +1115,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-02T16:08:23Z",
-      "urls": [
-        {
-          "sign": "6675ebb1c7d8a4e8272fb833f9d843037ee597fc2afa472b6885539bef81c900",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vauvoja syntyy Kerimäellä lähes kolminkertainen määrä – seurakunta perusti kylälle vauvakerhon",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-02T18:00:00+02:00",
@@ -5260,21 +5228,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-03T16:21:39Z",
-      "urls": [
-        {
-          "sign": "e0618a9be16405971a104194a77088f5eeb6077347260523c2260169495a05e1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomalaissyntyinen Ingrid Enckell kilpailee Ruotsin viisukarsinnoissa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-03T16:42:10Z",
@@ -13489,6 +13442,53 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-05T04:30:05Z",
+      "urls": [
+        {
+          "sign": "7cd3d8282b2883cf7ab65c483750ed4a2e4633aea7de299c7eff2ee84e55bbc0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Traficomin Kyberturvallisuuskeskus varoittaa hotellien nimissä leviävistä huijausviesteistä – rikolliset hyödyntävät oikeita varaustietoja",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-05T04:21:30Z",
+      "urls": [
+        {
+          "sign": "a9c21797c0e7c973cf42a68ce9b3251ab492fb0342415d35cf4178b12be065c1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nvidia raportoi merkittävistä puutteista sisäisessä talousvalvonnassaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-05T04:40:08Z",
+      "urls": [
+        {
+          "sign": "8d404e74900970b0b1257b4ecadde9e5033c64a623fc05a1e77418bce601f590",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump nimittää Yhdysvaltain YK-suurlähettiläs Michael Waltzin Valkoisen talon lehdistösihteeriksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
