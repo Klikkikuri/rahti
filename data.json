@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-05T22:16:35Z",
+  "updated": "2026-12-05T23:12:29Z",
   "entries": [
     {
       "updated": "2026-12-05T12:07:07Z",
@@ -1037,21 +1037,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-03T07:47:45Z",
-      "urls": [
-        {
-          "sign": "0b780a9f7c6aa77c3f3e3f761d8ea4bf2eaa15bc58e76afcb568e2fb881b4aa4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Perustuslakivaliokunta kuulee Timo Vornasta mahdollisesta erottamisesta kansanedustajan tehtävästä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-03T08:45:31Z",
@@ -5326,23 +5311,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-04T11:57:35Z",
-      "urls": [
-        {
-          "sign": "d5c1112afe29d846d85147ae4bd337106f107e5201253554bb8eddd04998538d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Katariina Saksilaisen pronssipatsas leikattiin poikki Helsingin Verkatehtaanpuistossa – poliisi vahvistaa tapauksen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-04T09:01:56Z",
@@ -12704,7 +12672,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-05T22:16:35Z",
+      "updated": "2026-12-05T23:12:29Z",
       "urls": [
         {
           "sign": "32594acfdbc08d86c378c3ca7be79d718fe29698b3b61f772eb6c0c109c48c86",
@@ -12713,7 +12681,7 @@
           ]
         }
       ],
-      "title": "IL seuraa NHL:n lauantai-illan kierrosta: Kapanen osui, Florida kohtaa Montrealin – Ovetškinin Washington saa vastaansa Calgaryn",
+      "title": "IL seuraa NHL:n lauantai-illan kierrosta: Kapanen osui, Ovetškin turhautui – yhdessä ottelussa syntyi 13 maalia",
       "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true",
@@ -13422,6 +13390,36 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-05T22:34:06Z",
+      "urls": [
+        {
+          "sign": "f2338f79db2d3b22dd3082eab55bb9777555c295c50ec8fd9878c12b555c3213",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä iski lauantaina droonilla joulukuusta kuvanneisiin ihmisiin Zaporižžjassa – loukkaantuneiden joukossa lapsia",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-05T23:11:37Z",
+      "urls": [
+        {
+          "sign": "1ae1ede386553b0508dad6268dd3e1c6a019da92a66cf3d92df4b82c9702597c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Luigi Mangione pyysi anteeksi Thompsonin perheeltä ja kiisti olevansa sankari",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
