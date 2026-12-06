@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-06T02:00:15Z",
+  "updated": "2026-12-06T02:33:50Z",
   "entries": [
     {
       "updated": "2026-12-05T12:07:07Z",
@@ -885,21 +885,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-03T08:51:40Z",
-      "urls": [
-        {
-          "sign": "edd38649d911d06bc9d4b03d7cc1ac219f4265cd7b18933d705586a3796ed9a2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Keski-Suomen käräjäoikeus vangitsi naisen epäiltynä kuolemaan johtaneen kerrostalopalon sytyttämisestä Jyväskylässä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-03T10:52:00+02:00",
@@ -5451,21 +5436,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-04T12:09:44Z",
-      "urls": [
-        {
-          "sign": "3435885e3b33b60a367cd6bdafbeb88c0597b0204b76409c9b6ed6e28eb329e1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin poliisi varoittaa lompakovarkaista, jotka lähestyvät iäkkäitä auttamisen varjolla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-04T11:13:44Z",
@@ -13430,6 +13400,36 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-06T02:24:12Z",
+      "urls": [
+        {
+          "sign": "43ddcd8c54a9389ae3701b3620b24b9befc5749beef3028492f857b49c56b659",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi: henkilöauto ajautui väärälle kaistalle ja törmäsi rekkaan Viitostiellä Siilinjärvellä – kuljettaja kuoli",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-06T02:33:50Z",
+      "urls": [
+        {
+          "sign": "9be58569e8a7e16f873a4f1700e072762529eaa0c187a5ccd0b0c2a0f339762b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Britannian puolustusministeri Wes Streeting tukee esityksiä, joiden mukaan Nato-maat voisivat ampua alas Naton ilmatilaa uhkaavia venäläisohjuksia Ukrainan yllä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Yle Uutiset"
     }
   ]
