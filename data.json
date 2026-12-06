@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-06T02:33:50Z",
+  "updated": "2026-12-06T03:15:00Z",
   "entries": [
     {
       "updated": "2026-12-05T12:07:07Z",
@@ -81,7 +81,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-06T01:09:04Z",
+      "updated": "2026-12-06T03:07:26Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -767,23 +767,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-03T07:59:39Z",
-      "urls": [
-        {
-          "sign": "1a7a54928984b978835cdcb803f356dbf6b80bab48ed7a284315368ea124799d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV:n Kiekkoraati pitää Jokereita ja Kärppiä putoamisvaarassa SM-liigassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-03T08:39:23Z",
       "urls": [
         {
@@ -816,24 +799,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-03T07:57:53Z",
-      "urls": [
-        {
-          "sign": "c9dad1ef7ff5f7f28be9213328cb460e8a07153a4b654028784ba82cd47c7266",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-03T11:00:00+02:00",
@@ -13431,6 +13396,40 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-06T03:15:00Z",
+      "urls": [
+        {
+          "sign": "23a54ed3e87e5f1f6627c867fe2250109a3bed79229fcca8c7569d6c68f5770b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "103-vuotias lotta Aino Ryhänen kertoo sota-ajasta ja Karjalan kodin menetyksestä – sai kutsun itsenäisyyspäivän veteraanijuhlaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-06T03:00:00Z",
+      "urls": [
+        {
+          "sign": "f9237c2a2b5cf0949d04fcd6b18ff771077e454bd09ca39a844e5f7c1b9bf72c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV näyttää itsenäisyyspäivän juhlallisuudet suorana aamusta Linnan juhliin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
