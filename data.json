@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-09T02:00:35Z",
+  "updated": "2026-12-09T02:17:45Z",
   "entries": [
     {
       "updated": "2026-12-08T16:30:33Z",
@@ -5690,21 +5690,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-07T15:07:15Z",
-      "urls": [
-        {
-          "sign": "d163b1f51bb4e8cec5206589656d882c20f8a109c12cf12501ac6580fad917e9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltalaisräppäri Pitbull konsertoi joulukuussa Helsingissä – testaa, muistatko hänen hittikappaleidensa lyriikat",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-07T17:00:00+02:00",
@@ -13579,6 +13564,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-09T02:17:45Z",
+      "urls": [
+        {
+          "sign": "218af694ca43d57ee61c3cf8b3a4a97e2d72a0ad89484028c704bb79f246fcb8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Saksi-Anhaltin osavaltioparlamentti valitsi AfD:n Ulrich Siegmundin osavaltion pääministeriksi – ensimmäinen äärioikeistolainen osavaltionjohtaja Saksassa sitten toisen maailmansodan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
