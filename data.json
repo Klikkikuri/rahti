@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-10T02:11:41Z",
+  "updated": "2026-12-10T04:35:00+02:00",
   "entries": [
     {
       "updated": "2026-12-09T17:43:45Z",
@@ -760,23 +760,6 @@
       "title": "Lukijat jakoivat kuvia itsenäisyyspäivästään – kynttilöitä, Linnan juhlia ja veteraanien muistelua",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-06T21:00:00+02:00",
-      "urls": [
-        {
-          "sign": "e4df0e8a62f40a810e47c5f6cfa3e2c32a56b51b442ff2b15999415d9ebfd9d0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -13522,6 +13505,23 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-10T04:35:00+02:00",
+      "urls": [
+        {
+          "sign": "aaf42a36dbf58615cff7e96ce47785010a4d1d10534ec71cff206281f294ec1f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "EU:n neuvosto ja parlamentti sopivat alustavasti digitaalisesta eurosta – kauppojen hyväksyttävä käteinen, jäsenmaiden turvattava sen saatavuus",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
