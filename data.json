@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-11T02:23:10Z",
+  "updated": "2026-12-11T03:03:45Z",
   "entries": [
     {
       "updated": "2026-12-11T00:53:44Z",
@@ -1891,23 +1891,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-08T18:16:47Z",
-      "urls": [
-        {
-          "sign": "51f2695e3d9d4a3bdf0df3e37c1075d41961352fc408d1b49be110bafc93c821",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Asiantuntija Penttilä arvioi, ettei Suomen ja Ukrainan välille ole vielä syntynyt säröä, mutta Itämeren iskujen suhteen painotuserot ovat selvät",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-08T19:05:00+02:00",
@@ -6065,21 +6048,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-09T17:55:31Z",
-      "urls": [
-        {
-          "sign": "76ad32f6f78ed1d84f30813d0af92cf2ea533a82aa38a9e681b344bfcb89b3ce",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Olli Jokinen aloitti Biel-Biennen päävalmentajana tappioilla – joukkue on Sveitsin liigassa toiseksi viimeisenä ja päästänyt sarjassa eniten maaleja",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-09T19:58:56Z",
@@ -13592,7 +13560,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-11T02:15:51Z",
+      "updated": "2026-12-11T03:02:18Z",
       "urls": [
         {
           "sign": "3fc2f4946cf528e672395604e586598daf745bd3f509e8bd3e53ad620f27b1ec",
@@ -13601,9 +13569,11 @@
           ]
         }
       ],
-      "title": "Puolustusvoimat rajoittaa tilapäisesti liikkumista itäisellä Suomenlahdella mahdollisen lennokkitorjunnan vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
+      "title": "Puolustusvoimat purki itäisen Suomenlahden tilapäiset rajoitusalueet",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -13622,6 +13592,53 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-11T03:00:59Z",
+      "urls": [
+        {
+          "sign": "0f8c8c4c6fee943e059607e270ae449526fd6b3959041a5596a38a56f64d7a54",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Joulumantelin 11. luukku: Joulumuoritrio Haparoi julkaisi jouluparodian Erika Vikmanin Syntisten pöydästä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-11T03:03:45Z",
+      "urls": [
+        {
+          "sign": "5b1bc85642944595257849ef15d7f764f49f957b13cdfc58989186ed7c83a75a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Laura Arffman itki Amazing Race Suomi -ohjelman ruokatehtävässä – ei halunnut oksentaa ruokaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-11T03:00:00Z",
+      "urls": [
+        {
+          "sign": "05443fdc70a29788a3ca3bc5968b70d900cdd9f6e095ac52ba579b34c896cb4f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Valtiovarainministeri Purra arvosteli vanhempia, joiden rahat eivät riitä lasten ruokaan – Susanna kertoo jättäneensä itse syömättä pojilleen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
