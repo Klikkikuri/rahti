@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-11T02:55:00+02:00",
+  "updated": "2026-12-11T02:23:10Z",
   "entries": [
     {
       "updated": "2026-12-11T00:53:44Z",
@@ -1525,21 +1525,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-08T14:53:31Z",
-      "urls": [
-        {
-          "sign": "afcad697d151faed32ad22b69b27825cf0959c67ade6d363290a325958432e7d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Apulaisoikeusasiamies huomautti Saamelaisalueen koulutuskeskusta saamenkäsityökurssin perumisesta ulkopuolisen ryhmän näkemysten vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-08T18:45:00+02:00",
@@ -5919,21 +5904,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-09T17:52:54Z",
-      "urls": [
-        {
-          "sign": "c7c06a1cb7ac22973a3fd4040cbd4dcf7643c92612a4fd2015997d16cdcfab6a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Expressen: Prinssessa Estellen koulun työntekijän väitetään lyöneen oppilasta – rehtori vahvistaa välikohtauksen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-09T17:23:44Z",
       "urls": [
         {
@@ -6047,21 +6017,6 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-09T17:40:35Z",
-      "urls": [
-        {
-          "sign": "bf954d71408516b4beee8381868519116d5140e61667b87d9cae13587200c246",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sähkön hinta nousi Euroopassa hintakattoon – Bloombergin Blas: syynä ennustevirheet, ei Iranin sota",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -13620,6 +13575,53 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-11T01:54:56Z",
+      "urls": [
+        {
+          "sign": "1eb5ef14ebea35a9b0686e40d4586b1b968a09b740fb9084d05a62e90c935745",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustusvoimat asetti perjantaina varotoimena tilapäisen ilmailu- ja merirajoitusalueen itäiselle Suomenlahdelle lennokkien torjuntaa varten",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-11T02:15:51Z",
+      "urls": [
+        {
+          "sign": "3fc2f4946cf528e672395604e586598daf745bd3f509e8bd3e53ad620f27b1ec",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustusvoimat rajoittaa tilapäisesti liikkumista itäisellä Suomenlahdella mahdollisen lennokkitorjunnan vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-11T02:23:10Z",
+      "urls": [
+        {
+          "sign": "2a944b4217cba58d0d27929c90558930227aa82a0bac31812425c992b8429e77",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nasa julkaisi ensimmäiset kuvat uudella Nancy Grace Roman -avaruusteleskoopilla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
