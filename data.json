@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-13T01:01:07Z",
+  "updated": "2026-12-13T04:26:00+02:00",
   "entries": [
     {
-      "updated": "2026-12-12T21:55:34Z",
+      "updated": "2026-12-13T02:10:18Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -901,21 +901,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-09T17:58:08Z",
-      "urls": [
-        {
-          "sign": "d701524482b8a2bc1e06af557348b0d1e9703d5eee0f2b20c34ba7fbdd3d773e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Axios: FBI:n johtaja Patel tapasi Moskovassa FSB:n johtajan Bortnikovin",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-09T18:03:51Z",
       "urls": [
         {
@@ -991,21 +976,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-10T00:16:00+02:00",
-      "urls": [
-        {
-          "sign": "f5231e0af69c4762eafdbb161e70d2fb246b1429d7b7da6452d9061f4e719a7f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltojen keskuspankki nosti ohjauskoron 4,00–4,25 prosenttiin – Trump vaati laskua",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-09T21:21:27Z",
@@ -13692,6 +13662,36 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-13T04:26:00+02:00",
+      "urls": [
+        {
+          "sign": "d4732f292d2608fa786d2bfa04f0638fd4880ec9747018073f93f677ea832189",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump: Putin osallistuu Miamin G20-huippukokoukseen etäyhteydellä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-13T02:02:55Z",
+      "urls": [
+        {
+          "sign": "1a638bbfd4632b962cce1fa350872e16911fe1335690dc2e0758fbe62acfe2dc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump: Putin osallistuu G20-huippukokoukseen etänä – Zelenskyiä ei kutsuttu",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
