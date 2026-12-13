@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-13T00:13:59Z",
+  "updated": "2026-12-13T00:27:29Z",
   "entries": [
     {
       "updated": "2026-12-12T21:55:34Z",
@@ -926,21 +926,6 @@
         }
       ],
       "title": "NovaGen Data vetäytyi Kouvolan Voikkaan datakeskushankkeesta liiketaloudellisista syistä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-09T17:54:55Z",
-      "urls": [
-        {
-          "sign": "16b9acdb1befe1a93baf997202bc6c1684a9be49e575e28e20878b47ad964671",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ylen meteorologi: Etelä-Suomeen voi kertyä loppuviikolla paikoin jopa 30 senttiä lunta – Fintraffic varoittaa huonosta ajokelista",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
@@ -13690,6 +13675,23 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-13T00:27:29Z",
+      "urls": [
+        {
+          "sign": "339deacd7f7773e521365d7f60deb5d6cfa78f18e7c9ccce00a2f26669e0d99e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kanada ja Intia solmivat Ottawassa kauppasopimuksen, joka leikkaa tai poistaa tulleja yli 95 prosentilta maiden välisestä kaupasta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
