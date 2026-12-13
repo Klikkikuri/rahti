@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-13T03:30:18Z",
+  "updated": "2026-12-13T04:00:26Z",
   "entries": [
     {
       "updated": "2026-12-13T02:10:18Z",
@@ -20,38 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-11-22T04:00:00Z",
-      "urls": [
-        {
-          "sign": "2a2a1ba527b87e5c906a74b517dfbc7ae4abaf903a11ca2378038af5402e99e0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Thaimaalaisten marjanpoimijoiden ihmiskauppatapaus saa muistolaatan Suolahdessa – aktivisti Junya Yimprasert saapuu 5. joulukuuta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Äks"
-    },
-    {
-      "updated": "2026-11-22T04:01:19Z",
-      "urls": [
-        {
-          "sign": "2311546feaab7bc0256f24be9fb7a4f2849fed92394c6c4f5c0cd66492c21c20",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pääkirjoitus: Thaimaalaisten marjanpoimijoiden hyväksikäyttö ei ole kadonnut – ÄKS:n päätoimittaja vaatii yrityksiltä vastuuta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-11-22T19:21:58Z",
@@ -958,23 +926,6 @@
       "title": "Metan Muse-tekoälyagentti saapui Suomeen – Reutersin mukaan yksityisyyshuolet painavat myös yhtiön työntekijöitä",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-09T18:00:27Z",
-      "urls": [
-        {
-          "sign": "940ab58b8f4a70982b23975bbaf386d799b5c1267b80707942865682c24ffd41",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Grönlannin pääministeri: Yhdysvallat ei ole ilmoittanut kahden uuden tukikohdan aikataulusta – Grönlanti tavoittelee Naton operaatiota",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
       "outlet": "Yle Uutiset"
     },
     {
@@ -6928,21 +6879,6 @@
         }
       ],
       "title": "Aftonbladetin mukaan Thomas Quickina tunnettu Sture Bergwall kuoli 76-vuotiaana",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-11T14:31:39Z",
-      "urls": [
-        {
-          "sign": "65b11a14c3544feff512d0d1ff242141c4e2e7fafde5deb2fbef199642ef2fd6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Politiikan puskaradio: Toimittajat arvostelevat eduskunnan vuosittain jakamia 50 miljoonan euron joululahjarahoja – Viro lakkautti vastaavan käytännön vuonna 2023 korruptioon viittaavana toimintana",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -13707,6 +13643,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-13T03:30:35Z",
+      "urls": [
+        {
+          "sign": "9b9b78f93adebb7614f5611d595da0162da7fd3c6d805f763bf171d5a769dc80",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin Käpylän peruskoulun opettaja joutui puhutteluun kieltäydyttyään antamasta oppilaalle armovitosta – opettajat kertovat Ylelle kokemastaan painostuksesta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-13T04:00:26Z",
+      "urls": [
+        {
+          "sign": "6405b9e2ea54d342c92037dd317f675242671d472921f8c9ed2da46d67af7f44",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Iltalehti"
     }
