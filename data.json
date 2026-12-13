@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-13T21:20:07Z",
+  "updated": "2026-12-14T00:12:00+02:00",
   "entries": [
     {
       "updated": "2026-12-13T21:03:59Z",
@@ -1156,23 +1156,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-10T14:24:00+02:00",
-      "urls": [
-        {
-          "sign": "39e2835c337afbab84a7b783c66e06270f45edf66348a54d755c0e7d73bd3f63",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Rajavartiolaitos epäilee rikollisryhmän käyneen vilpillisesti kielitutkinnoissa Suomen kansalaisuutta hakeneiden puolesta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-10T11:51:02Z",
@@ -2498,21 +2481,6 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-10T17:31:19Z",
-      "urls": [
-        {
-          "sign": "417f7a3a14a2bad64f5dee61e99077dea58dab2c5588d9471e892a3e4812efe5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin poliisi: Keskuskirjasto Oodiin kohdistunut pommiuhkaus oli perätön – poliisi otti epäillyn miehen kiinni",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -7353,21 +7321,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-12T12:44:04Z",
-      "urls": [
-        {
-          "sign": "6088a0ab5a552b38635d187079f6008d726970657a014b83e5a83bc044e72296",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump kutsui Melaniaa 'erittäin vaikeaksi naiseksi' Congressional Ball -tilaisuudessa – kehui sitten loistavaksi",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-12T11:38:41Z",
@@ -13707,6 +13660,55 @@
       "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-13T21:30:31Z",
+      "urls": [
+        {
+          "sign": "bf4cf258df62d3648f94507a897b9dd573a574c6e772c8f0bd2bd045ac21093d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin osallistuu Miamin G20-huippukokoukseen etänä – Zelenskyi jäi ilman kutsua, vaatii muistamaan sodan aloittajan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-13T22:00:00Z",
+      "urls": [
+        {
+          "sign": "8ce4eb6d1040eaa2dfa6be4a71c5b689edc10870fb0b91abfad97b3cb6290c36",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV Uutisten viikon 51 horoskooppi: tekoäly laati ennusteet kaikille 12 tähtimerkille",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-14T00:12:00+02:00",
+      "urls": [
+        {
+          "sign": "6a06de5c00ef7f205656d4f672fa8fbd994bef759198c21b61631104571d97b6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Geminidiparvesta voi nähdä jopa 70 tähdenlentoa tunnissa maanantain vastaisena yönä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
