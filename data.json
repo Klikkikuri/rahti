@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-13T04:00:26Z",
+  "updated": "2026-12-13T04:16:00Z",
   "entries": [
     {
       "updated": "2026-12-13T02:10:18Z",
@@ -2057,21 +2057,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-10T09:04:35Z",
-      "urls": [
-        {
-          "sign": "d30ee8f55ae3961bd47f7913bc640c60dc23739a7896a08736d693eea5d44200",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Nicky Hilton Rothschild puolusti lastenhoitajan hummerisalaattia koskevaa kommenttiaan: kyse oli käytöstavoista, ei rahasta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-10T09:11:44Z",
       "urls": [
         {
@@ -2085,23 +2070,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-10T09:15:00Z",
-      "urls": [
-        {
-          "sign": "83e3f0893f29630bdf3d952b0afe7c8f6eaaeaf037b27f87a5524dcec090cba8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomalaistutkijat: Älyvaate voi tunnistaa ADHD-oireita lasten liikkeistä kotona ja koulussa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-10T10:18:39Z",
@@ -6559,23 +6527,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-11T14:38:29Z",
-      "urls": [
-        {
-          "sign": "d5a8a573e1d75c728a43eb20043dd8c32622486600371a690c4f100a385a2ca4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Entinen Veikkausliiga-hyökkääjä Niki Helenius sairastui ALS-tautiin – FC Lahti aloitti keräyksen perheen tueksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-11T13:28:27Z",
@@ -13677,6 +13628,55 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-13T04:00:44Z",
+      "urls": [
+        {
+          "sign": "56b35faa845579591fe28df4b82e00369526a951518fbf756b20919c96c288d0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vanhemmat kertovat kauneusklinikan leikkauksen jälkeen kuolleen Olivia-tyttärensä viimeisistä päivistä – dokumentti tänään Katsomossa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-13T03:59:00Z",
+      "urls": [
+        {
+          "sign": "629fe3579e9a6ac3026fb3facec461a1c9d4ef3de28ca8d13cc3498317c579a7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pelastakaa Lapset analysoi yli 85 000 pimeän verkon foorumiviestiä lasten seksuaalisesta hyväksikäytöstä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-13T04:16:00Z",
+      "urls": [
+        {
+          "sign": "b3fb7633f8466a93098ccf092f88638aca09d9b960dd70bf5dc4c46b6dc6cb80",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Karfin perheen vanhin lapsi kiistää MTV:lle eristämisväitteet ja kertoo olojen olleen pääosin hyvät",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
