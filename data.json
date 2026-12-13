@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-13T04:16:00Z",
+  "updated": "2026-12-13T04:55:00Z",
   "entries": [
     {
       "updated": "2026-12-13T02:10:18Z",
@@ -1132,23 +1132,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-10T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "ab380ad4942e29af35925030c6670deb59ebb2b2a702bdf8de8a0a1783841e95",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-10T01:04:00Z",
       "urls": [
         {
@@ -1901,23 +1884,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-10T09:18:42Z",
-      "urls": [
-        {
-          "sign": "2dedf9651b5fde9661b0f55e22cc96c6ead441972282b5552e86feb412eb483c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oikeuskansleri: Pääministeri Orpo ei ollut esteellinen Garden Helsinki -asiassa – MTV:n politiikan toimittaja arvioi, ettei kohu unohdu",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-10T09:57:43Z",
       "urls": [
         {
@@ -1993,23 +1959,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-10T09:55:24Z",
-      "urls": [
-        {
-          "sign": "5e86af090b8c8bd80ad3cc64309de868f2c3df865f05151ee944fe500011e789",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SM-liigassa Tappara ja Ässät vaihtoivat torstaina pelaajat Noivan ja Fabren – Kivi pitää kauppaa hyvänä, Niikko kritisoi Fabrea",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-10T13:09:00+02:00",
@@ -6480,21 +6429,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-11T14:39:15Z",
-      "urls": [
-        {
-          "sign": "8acf0bd45c79926c28ee305d1c33ab499e7086882ad3c699c2357496ee6d8e5c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Isossa-Britanniassa selvitetään mahdollista laajaa tietomurtoa – ulkoministeriön mukaan ulkoministeri Elina Valtosen passi on uusittu ja muidenkin suomalaisten passitietoja on voinut vuotaa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-11T09:03:15Z",
@@ -13672,6 +13606,70 @@
         }
       ],
       "title": "Karfin perheen vanhin lapsi kiistää MTV:lle eristämisväitteet ja kertoo olojen olleen pääosin hyvät",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-13T04:55:00Z",
+      "urls": [
+        {
+          "sign": "4c9689563224192ee5fbfafe0725a1bdc28161cf842a81f5fc710afe98e00b3f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kaksospojan sydän leikattiin auki vuoden iässä – äiti vaatii matalampaa kynnyksen apua vakavasti sairaiden lasten perheille",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-13T04:32:53Z",
+      "urls": [
+        {
+          "sign": "c683a4e8bc89cdd7c78e2775bac387cbb5cadce0ae4128576a1af26ff431db50",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vakuutusyhtiö Turva: Edullinen tuulilasin iskemätarra voi auttaa välttämään lasinvaihdon",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-13T06:53:00+02:00",
+      "urls": [
+        {
+          "sign": "89835da8b327b48df11e1918e278ca1c21ebcbf0dd29acb5d82d198aa5bd78d5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lauantaiaamuna räjähdetehtaan räjähdys Serbiassa Belgradin lähellä surmasi useita ja vaurioitti lähes koko asuinalueen; kymmeniä ihmisiä on sairaalassa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-13T04:55:00Z",
+      "urls": [
+        {
+          "sign": "21b0552922203c044b9b35070415045c07369af26e11f2a7a04e6a3af9daa981",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Asiantuntija Lasse Kukkonen: HIFK:n avausmaali Kärppiä vastaan saattoi olla suunniteltu etukäteen",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
