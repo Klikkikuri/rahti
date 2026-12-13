@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-13T04:26:00+02:00",
+  "updated": "2026-12-13T03:00:00Z",
   "entries": [
     {
       "updated": "2026-12-13T02:10:18Z",
@@ -13692,6 +13692,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-13T03:00:00Z",
+      "urls": [
+        {
+          "sign": "b5a8945d7f304f1ee144e2609c2c8ee3b49f2bc6db5888ad53d12d1da4b48101",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kosken Laulu tulkitsee Pilven Piirtäjien Talviunta Joulumantelin 13. luukussa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Äks"
     }
   ]
 }
