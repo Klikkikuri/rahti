@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-14T01:52:19Z",
+  "updated": "2026-12-14T02:33:44Z",
   "entries": [
     {
       "updated": "2026-12-14T01:52:19Z",
@@ -1530,23 +1530,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-10T15:58:00+02:00",
-      "urls": [
-        {
-          "sign": "f2286ee4d7df37b013cb5621e67000c316aa8350e1a2b464a067800fa4c97746",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-10T14:55:21Z",
@@ -7285,23 +7268,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-12T13:18:02Z",
-      "urls": [
-        {
-          "sign": "d31a0a2341f04a5c302c628bb6f2e748f8b3e31961a37771f4c2df55e18b2993",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Osallistujan arvion mukaan yli 50 auton muistoajelu kulki Oulussa Limingantullin onnettomuudessa kuolleiden nuorten muistoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-12T13:06:00Z",
       "urls": [
         {
@@ -9468,7 +9434,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-13T23:07:18Z",
+      "updated": "2026-12-14T02:19:26Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -9477,8 +9443,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel hyökkäsivät Iraniin, Iran iski vastaan – Iltalehti seuraa sotaa Lähi-idässä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iranin ylin johtaja Khamenei sai surmansa, Iran iski vastaan – Iltalehti seuraa sotaa hetki hetkeltä",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -13704,6 +13670,36 @@
         }
       ],
       "title": "Venäläinen kaasuyhtiö Novatek tarjoaa Kiinalle LGN:tä alennuksella Euroopan-kaupan sulkeutuessa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-14T04:30:00+02:00",
+      "urls": [
+        {
+          "sign": "121a00746dc73e8a90d6b721f4b56e741563e60411c257c89db7e0fa566fbebf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Maanjäristys vaati kymmeniä kuolonuhreja Kiinan Gansussa, pelastustyöt jatkuvat",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-14T02:33:44Z",
+      "urls": [
+        {
+          "sign": "88f5c1d6bc5e0d2cd1f20b996079ff604b2f1c7812d719b0304bcabd6b40551e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kiinan valtionmedia: maanjäristys vaati kymmeniä ihmishenkiä Luoteis-Kiinassa",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
