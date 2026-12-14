@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-14T03:00:10Z",
+  "updated": "2026-12-14T03:30:40Z",
   "entries": [
     {
       "updated": "2026-12-14T01:52:19Z",
@@ -907,21 +907,6 @@
         }
       ],
       "title": "KKV esittää Posti-konsernille 83,3 miljoonan euron seuraamusmaksua määräävän markkina-aseman väärinkäytöstä – Posti kiistää esityksen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-10T08:15:13Z",
-      "urls": [
-        {
-          "sign": "a62aee4e1e8f1b1bbfa03f085c80e64628f0743b5e0df8dba33b834c7bfb4e95",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oikeuskansleri: Orpo ei ollut esteellinen Garden Helsingin ja Valmet Automotiven tukipäätöksissä",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
@@ -7300,23 +7285,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T13:31:56Z",
-      "urls": [
-        {
-          "sign": "cf489425e326b18c7893b2be3636af72ddc03d7ab25e8bbd12e1377f4fbb459a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin Vallilassa avautunut Joulutehdas-joulutori sai kritiikkiä hiljaisesta avajaisviikonlopusta – järjestäjä kiistää markkinointipuutteet ja vetoaa sateeseen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-12T13:51:53Z",
@@ -13722,6 +13690,38 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-14T03:30:40Z",
+      "urls": [
+        {
+          "sign": "df805204d75dbfe0ff32ad38532a07056d69cb79f0b26be4e38caa5bb9637473",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "WhatsApp alkaa varoittaa tuntemattomien lähettäjien huijausviesteistä – käyttäjä kytkee ominaisuuden itse päälle",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-14T03:30:39Z",
+      "urls": [
+        {
+          "sign": "ebc4308568fa789aa0cc81f18845ea47e40a85a6c8fad58fde9dd01e8d7982d0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Testi: tekoälyagentit löytävät halvimmat joululahjat, mutta maksun vahvistaa ihminen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
