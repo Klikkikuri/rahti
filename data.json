@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T13:09:35Z",
+  "updated": "2026-12-15T13:19:06Z",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -2607,21 +2607,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-12T15:46:36Z",
-      "urls": [
-        {
-          "sign": "329beed2cede6477e3418e21289495e14c13c91134d13c1a413f9c91dac05027",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi otti kiinni miehen junasta Seinäjoen asemalla – matkustaja kertoo, ettei vaunussa tiedetty aseesta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-12T18:42:00+02:00",
@@ -6777,7 +6762,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-14T11:02:00+02:00",
+      "updated": "2026-12-15T15:16:00+02:00",
       "urls": [
         {
           "sign": "b060c337c4f321ab21a4226fa0e7471434e02a13428f99cb1d06ff27196cdfad",
@@ -6786,7 +6771,7 @@
           ]
         }
       ],
-      "title": "Vallilan The Train Factoryn ravintolamaailmassa osa yrittäjistä kertoo hiljaisista asiakasmääristä, kiinteistöyhtiön pääomistaja sanoo useimmilla menevän hyvin",
+      "title": "Vallilan The Train Factoryn ravintolamaailmassa osa yrittäjistä kertoo hiljaisista asiakasmääristä – kiinteistöyhtiön pääomistaja sanoo useimpien ravintoloiden menevän hyvin",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -7092,7 +7077,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-15T13:00:49Z",
+      "updated": "2026-12-15T13:16:37Z",
       "urls": [
         {
           "sign": "20899d1f5c0c67541a211a26dbb45c1ac5877ff700ea54211f08e7137c85f139",
@@ -7101,7 +7086,7 @@
           ]
         }
       ],
-      "title": "Stubb varoitti tekoälykatastrofista G20-huippukokouksessa Miamissa – Merz kysyi Lavrovilta Venäjän sotilasuhreista",
+      "title": "Stubb varoitti tekoälykatastrofista G20-huippukokouksessa Miamin lähellä – Saksan liittokansleri Merz kysyi Lavrovilta Venäjän sotilasuhreista",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -13856,7 +13841,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-15T12:33:29Z",
+      "updated": "2026-12-15T13:16:57Z",
       "urls": [
         {
           "sign": "7b314d94da52f587a85ab5d4750ad09964bd5ab58074c2621b4ea17d108d3bff",
@@ -13865,9 +13850,11 @@
           ]
         }
       ],
-      "title": "Wolt siirtää kaikki Suomen ruokalähettinsä työsuhteisiin vuoden 2027 alusta, uutisoi Helsingin Sanomat",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
+      "title": "HS: Wolt alkaa pidättää Suomen ruokalähettien palkkioista verot ja eläkemaksut – yhtiö kiistää työsuhteen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14064,6 +14051,21 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T13:19:06Z",
+      "urls": [
+        {
+          "sign": "a5f710c4f6a9fa798c136f17beaabcbd4cc097a8c1badd508fab30d1836b042b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lancia palaa rallin MM-sarjan pääluokkaan ensi kaudella – Rossel ja Grjazin ajavat Rally1-autoilla",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
