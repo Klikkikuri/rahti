@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T17:30:00+02:00",
+  "updated": "2026-12-15T15:44:53Z",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -1345,21 +1345,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T07:25:14Z",
-      "urls": [
-        {
-          "sign": "9297a85ae13ee6f1c7082e26411150b0ac6cee26c46806974046a71bee2acce8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Aaltola: Lapin itärajavierailu lisäsi europarlamentaarikkojen ymmärrystä Suomen paineesta – toivoo EU-rahoitusta pohjoiseen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-12T10:00:00+02:00",
@@ -5617,21 +5602,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-14T08:20:02Z",
-      "urls": [
-        {
-          "sign": "e43d63ffdbbdc33c9e4258962eb03f70ae2970ac21e5b70fc34be7e5d3d866b2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sadat tuhannet protestoivat Yhdysvalloissa metrossa pahoinpidellyn Liang Jie Cain surman vuoksi – Trump pitää epäillyn suunniteltua tuomiota liian lievänä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-14T08:07:53Z",
       "urls": [
         {
@@ -5858,21 +5828,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T08:31:46Z",
-      "urls": [
-        {
-          "sign": "ebf9588bfb7e7567f64dd3dbea937d71c2405e28961f57adc74ff02c02e5974c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tuija Pehkonen julkaisi hääkuvia seitsemän vuoden takaa – viettää 7. hääpäiväänsä Eero Ettalan kanssa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T15:16:00+02:00",
@@ -6190,7 +6145,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-15T15:29:50Z",
+      "updated": "2026-12-15T15:42:00Z",
       "urls": [
         {
           "sign": "20899d1f5c0c67541a211a26dbb45c1ac5877ff700ea54211f08e7137c85f139",
@@ -6199,8 +6154,8 @@
           ]
         }
       ],
-      "title": "Yhdysvalloissa alkoi Trumpin isännöimä G20-huippukokous – presidentti Stubb varoitti tekoälykatastrofista, Saksan liittokansleri Merz kysyi Lavrovalta venäläisten sotilaiden uhraamisesta",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Trumpin isännöimä G20-huippukokous alkoi Yhdysvalloissa – presidentti Stubb varoitti tekoälykatastrofista, Saksan liittokansleri Merz kysyi Lavrovalta venäläissotilaiden uhraamisesta",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14068,6 +14023,53 @@
         }
       ],
       "title": "Ferrarin tallipäällikkö Frédéric Vasseur jätti tehtävänsä maanantaina – huhujen mukaan Christian Horner on ykköskandidaatti seuraajaksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T15:39:47Z",
+      "urls": [
+        {
+          "sign": "f38feb58733a09a3648e52e7f21f2d5cdef86d417228f28048502e8c72cf89c8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Euroopan tiedustelupalvelut arvioivat: Venäjä haluaa luoda kaaosta Nato-maissa mutta välttää laajempaa sotaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T15:35:03Z",
+      "urls": [
+        {
+          "sign": "448621987effc72f91d5d3e145f54fd7a34db6f4ebe2921d10366cc26677b3c0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Emeritusprofessori Olli Mäenpää vaatii lakimuutosta, jolla kuntien omistamat osakeyhtiöt saatetaan osittain julkisuuslain piiriin – taustalla Business Lahden suljettu toimitusjohtajahaku",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-15T15:44:53Z",
+      "urls": [
+        {
+          "sign": "c9628e6f76d4a59dc9a52999ce7b813b95a430c18713a1e2961e19dfbe64f7b8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Avengers: Doomsday saa Suomen-ensi-iltansa 16. joulukuuta – Finnkinon yönäytökset alkavat kello 01.01",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
