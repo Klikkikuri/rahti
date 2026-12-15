@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T15:11:23Z",
+  "updated": "2026-12-15T17:30:00+02:00",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -1146,21 +1146,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-12T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "2dab0b2e9238231c9437ef4df810fa779e0bd646aa98265f09cbfef54d3915b3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HS 50 vuotta sitten 12.12.1976: Risto Jarvan Rhodoksella kuvattu Loma saa ensi-iltansa ja tuo kesäistä tunnelmaa kaamokseen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-12T03:00:55Z",
       "urls": [
         {
@@ -1296,23 +1281,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T07:01:38Z",
-      "urls": [
-        {
-          "sign": "843e5283df541cbdc50e66f780350abde02a9c3dca0f612047dcf4bfc5517fd4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Räjähdetehtaan räjähdys Serbiassa loukkasi satoja – asukkaita evakuoidaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-12T09:10:00+02:00",
@@ -2564,7 +2532,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-14T19:15:46Z",
+      "updated": "2026-12-15T15:25:24Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -2573,7 +2541,7 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran iski vastaan, Iltalehti seuraa Lähi-idän tilannetta hetki hetkeltä",
+      "title": "Yhdysvallat ja Israel hyökkäsivät Iraniin – Iran iski vastaan, Iltalehti seuraa Lähi-idän tilannetta",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -5381,21 +5349,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-14T08:13:00Z",
-      "urls": [
-        {
-          "sign": "8f9600a076821c2edf2f029fe5b7e01922791707351016688512302cc6dcc9d7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Maratonin Euroopan-mestari Alisa Vainio aloittaa valmennusyhteistyön brittivalmentaja Jordan Donnellyn kanssa – yhteistyö Jarmo Viskarin kanssa päättyy",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-14T08:19:03Z",
       "urls": [
         {
@@ -5490,21 +5443,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T08:11:59Z",
-      "urls": [
-        {
-          "sign": "a6a1eda967d0888eacda1cda9741f55e472f9a0e515c0f5b046d80c5beefb42d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pelicans erotti päävalmentaja Sami Kapasen – Andreas Johansson seuraajaksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-14T08:05:26Z",
@@ -6252,7 +6190,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-15T14:31:04Z",
+      "updated": "2026-12-15T15:29:50Z",
       "urls": [
         {
           "sign": "20899d1f5c0c67541a211a26dbb45c1ac5877ff700ea54211f08e7137c85f139",
@@ -6261,7 +6199,7 @@
           ]
         }
       ],
-      "title": "Yhdysvalloissa alkoi G20-huippukokous – presidentti Stubb varoitti tekoälykatastrofista, Saksan liittokansleri Merz kysyi Lavrovalta Venäjän sotilasuhreista",
+      "title": "Yhdysvalloissa alkoi Trumpin isännöimä G20-huippukokous – presidentti Stubb varoitti tekoälykatastrofista, Saksan liittokansleri Merz kysyi Lavrovalta venäläisten sotilaiden uhraamisesta",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14069,6 +14007,70 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-15T17:30:00+02:00",
+      "urls": [
+        {
+          "sign": "298597a162b0ce5b453067a2d7c80b1598e5ba23f466fd760532d029d6470fbc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-15T15:23:15Z",
+      "urls": [
+        {
+          "sign": "aa859eecc14278cf47a835b31f049b2e70e89d1dc40119a9286b1e37a7231747",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tukes: Suojis-kaulanauhoissa kuristumisvaara – Tokoi eCommerce vetää Xplora-älykellojen kaulanauhat takaisin ja kehottaa hävittämään ne",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T15:21:24Z",
+      "urls": [
+        {
+          "sign": "eba331a5b9c6287f2d7fe6ee6ba4a26c228cc025a502f8733c1d1405112d1c4a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä tehostaa Ukrainan droonien torjuntaa Pietarin seudulla palkkioilla ja uusilla ilmatorjuntatorneilla",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-15T15:16:32Z",
+      "urls": [
+        {
+          "sign": "c1dee29820786717dfd81d0617011c75d272f876b7cd274c58de679623ed724c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ferrarin tallipäällikkö Frédéric Vasseur jätti tehtävänsä maanantaina – huhujen mukaan Christian Horner on ykköskandidaatti seuraajaksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
