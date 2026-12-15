@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T21:13:42Z",
+  "updated": "2026-12-15T23:24:00+02:00",
   "entries": [
     {
       "updated": "2026-12-15T21:13:42Z",
@@ -1027,23 +1027,6 @@
       "urls": [
         {
           "sign": "e4fc051f8b487708cc3cf7315d41cd2cf62c548b0acdc7334804849767a69067",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T10:14:00+02:00",
-      "urls": [
-        {
-          "sign": "0a9d746b4e9266af6263a55880be9a28c14694ffc52e984049d0c1d9816e408b",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
@@ -5791,7 +5774,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-15T19:36:46Z",
+      "updated": "2026-12-15T21:14:45Z",
       "urls": [
         {
           "sign": "f4d9109e2a72061a4b862b68b0921a479bda8e3b285d9c0ed575119544cddc9e",
@@ -5800,8 +5783,8 @@
           ]
         }
       ],
-      "title": "Stubb varoitti tekoälykatastrofista Miamin G20-kokouksessa – Trump kehotti Putinia ja Zelenskyitä sopimaan",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Euroopan johtajat vaativat Putinia lopettamaan sodan Miamin G20-kokouksessa – Stubb varoitti tekoälykatastrofista",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14066,6 +14049,21 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T23:24:00+02:00",
+      "urls": [
+        {
+          "sign": "bfc25e119c96dfa6dae4c701ce9909fcc8dcd670a71744df82d1bb8b30aef7e9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Minneapolisin syyttäjävirasto nosti toisen asteen murhasyytteen Yhdysvaltain rajavartioston agenttia vastaan Alex Prettin tammikuisesta ampumisesta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
