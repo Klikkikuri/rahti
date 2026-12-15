@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T23:06:01Z",
+  "updated": "2026-12-15T23:25:30Z",
   "entries": [
     {
       "updated": "2026-12-15T21:54:57Z",
@@ -1452,21 +1452,6 @@
       "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T15:13:02Z",
-      "urls": [
-        {
-          "sign": "d2d04d631182137891ebebe005963bac4c0acb7e274e95bfef6076a3ba10d108",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lapin keskussairaalan ylilääkäri: Rovaniemen matkailusesonki ruuhkauttaa päivystystä ajoittain – ulkomaalaisten osuus potilaista kasvaa joulua kohti",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-12T18:45:00+02:00",
@@ -14061,6 +14046,21 @@
         }
       ],
       "title": "G20-kokouksen yhteislausuma jättää Ukrainan mainitsematta – Ranskan presidentti Macron pitää sitä valitettavana",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-15T23:25:30Z",
+      "urls": [
+        {
+          "sign": "6252388b92975411b39da8e385941d9db4435af88381a6571a2c1aa5fa827797",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "EU-maiden johtajat kokoontuvat Brysseliin yksipäiväiseen huippukokoukseen – Espanjan vallanvaihdos lykkäsi budjettineuvottelut tammikuulle",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
