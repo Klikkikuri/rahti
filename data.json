@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T19:44:35Z",
+  "updated": "2026-12-15T19:59:50Z",
   "entries": [
     {
       "updated": "2026-12-15T18:51:31Z",
@@ -5172,7 +5172,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-15T19:23:31Z",
+      "updated": "2026-12-15T19:53:11Z",
       "urls": [
         {
           "sign": "20899d1f5c0c67541a211a26dbb45c1ac5877ff700ea54211f08e7137c85f139",
@@ -5181,8 +5181,8 @@
           ]
         }
       ],
-      "title": "Stubb varoitti Yhdysvalloissa G20-huippukokouksessa tekoälykatastrofista seuraavan puolen vuoden sisällä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "G20-huippukokous alkoi Yhdysvalloissa – Saksan liittokansleri Merz arvosteli Lavrovia Ukrainan sodasta, presidentti Stubb varoitti tekoälykatastrofista",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -6521,23 +6521,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-14T13:20:13Z",
-      "urls": [
-        {
-          "sign": "fc5d1b397df7cc572d6ddd6bef7160142697667e8253995f777f8b3ef5c98fbc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Video Trumpin kävelytyylistä nosti jälleen esiin terveyshuolia – Valkoinen talo on aiemmin kiistänyt väitteet",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-14T15:00:00+02:00",
@@ -12017,7 +12000,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-15T14:41:10Z",
+      "updated": "2026-12-15T19:56:15Z",
       "urls": [
         {
           "sign": "7db8c30e0a7e3cb558464165985fc20236b4edc827110e532ded6a4c54b83410",
@@ -14074,6 +14057,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-15T19:59:50Z",
+      "urls": [
+        {
+          "sign": "5faf3fd6290ad745c2e565f14cadc1ba4766fcf4a21f28db21a3171bdd22d26b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Radio Free Europe/Radio Libertyn mukaan kuvat näyttävät ilmatorjuntajärjestelmiä Putinin tyttären Katerina Tihonovan toimiston ympärillä Moskovan valtionyliopistolla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
