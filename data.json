@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T11:27:53Z",
+  "updated": "2026-12-15T13:42:00+02:00",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -1392,21 +1392,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-11T19:07:00+02:00",
-      "urls": [
-        {
-          "sign": "f7aa07f25203f3934d8982ce674531dd3bea8af2a8ada740561462d973adf553",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kokoomuksen sosiaaliturvaministeri Karoliina Partanen ja kansanedustaja Susanne Päivärinta vaativat eduskunnan joululahjarahoista luopumista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-12T02:00:00+02:00",
       "urls": [
         {
@@ -1469,21 +1454,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-11T16:32:13Z",
-      "urls": [
-        {
-          "sign": "8c1fe7582c92287acbe13db3cbf43fbd2535d3c7af3333a97cda19e76dc6fe68",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Britannia kieltää viisumit kaikilta Eritrean kansalaisilta, koska Eritrea ei ota vastaan karkotettuja kansalaisiaan",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-11T17:03:16Z",
@@ -1982,23 +1952,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-12T12:57:07Z",
-      "urls": [
-        {
-          "sign": "0b73a2ec4c753e02e139878d335e97d153e27e6e0f45c8e3a6bf1fdacdfb1efc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Belgradin lähellä räjähti varhain aamulla puolustusteollisuuden räjähdetehtaalla – viranomaiset kertovat kuolonuhreista ja loukkaantuneista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-12T10:14:00+02:00",
       "urls": [
         {
@@ -2311,23 +2264,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-12T12:56:15Z",
-      "urls": [
-        {
-          "sign": "02c0b84e93bb5ceec9b91d81b879c60b07e0de5d3d91a8e196fc931f222ce1f3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iskelmälaulaja Eila Pienimäki kuoli 87-vuotiaana Ikaalisissa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-12T12:31:36Z",
@@ -13152,7 +13088,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-15T11:58:00+02:00",
+      "updated": "2026-12-15T13:42:00+02:00",
       "urls": [
         {
           "sign": "b96ead1f98c9661b66263c82712284e058b3fd7a6a7df7e94d7aec57d5398483",
@@ -13161,8 +13097,8 @@
           ]
         }
       ],
-      "title": "Kaikki yhdeksän eduskuntapuoluetta jättivät eriävän mielipiteen sosiaaliturvakomitean loppumietintöön",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Sosiaaliturvakomitean loppumietintö: kaikki kahdeksan eduskuntapuoluetta jättivät eriävän mielipiteen",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14046,6 +13982,71 @@
       ],
       "title": "Suomessa ympäristövaikutusten arviointien määrä kolminkertaistui viidessä vuodessa – tutkijatohtori Laura Lakanen epäilee kiireen ja osaamispulan heikentävän laatua",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-15T07:59:08Z",
+      "urls": [
+        {
+          "sign": "eff59a4cfdbfcd1cb26e2b4a42a0a8336d75e6432ef68ee81d65a4fa62f5eec8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-15T13:33:00+02:00",
+      "urls": [
+        {
+          "sign": "3392301e8ef051836ba8d48844a606f57cce07d787e35285268e071a0ad6de42",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Wolt muuttaa kaikki Suomessa työskentelevät ruokalähettinsä työsuhteisiksi vuoden 2027 alusta viranomaisten linjausten vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-15T11:27:06Z",
+      "urls": [
+        {
+          "sign": "83b5a3174ce68a1033691a5b014f8c71a92027a10f3d04585a1a2be1d146611b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Meteorologi Pekka Pouta ennustaa etelärannikolle lauhaa ja loskaista talvea – valkean joulun mahdollisuus on noin 20 prosenttia",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-15T11:01:04Z",
+      "urls": [
+        {
+          "sign": "b0a7c3f7694c44a5654ffbf1452be7f9e75f0fda03fe43119eceb1abdd8313f2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kristillisdemokraattien kansanedustaja Peter Östman ei pyri viidennelle kaudelle eduskunnassa",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
     }
