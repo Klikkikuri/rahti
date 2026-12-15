@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T11:09:05Z",
+  "updated": "2026-12-15T11:27:53Z",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -1142,23 +1142,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-11T19:00:00+02:00",
-      "urls": [
-        {
-          "sign": "ffe818f6c62d207c13b88e6a8e6fa4d1ee330b114888cd1a55c009381372d709",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-11T20:05:57Z",
       "urls": [
         {
@@ -1563,21 +1546,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-11T16:21:46Z",
-      "urls": [
-        {
-          "sign": "ab0d1348eac292dc8105353967960b2dab36df7d0ba3abb96a5afc25cc559294",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ruoka-ammattilaiset: joulupöytä muuttuu kasvispainotteisemmaksi ja kansainvälisemmäksi – kerro, mitä sinun joulupöytääsi kuuluu",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-12T02:00:00+02:00",
@@ -5878,25 +5846,6 @@
         }
       ],
       "title": "Kiinan valtionmedia: maanjäristys vaati kymmeniä kuolonuhreja Luoteis-Kiinassa – pelastustyöt jatkuvat lumisateessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-14T03:00:06Z",
-      "urls": [
-        {
-          "sign": "fa7119008ed87aced0acc548cf72d35415e9f7402ba8a16492e5941cb7beb29c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        },
-        {
-          "sign": "f571633c0b4be84073f6137d4d86e631087237195775df215f1f2111599b5d3a",
-          "labels": []
-        }
-      ],
-      "title": "Pörssisähkön hinta nousee maanantaina yli 40 senttiin kilowattitunnilta",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14054,6 +14003,51 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T13:15:00+02:00",
+      "urls": [
+        {
+          "sign": "e6a9c4ff3638d09e7f36f4882c94e72ed6528e544ad50f3ac7fd4ea8b2672340",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukijan mielipide: Luokalle jääminen auttoi kirjoittajaa oppimaan",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-15T11:23:40Z",
+      "urls": [
+        {
+          "sign": "8d8c38efa61b532e150a3c75b7fffc201f4ba5da5f4cefd60c92cdff002e754a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Viking Line ja TT-Line avaavat tammikuun lopulla lauttareitin Helsingin Vuosaaresta Muugaan Viroon",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T11:27:53Z",
+      "urls": [
+        {
+          "sign": "741a51085e00c296a5ef13fdd1fc09f264d87ff95bb29e7d44995e6f80054482",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomessa ympäristövaikutusten arviointien määrä kolminkertaistui viidessä vuodessa – tutkijatohtori Laura Lakanen epäilee kiireen ja osaamispulan heikentävän laatua",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
