@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T18:29:00+02:00",
+  "updated": "2026-12-15T18:45:00+02:00",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -1014,23 +1014,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-12T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "8da09ebc0cc4aeb8a062b016de32f8d9414f5cee612283dc40e1c5b9a5bd9131",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-12T08:12:00+02:00",
       "urls": [
         {
@@ -1298,21 +1281,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T08:24:32Z",
-      "urls": [
-        {
-          "sign": "a14161dcc9cf3918271907a71ec2d3009079d0241a10e9b27a55d31419ab999f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ulkoministeri Valtonen: EU:n pakotteet estävät Venäjän osallistumisen jääkiekon MM-kisoihin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-12T11:00:00+02:00",
@@ -2292,7 +2260,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-15T15:25:24Z",
+      "updated": "2026-12-15T16:41:02Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -2301,7 +2269,7 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel hyökkäsivät Iraniin – Iran iski vastaan, Iltalehti seuraa Lähi-idän tilannetta",
+      "title": "Yhdysvallat ja Israel hyökkäsivät Iraniin ja surmasivat Ali Khamenein – Iran iski vastaan, Iltalehti seuraa Lähi-idän tilannetta",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -5558,21 +5526,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-14T09:30:31Z",
-      "urls": [
-        {
-          "sign": "858878ed168cd49d442c438ae716e8d33cf8b93501475a37f63a32afd25d6e97",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pelicans erotti Sami Kapasen – Andreas Johansson uudeksi päävalmentajaksi, urheilutoimenjohtaja kertoi ratkaisusta sunnuntaina",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-14T11:12:00+02:00",
       "urls": [
         {
@@ -5809,23 +5762,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T09:26:35Z",
-      "urls": [
-        {
-          "sign": "3e8995a62b33621b19546f2d681157ba3b55c4bec3cb9a5494b05c4dba31487e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Stubb aikoo nostaa G20-huippukokouksessa esiin suomalaisen satelliittiyhtiön ICEYEn – kahdeksan kokoukseen osallistuvaa maata kertoo käyttäneensä sen tuotteita",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T16:02:21Z",
@@ -14066,6 +14002,68 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-15T16:43:50Z",
+      "urls": [
+        {
+          "sign": "728bf0d3ddfeafced2282176b3627231166f95520d06cd3ee3da53b70e2966db",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Norjan hovi ei mainitse tiedotteessaan Märtha Louisea – Haakon perii kuningas Haraldin kiinteistöt",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T16:42:20Z",
+      "urls": [
+        {
+          "sign": "02bd14d43df6115ab8e6121a82bfd68fa9fceebb628a070e6a997d6ebefab891",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustusministeri Häkkänen tyrmää Venäjän väitetyn vaatimuksen Suomen Nato-erosta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T16:41:33Z",
+      "urls": [
+        {
+          "sign": "b05bd92c9be3edcb14c6d1a09aa8e74b1b439e93a83b88dc49c6aed96ecc699f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "EU-komissio esittää: algoritmit eivät saa irtisanoa työntekijää tai päättää merkittävästä kurinpidosta – työnantajajärjestöt arvostelevat esitystä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-15T18:45:00+02:00",
+      "urls": [
+        {
+          "sign": "58919987627dbf5f9a648edd1e95613005b8ca90731d2884a5e048a80166e426",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukijan mielipide | Tietohallintojohtaja Max Moiseev: Tekoäly nopeuttaa tietoturva-aukkojen löytymistä – yritysten reagoitava tunneissa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
