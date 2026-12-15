@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T19:14:00+02:00",
+  "updated": "2026-12-15T19:27:00+02:00",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -1266,21 +1266,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-12T09:04:50Z",
-      "urls": [
-        {
-          "sign": "c77da6fb5a27d4a35a88616cdf8eecdded8d838afea18c98c5b50c6464b3d540",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hirvi vastasi aasin hirnuntaan Savonlinnassa – luontokuvaajan mukaan hirvi saattoi erehtyä luulemaan ääntä naaraan kutsuhuudoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-12T11:45:00+02:00",
       "urls": [
         {
@@ -2433,23 +2418,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-13T04:16:00Z",
-      "urls": [
-        {
-          "sign": "b3fb7633f8466a93098ccf092f88638aca09d9b960dd70bf5dc4c46b6dc6cb80",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Karfin perheen vanhin lapsi kiistää MTV:lle eristämisväitteet ja kertoo olojen olleen pääosin hyvät",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-13T04:55:00Z",
@@ -6077,21 +6045,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-14T11:09:43Z",
-      "urls": [
-        {
-          "sign": "58fee5c7636eaeb53f6caeec8140bf8a2f367704ba2b37b37b1ef9bd3a7f1f23",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HS: Helsingin Vallilan Konepajan ravintolat kärsivät liian vähäisistä asiakasmääristä – yrittäjä harkitsee sulkemista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-14T11:58:16Z",
       "urls": [
         {
@@ -6420,21 +6373,6 @@
         }
       ],
       "title": "JVG-tähden Jare Brandin Töölön-asunnon terassivuoto aiheutti kymmenientuhansien eurojen kulut – hovioikeus ei muuttanut tuomiota",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-14T10:59:44Z",
-      "urls": [
-        {
-          "sign": "83a8a01b0c28b20faadd729232e6a3d98df3b330a1f8afe74f30dcd44f4c592b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HOK-Elannon myyntidatan mukaan bataatti nousi joulupöydän uudeksi suosikiksi, perunan myynti laski hieman",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -11247,7 +11185,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-15T09:07:41Z",
+      "updated": "2026-12-15T17:22:30Z",
       "urls": [
         {
           "sign": "06a62e8d25ee10ae5ef9d96d273e0488e5bddfe76874aa54dcf1cef86b9c2740",
@@ -11256,10 +11194,11 @@
           ]
         }
       ],
-      "title": "Pelastuslaitos: Toukokuinen Kalasataman kerrostalopalo sai alkunsa löysästä kaasuletkusta – poliisi vie tapauksen syyteharkintaan",
+      "title": "Helsingin pelastuslaitos: Toukokuussa syttynyt Kalasataman kerrostalopalo sai alkunsa löysällä olleesta kaasuletkun liitoksesta – poliisi vie tapauksen syyteharkintaan",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -11958,7 +11897,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-15T19:14:00+02:00",
+      "updated": "2026-12-15T19:27:00+02:00",
       "urls": [
         {
           "sign": "8de6d17c1b67353ee403b45d379adc72d9cc370db54c7b63d23f6a096db3d004",
@@ -13263,7 +13202,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-15T17:00:00+02:00",
+      "updated": "2026-12-15T19:20:00+02:00",
       "urls": [
         {
           "sign": "5905353b66135f258cda3d6c9aad10c8c0b8e931d66e4489f1f391ee70b38678",
@@ -14065,6 +14004,68 @@
       ],
       "title": "Pääkirjoitus: Tilastokeskuksen uudet luvut – Ulkomaalaistaustaisten pienituloisuusaste on Suomessa noin kolminkertainen suomalaistaustaisiin verrattuna",
       "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T17:23:27Z",
+      "urls": [
+        {
+          "sign": "ed2f9fc772eb47d2a9e84a0db1ccd898bccbd658c78913f73d0b1e64a9ce80d1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Dartsin kolminkertainen maailmanmestari Michael van Gerwen arvostelee kilpakumppaneiden hygieniaa: 'Käykää vain suihkussa'",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-15T17:16:05Z",
+      "urls": [
+        {
+          "sign": "73553645d2d94570274a65a71ce94a6211eb22b2bf83eaeeee28e14398df1584",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin pelastuslaitos: Kalasataman kerrostalopalo alkoi parvekkeella olleesta nestekaasugrillistä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-15T17:16:23Z",
+      "urls": [
+        {
+          "sign": "637220afe619e29dcad2ac4e69b18dcafd486c9a413f9072463cbff716b60127",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi epäilee 30-vuotiasta naista isänsä puukotusyrityksestä helsinkiläisessä kebabravintolassa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T17:15:57Z",
+      "urls": [
+        {
+          "sign": "3e0bed3e222065fe1aaaf1a3c9b60354af6021d16b5b56f76eec780862ecf334",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jari-Matti Latvala ottaa japanilaisen Tomiya Maekawan vakituiseksi kartanlukijakseen kaudelle 2027",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
