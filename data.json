@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T11:00:06Z",
+  "updated": "2026-12-15T11:09:05Z",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -1025,21 +1025,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-11T15:59:24Z",
-      "urls": [
-        {
-          "sign": "72d67a5ef9a6cd140b1dca1d6b309f7ef8722776ba3953eaf6c4142100b30630",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jalkapalloilija Linda Sällström kertoo kuukautistensa alkaneen juuri ennen peliä – peitti tahran urheiluteipillä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-12T09:29:00+02:00",
@@ -5866,21 +5851,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T01:01:08Z",
-      "urls": [
-        {
-          "sign": "fb9445fc0357007fe1d362411890d96960b5a80dddd81ff81440a13f82cc7d55",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläinen kaasuyhtiö Novatek tarjoaa Kiinalle LGN:tä alennuksella Euroopan-kaupan sulkeutuessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-14T16:21:00+02:00",
@@ -14020,7 +13990,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-15T12:46:00+02:00",
+      "updated": "2026-12-15T13:03:00+02:00",
       "urls": [
         {
           "sign": "0e21fae360147e855e26f32effc8b09be50d7dc1f0162aa7554d2211851f06ee",
@@ -14050,6 +14020,38 @@
       "clickbaitiness": null,
       "labels": [
         "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T11:09:05Z",
+      "urls": [
+        {
+          "sign": "2ec1ba78c26df2400c78106571e32d292dc67866c69f8f160a6c7ec33e663eb3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi etsii kadonnutta 75-vuotiasta miestä Taivalkosken Tyräjärvellä – pitää hukkumista mahdollisena",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-15T11:03:28Z",
+      "urls": [
+        {
+          "sign": "d388be20ae4539a7d2dd581f299e7d71f9ac78c8ed2094fdbc55dc41fd0c885a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin sulki etäyhteyden G20-kokouksessa ennen kuin hänen väitteitään ehdittiin haastaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
     }
