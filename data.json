@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-15T20:15:00+02:00",
+  "updated": "2026-12-15T20:23:00+02:00",
   "entries": [
     {
       "updated": "2026-12-15T06:25:03Z",
@@ -1010,21 +1010,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-12T04:42:00+02:00",
-      "urls": [
-        {
-          "sign": "32e79ef121a5b71b203ff80b47aa1e695c74096e62971a5c09bc3ad238b03bd8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain senaatti hyväksyi budjettiesityksen – hallinnon sulku todennäköisesti vältetään",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-12T04:00:02Z",
@@ -5328,24 +5313,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-14T12:14:14Z",
-      "urls": [
-        {
-          "sign": "c3513d8f1470dfa715a2cea3e36ef615d0f8ab9c64b4a16ce70fc95818ef5504",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi: 15-vuotias törmäsi koppimönkijällä kahteen 13-vuotiaaseen tyttöön Jynkänlahden koulun parkkialueella Kuopiossa – tytöt loukkaantuivat vakavasti",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-14T08:53:26Z",
@@ -13574,7 +13541,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-15T19:37:00+02:00",
+      "updated": "2026-12-15T20:23:00+02:00",
       "urls": [
         {
           "sign": "eac54493b2dca36c9903e8eb557557db2ce2075718f5ae676eaa7ea37735e2eb",
@@ -13583,7 +13550,7 @@
           ]
         }
       ],
-      "title": "Eduskuntapuolueiden johto haluaa vaalipaneelissa tiukempia sääntöjä datakeskuksille – Stubbin tekoälyvaroitus ei saanut varauksetonta tukea",
+      "title": "Puolustusministeri Häkkänen: Suomessa ei tiedetä varmaksi, onko Venäjä vaatinut Yhdysvalloilta Suomen eroa Natosta",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14079,6 +14046,36 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-15T20:17:00+02:00",
+      "urls": [
+        {
+          "sign": "00a855c2734010fdb2add588ef34563043c6b8f25903570f5890287752cd1809",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin kaupunginkirjaston kirjastopalvelujen johtaja: Helmet-varaukset ovat pois käytöstä poikkeuksellisen liikenteen vuoksi – palvelunestohyökkäys on mahdollinen",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-15T18:22:59Z",
+      "urls": [
+        {
+          "sign": "93d7aa5b47423e9afde6727db80d52b318a536184c0c70a0f3002bef41afffb9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kotimaisten kielten keskus valitsi vuoden 2026 sanat – listalla muun muassa kusifiltteri, krääsätulli, seksitaantuma",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
