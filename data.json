@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T02:34:53Z",
+  "updated": "2026-12-16T03:00:03Z",
   "entries": [
     {
       "updated": "2026-12-15T21:54:57Z",
@@ -5469,23 +5469,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T15:12:12Z",
-      "urls": [
-        {
-          "sign": "6bd1dfab108b23cc37b8d9d618dfbae850279bc20a1a3c75da1d436413e01c9b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-14T07:48:53Z",
@@ -14056,6 +14039,21 @@
       ],
       "title": "HS-gallup: Perussuomalaiset ohitti kokoomuksen niukasti – SDP johtaa selvästi",
       "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T03:00:03Z",
+      "urls": [
+        {
+          "sign": "aa03ed98f59b52ab08011a47fb28969ad9d8ade6410695c30d790fa0640d5270",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Netflixin Pamela Smart -dokumentti suututtaa – katsojien mukaan 'Vaarallinen suhde' antaa väärän kuvan 15-vuotiaan kanssa toimimisesta",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
