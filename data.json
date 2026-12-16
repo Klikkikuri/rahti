@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T07:00:00+02:00",
+  "updated": "2026-12-16T05:00:43Z",
   "entries": [
     {
       "updated": "2026-12-15T21:54:57Z",
@@ -1286,21 +1286,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T16:52:20Z",
-      "urls": [
-        {
-          "sign": "1b0416e6a18473543704f9beae6ab6fb1c3cd967c5c01a060f437b4dee545c90",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Taiteilija Adam Fierman: ekstaasipillereiden näyttävä ulkoasu on markkinointia – se ei takaa pillerin sisältöä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-13T07:22:00+02:00",
@@ -6907,21 +6892,6 @@
       ],
       "title": "Kiekko-Espoo voitti Jukurit 3–0 kotonaan ja katkaisi tappioputkensa",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-14T16:43:32Z",
-      "urls": [
-        {
-          "sign": "9eeb2fd61c49569ad27e325bc44dd371289309ad42597865a3306ef279619d01",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Aitajuoksija Viivi Lehikoinen kertoo saaneensa POTS-oireyhtymädiagnoosin",
-      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14055,6 +14025,36 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-16T05:00:42Z",
+      "urls": [
+        {
+          "sign": "1232e2927322a83ce559d77784563e26888f75ed4bb9e86a6eb7eea2d27fde8a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pelastusopiston valmistujat jäävät pääosin ilman työpaikkaa – rehtori varoittaa turvallisuusvaikutuksista",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T05:00:43Z",
+      "urls": [
+        {
+          "sign": "07f77f554ef9fffd80a80733960c6b9208a0299815094daddea6e1f2669f240d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Avengers: Doomsday ja Dyyni: Osa kolme saavat tänään Suomessa ensi-iltansa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
