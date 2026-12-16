@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T12:44:35Z",
+  "updated": "2026-12-16T15:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-16T12:44:35Z",
@@ -1093,23 +1093,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-13T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "520ad34fe5ebf8741b0b2bef47662e3f9ceb0bcddcce6daadcc9434ee6c22b76",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-13T04:26:00+02:00",
       "urls": [
         {
@@ -2076,23 +2059,6 @@
       "title": "Ville Husso torjui Anaheimin vierasvoittoon Torontossa, Leo Carlsson osui kahdesti",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-14T04:15:00Z",
-      "urls": [
-        {
-          "sign": "f4b5784cd41d3263caf0446f7f19dd8638fe4984b081cbfa577cfe58a10a5a89",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Alvarin, 5, kävelyvaikeudet johtivat yhdeksään lääkärikäyntiin ennen leukemia-diagnoosia – äiti kertoo Huomenta Suomessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14183,6 +14149,53 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T15:00:00+02:00",
+      "urls": [
+        {
+          "sign": "c1a1a03a648a04c4a048a0920b8b90c50fadb2a403b6e870211a8298f5edbd71",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sosteen pääsihteeri: Hallitus leikkaa sote-järjestöjen rahoitusta ja vaatii samanaikaisesti omavaraisuutta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-16T12:54:31Z",
+      "urls": [
+        {
+          "sign": "43f853c1e57521bf4d680507a147fb63804d30d8fc238a7e6730ee952022e7db",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sisustussuunnittelija Marja Pentikäinen: Muistisairaan joulua rauhoittavat tasainen valo ja tutut ympäristöt",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T12:56:24Z",
+      "urls": [
+        {
+          "sign": "1ecfd131d3ffa8f827e1442f3d3f27d33ff3c9c28342311f2e981702428dc7ec",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Finland Drops Plan to Legally Require Gender-Neutral Job Titles in Pay Transparency Bill",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle news"
     }
   ]
 }
