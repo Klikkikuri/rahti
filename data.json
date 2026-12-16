@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T06:13:00+02:00",
+  "updated": "2026-12-16T04:28:22Z",
   "entries": [
     {
       "updated": "2026-12-15T21:54:57Z",
@@ -1286,21 +1286,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-12T16:46:40Z",
-      "urls": [
-        {
-          "sign": "6ba488722a287776058afa67fd3f45e78d0fb4b034eccfb118b792ce9aa2f2fd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Rikosoikeuden professori Kimmo Nuotio pitää oikeana Karfin lasten luovuttamista Norjasta Suomen lastensuojeluviranomaisten huostaan",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-12T16:51:19Z",
       "urls": [
         {
@@ -1980,21 +1965,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-13T09:20:19Z",
-      "urls": [
-        {
-          "sign": "a232f764d9fdfd1cab8f9440e9b70ba320a2ec59d251b82845e009f1853e81df",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Marttojen ohje: rapea granola syntyy uunissa kaurasta, pähkinöistä ja siemenistä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-13T08:35:10Z",
@@ -5339,7 +5309,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-16T04:12:09Z",
+      "updated": "2026-12-16T04:28:22Z",
       "urls": [
         {
           "sign": "f4d9109e2a72061a4b862b68b0921a479bda8e3b285d9c0ed575119544cddc9e",
@@ -5348,8 +5318,8 @@
           ]
         }
       ],
-      "title": "Trump sanoi Miamin G20-huippukokouksessa uskovansa, että Putin haluaa sopimuksen Ukrainan sodan lopettamiseksi mutta Zelenskyi ei",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Trump sanoi Miamin G20-huippukokouksessa uskovansa Putinin haluavan sopimuksen Ukrainan sodan lopettamiseksi mutta epäilevänsä Zelenskyin halua",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -6697,21 +6667,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T16:16:09Z",
-      "urls": [
-        {
-          "sign": "49c936b7a8ef24c1867902402684148a5076547cb3bbe5cfed79731d93a86ca8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Europarlamentaarikko Sebastian Tynkkynen (ps) kertoi Instagramissa ostaneensa ruokakaupasta lihaa 50 prosentin alennuksella",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-14T17:22:16Z",
@@ -14045,6 +14000,55 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T04:19:39Z",
+      "urls": [
+        {
+          "sign": "8e61fc0027671a935b02b900f15a1e1f9434e53e4a5201124b3d8b2e4ff58dcf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmatieteen laitos varoittaa keskiviikkona liukkaasta kelistä: ajokeli on huono itä- ja pohjoisosissa, jalkakäytävät ovat liukkaita etelä-, länsi- ja keskiosissa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T04:17:30Z",
+      "urls": [
+        {
+          "sign": "cd81753f72329507f88c59e9f620035a31ff2221bf7af692ce213542a5d70992",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jyväskyläläinen osa-aikainen siivooja Minni Paavola, 25, yrittää säästää 10 000 euroa kymmenessä kuukaudessa tuhannen euron nettopalkalla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T04:15:00Z",
+      "urls": [
+        {
+          "sign": "7446d7285897b20cba92a8de3b33b98bba18e4ec1b0213e0b50fb1f9cae9e665",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kokki Harri Syrjänen jakoi toast skagen -reseptinsä – sopii joulun alkupaloiksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
