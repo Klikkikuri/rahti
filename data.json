@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T12:30:03Z",
+  "updated": "2026-12-16T12:44:35Z",
   "entries": [
     {
-      "updated": "2026-12-16T07:07:22Z",
+      "updated": "2026-12-16T12:44:35Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -2030,21 +2030,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T03:59:00Z",
-      "urls": [
-        {
-          "sign": "c0f81b8466a9198cc8ab3831c555737e55d3cbbb9ce616fc7402dbed2a65ca70",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Keski-Suomen käräjäoikeus hylkäsi syytteet Pandan makeistehtaan tapaturmasta – siivoojan käsi jäi lakukoneen nieluun",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-14T03:45:27Z",
@@ -14102,7 +14087,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-16T14:28:00+02:00",
+      "updated": "2026-12-16T14:43:00+02:00",
       "urls": [
         {
           "sign": "a80c38330f8d917afe4b37bd4c454bd12b5eb666dda7b8d6dfc96f3dd94fc6dc",
@@ -14181,6 +14166,23 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T12:28:52Z",
+      "urls": [
+        {
+          "sign": "b82ef1fc491bee11ca303171cf9cd52bd287266d5eb7767dea284db8e26a4ade",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oulun käräjäoikeus tuomitsi naisen syrjinnästä ja kunnianloukkauksesta tilojen vuokrauskiellosta seksuaalivähemmistöön kuuluvaa yrittäjää kohtaan",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
