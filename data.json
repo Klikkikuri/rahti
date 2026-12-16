@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T03:05:04Z",
+  "updated": "2026-12-16T03:24:10Z",
   "entries": [
     {
       "updated": "2026-12-15T21:54:57Z",
@@ -2029,21 +2029,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-13T08:32:14Z",
-      "urls": [
-        {
-          "sign": "0ba8ffcb141eb66063ec72b525c05519ec47b7cf7a46ffc67b418779e661cf3c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Näin leivot jouluiset suklaacookiet",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-13T09:35:00+02:00",
       "urls": [
         {
@@ -2059,23 +2044,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-13T08:26:47Z",
-      "urls": [
-        {
-          "sign": "71f8a6b1b3133f9d5cf4a50ce2d6d95b4acf5465c367f9eec184feaf62650338",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Talven pakkasennätys rikkoutui Itä-Lapissa – Savukosken Tulppiossa pakkanen kiristyi 32,2 asteeseen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-13T09:20:19Z",
@@ -4803,7 +4771,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-15T23:06:01Z",
+      "updated": "2026-12-16T03:24:10Z",
       "urls": [
         {
           "sign": "20899d1f5c0c67541a211a26dbb45c1ac5877ff700ea54211f08e7137c85f139",
@@ -4812,7 +4780,7 @@
           ]
         }
       ],
-      "title": "Trump isännöi G20-huippukokousta Doralissa – Zelenskyitä ei kutsuttu, IL seuraa",
+      "title": "Donald Trump isännöi G20-huippukokousta Doralissa – Putin osallistui lyhyesti etäyhteydellä, Zelenskyi jäi ilman kutsua, Iltalehti seuraa",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14056,6 +14024,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-15T21:35:12Z",
+      "urls": [
+        {
+          "sign": "f3f3cdde019ee2bd2b55ed9a3c213895b4b184aaa3baca43454e666d8631463d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjän ohjusisku Kiovaan tiistai-iltana tappoi ja haavoitti ihmisiä, aiheutti katkoksia sähkön- ja lämmönjakeluun",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T03:22:00Z",
+      "urls": [
+        {
+          "sign": "70aa4f72ef47ca8af77393012325ce0ef0b38c349259a5f7c677316d08b2b402",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pääekonomistit ennustavat asuntojen hintojen nousevan ensi vuonna vain vaisusti historiallisen pitkän laskun jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
