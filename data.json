@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T16:07:00Z",
+  "updated": "2026-12-16T16:27:50Z",
   "entries": [
     {
       "updated": "2026-12-16T12:44:35Z",
@@ -1025,23 +1025,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-13T10:53:00+02:00",
-      "urls": [
-        {
-          "sign": "9a0fa77b73d97010dddd80a019a5ab09da27e329ecdb4fe8d2d01e6b7a711885",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-13T10:54:00+02:00",
       "urls": [
         {
@@ -1987,21 +1970,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-14T08:09:10Z",
-      "urls": [
-        {
-          "sign": "88a1ff5953f808bb53e0c5528e01775966a10e00f3b8dd3be821ffd1e96dbff1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump isännöi G20-huippukokousta Miamissa – jätti Zelenskyin ilman kutsua, Putin ei saavu paikalle",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-14T08:24:23Z",
@@ -6307,21 +6275,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T10:41:41Z",
-      "urls": [
-        {
-          "sign": "a6109d664c0444f42c34efb266918c605b5c5053c0ee82473454cbc26a0eed31",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV:n Putous palaa ruutuun uudella näyttelijäkaartilla – somekäyttäjiltä kiitosta ja kritiikkiä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T10:58:50Z",
@@ -14216,6 +14169,51 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T16:27:50Z",
+      "urls": [
+        {
+          "sign": "b8f3b83b10e66e234fa6b35640baf439ed7d36243b4730507ca1a0b10dc267e4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oikeusministeriö: Velka ja työttömyys altistavat kansainvälisiä opiskelijoita hyväksikäytölle",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T16:23:56Z",
+      "urls": [
+        {
+          "sign": "f3f31028a6d93c52d4a17cbc069093792a970af3db4fd5e85d7f0ffd80806545",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Osuuskunta Kainuun Kanerva hakee konkurssia Kajaanissa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T18:15:00+02:00",
+      "urls": [
+        {
+          "sign": "89599064ee007939a32300a9a67fe6c3b2c13e779862d792ed9d983723e40c3d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Italian tutkiva tv-ohjelma esitti syytöksiä Tapojärven työturvallisuudesta ja ympäristöpäästöistä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
