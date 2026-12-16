@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T02:19:00+02:00",
+  "updated": "2026-12-16T00:40:17Z",
   "entries": [
     {
       "updated": "2026-12-15T21:54:57Z",
@@ -1241,23 +1241,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T15:26:52Z",
-      "urls": [
-        {
-          "sign": "f26936af2b515d5bb72dc77932a79e32d6be73790ad4ca1796809e9af6d71dc0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hokusain puupiirros Suuri aalto Kanagawan edustalla myytiin perjantaina Ranskassa 2,7 miljoonalla eurolla – Drouot’n mukaan japanilaisen puupiirroksen huutokaupan maailmanennätys",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-12T16:00:00+02:00",
@@ -14060,6 +14043,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-16T00:40:17Z",
+      "urls": [
+        {
+          "sign": "dc39dad90862cb9b10431f4567534282515d08348d15fe03faa682c86582a026",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Perussuomalaiset nousi HS-gallupissa kokoomuksen ohi toiseksi suosituimmaksi puolueeksi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
