@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T17:00:00+02:00",
+  "updated": "2026-12-16T15:11:04Z",
   "entries": [
     {
       "updated": "2026-12-16T12:44:35Z",
@@ -1811,23 +1811,6 @@
       "title": "Widerøen lennon matkustamoon levinnyt savu sulki Bergenin lentoaseman – kymmeniä ihmisiä sairaalaan",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T06:08:44Z",
-      "urls": [
-        {
-          "sign": "9b3ff015013b0cb9b0777d4c6c73f9b32106f01e4f483f4a11fc486f908a7c04",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "The Atlantic: Trumpin hallinto suunnittelee sotilasoperaatiota Kuuban johdon vaihtamiseksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
       "outlet": "Yle Uutiset"
     },
     {
@@ -6023,23 +6006,6 @@
       "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T08:31:26Z",
-      "urls": [
-        {
-          "sign": "cc3ac844ab23d8685b50c8fc6b5f19916f2d76f926ec53b1c850b4559ad12b16",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T10:33:00+02:00",
@@ -12058,7 +12024,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-16T11:00:00+02:00",
+      "updated": "2026-12-16T17:11:00+02:00",
       "urls": [
         {
           "sign": "b678de832dc57ff74740d311ef4c3550062bb710679ebdbdec9117532bd44729",
@@ -12067,8 +12033,8 @@
           ]
         }
       ],
-      "title": "Pääomasijoittajat varoittavat hallituksen ulkomaisten sijoitusten valvonnan vaikeuttavan startupien rahoitusta",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Pääomasijoittajat varoittavat: Hallituksen uusi laki luokittelisi valtaosan startup-sijoittajista ulkomaisiksi",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14200,6 +14166,38 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T15:11:04Z",
+      "urls": [
+        {
+          "sign": "5b78a4bcd497319c48da38e1702ccddf959a78ea6482896f777e5bd8db104c3e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Markus Granlund maistoi Linnan juhlien boolin – \"En tykännyt siitä hirveästi\"",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T15:01:39Z",
+      "urls": [
+        {
+          "sign": "00944776c913b3f5db4e180f143bfb06d11511e185653493784cc04cc4e70073",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trumpin määräaika Epstein-asiakirjojen laissa päättyy – laki astuu voimaan joka tapauksessa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
