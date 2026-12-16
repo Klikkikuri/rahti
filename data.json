@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T03:24:10Z",
+  "updated": "2026-12-16T03:44:03Z",
   "entries": [
     {
       "updated": "2026-12-15T21:54:57Z",
@@ -5471,7 +5471,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-15T21:57:56Z",
+      "updated": "2026-12-16T03:44:03Z",
       "urls": [
         {
           "sign": "f4d9109e2a72061a4b862b68b0921a479bda8e3b285d9c0ed575119544cddc9e",
@@ -5480,8 +5480,8 @@
           ]
         }
       ],
-      "title": "Miamin G20-kokouksessa Euroopan johtajat vaativat Putinia lopettamaan sodan – Trump ylisti Yhdysvaltojen asemaa, Stubb varoitti tekoälyn riskeistä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Trump sanoi Miamin G20-kokouksessa uskovansa, että Putin haluaa sopia mutta Zelenskyi ei",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -5802,23 +5802,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-14T15:14:03Z",
-      "urls": [
-        {
-          "sign": "8c9e48b59bd5fbc0cc95eb23bb7373029be0381a08b2f2a7117c7ee34ef87e46",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Rikoksista epäilty Tommy Karf kertoo VG:lle aloittaneensa nälkälakon Norjassa – ei ole saanut olla yhteydessä perheeseensä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-14T14:25:50Z",
@@ -14056,6 +14039,21 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T03:30:50Z",
+      "urls": [
+        {
+          "sign": "a9cb1f8a397711ef222e9292f22be5d87c7c395b4c5963341f378e9a6d507453",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen Telemarkkinointiliitto ry varoittaa ulkomaisista huijauspuheluista – Turkki ja Thaimaa uusien suuntanumeroiden joukossa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
