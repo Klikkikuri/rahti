@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T16:27:50Z",
+  "updated": "2026-12-16T18:44:00+02:00",
   "entries": [
     {
-      "updated": "2026-12-16T12:44:35Z",
+      "updated": "2026-12-16T16:37:48Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -978,23 +978,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-13T11:14:00+02:00",
-      "urls": [
-        {
-          "sign": "62e8289d815c146826730cce1b6e78a85f987af4eb98495b799856bd1fa92935",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-13T03:00:00Z",
       "urls": [
         {
@@ -1022,38 +1005,6 @@
       "title": "Räjähdys Serbian räjähdetehtaalla vaati useita kuolonuhreja – viranomaiset evakuoivat lähes koko asuinalueen ja varoittavat uusista räjähdyksistä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-13T10:54:00+02:00",
-      "urls": [
-        {
-          "sign": "6df0af0772958bf5f038a944d9ed7692770847c2c261a67a3fe5c37b7740ae42",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "The Atlantic: Yhdysvallat saattaa hyökätä Kuubaan ennen vuodenvaihdetta hallituksen kaatamiseksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-13T11:00:00+02:00",
-      "urls": [
-        {
-          "sign": "f5a2a51e76923c93f27d3b13778a8e0f501b08b4b8a3b12129aa1023b3780ca8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -5422,23 +5373,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-15T10:58:30Z",
-      "urls": [
-        {
-          "sign": "131f918073ef7350f909ad7b50c5c954650ffdb3013c70f13c4e3ae659bdbf26",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin pelastuslaitos: Kalasataman palo sai alkunsa grillin kaasuputken vuodosta ja levisi sadevesiputkessa syttyneen lämmityskaapelin kautta – poliisi epäilee asukasta yleisvaaran tuottamisesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T07:39:52Z",
@@ -14212,6 +14146,70 @@
       ],
       "title": "Italian tutkiva tv-ohjelma esitti syytöksiä Tapojärven työturvallisuudesta ja ympäristöpäästöistä",
       "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-16T16:35:54Z",
+      "urls": [
+        {
+          "sign": "1eeafb78f2a80fcd93799f859fdea2ecdea8be405f75ecca632cee4dfd68197a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Donald Trump painostaa Ukrainaa G20-kokouksessa ja asettuu Venäjän puolelle",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T18:30:00+02:00",
+      "urls": [
+        {
+          "sign": "c6d73c6636b9cbd7c87fce90d58d1f6b350e982d321f986d077116abc5eb6415",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-16T18:42:00+02:00",
+      "urls": [
+        {
+          "sign": "e4eaf64a9d3037c65e242e18da258d8f184d6bcc420a46b1291c74a271c12147",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-16T18:44:00+02:00",
+      "urls": [
+        {
+          "sign": "cc9671a68d514a8f939996ae5719aafaf689722ed8f026edc745d918ee4506b0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Rydman ehdottaa 84 miljoonan euron leikkauksia järjestöavustuksiin",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     }
