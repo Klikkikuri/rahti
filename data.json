@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T21:57:02Z",
+  "updated": "2026-12-16T23:27:42Z",
   "entries": [
     {
       "updated": "2026-12-16T16:37:48Z",
@@ -1648,21 +1648,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T09:58:50Z",
-      "urls": [
-        {
-          "sign": "5080fcf13ade79c3ce59831e7155e735e1d4d3a84ab9ea2fad5ead5080ed2198",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jordan Donnelly tulee Alisa Vainion mentoriksi – Ylen asiantuntija pitää valmennusmuutosta riskinä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-16T14:58:23Z",
@@ -14219,6 +14204,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T23:27:42Z",
+      "urls": [
+        {
+          "sign": "3099ec18d88e093120107de9e0226e2da1f54a5bf606a2aac4f829b577ca1c2a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ukrainan presidentti Zelenskyi tapaa tänään EU-johtajia Brysselissä – 45 miljardin euron laina yhä jumissa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
