@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T17:44:33Z",
+  "updated": "2026-12-16T18:00:00Z",
   "entries": [
     {
       "updated": "2026-12-16T16:37:48Z",
@@ -1055,40 +1055,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-13T14:00:00+02:00",
-      "urls": [
-        {
-          "sign": "88f55ec1c17c13363821e127c701e8fa7c579c64e2319589d0841a1c73b36584",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-13T14:00:00+02:00",
-      "urls": [
-        {
-          "sign": "c08563bf73f5f97997cb9f6894dde14609bb6f7bee421a222144ea26050d1533",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-13T14:13:00+02:00",
       "urls": [
         {
@@ -1697,21 +1663,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-14T08:21:32Z",
-      "urls": [
-        {
-          "sign": "e8a72d06ad1b34c91c2a27ac29666abc54ce1fdda03222020a8f5ce49b02fbc2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tulli: Hyökkääjä murtautui kuvapankkeihin marraskuussa – asiakastiedot eivät vaarantuneet",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-14T08:24:23Z",
       "urls": [
         {
@@ -1757,23 +1708,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T08:38:58Z",
-      "urls": [
-        {
-          "sign": "f08943744b754bca5cd24a6ebb534eb88397b3738333bd0e9212e71e46b0d461",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Britannian mukaan Venäjän FSB teki viime kesänä kyberiskun maan energiainfrastruktuuriin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-14T09:40:53Z",
@@ -14174,7 +14108,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-16T17:40:55Z",
+      "updated": "2026-12-16T17:57:50Z",
       "urls": [
         {
           "sign": "f362ad48908b998234714c5ad8f758124a07f2926ac9678c53478750638e6586",
@@ -14183,7 +14117,7 @@
           ]
         }
       ],
-      "title": "Iltalehden liveseuranta: keskiviikon SM-liiga – HIFK-fanien käytöksestä keskustelua, Lukon hyökkääjä poistui jäältä",
+      "title": "Iltalehden liveseuranta: keskiviikon SM-liiga – tuomari tuomitsi Olssonin ja Beaucagen jäältä, Patrik Bartosak palasi peliin",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14202,6 +14136,72 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T18:00:00Z",
+      "urls": [
+        {
+          "sign": "af3e1765def127d257ee95544c138d746dfaa3e06283564a5b79ecb052cdb8af",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV:n vaalitentissä Orpon korvaaja Karoliina Partanen sai Pöllöraadin kiitokset",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T17:56:49Z",
+      "urls": [
+        {
+          "sign": "a47fcad5125e10be568214a0d2ca3e7f282172277424d98513c85538eb8294c4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tekoäly esitti kiperiä kysymyksiä puoluejohtajille MTV:n vaalitentissä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T19:50:00+02:00",
+      "urls": [
+        {
+          "sign": "36be7e60ab992aab795ae93022d56ab3f713a3044a8cd84e2fe2cb2d1f5271e1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pernarutto on aiheuttanut kuolonuhreja Keniassa virtahevon lihan syötyään",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-16T20:00:00+02:00",
+      "urls": [
+        {
+          "sign": "3693546a92e1cf8cb043e0f25f2ed55258b6042ab7e1433217ba25e54e1e35cb",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
