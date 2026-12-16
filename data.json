@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T13:15:20Z",
+  "updated": "2026-12-16T13:29:44Z",
   "entries": [
     {
       "updated": "2026-12-16T12:44:35Z",
@@ -1699,21 +1699,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-13T18:09:56Z",
-      "urls": [
-        {
-          "sign": "677f6744481b16f3bd1dda085fe8ccc57c7616904fc7e849fc710a5ccaa47aab",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Varkaat veivät 18 papin matkatavarat ja liturgiset vaatteet Roomassa rukoustilaisuuden aikana – Vatikaanin uskonveljet lainasivat vaatteet paavitapaamiseen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-13T21:00:00+02:00",
@@ -6067,21 +6052,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-15T07:18:01Z",
-      "urls": [
-        {
-          "sign": "47300056dd8341c259525f3f25929c4c567584179d8c8c92467bf26d9537733a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Bachelor Suomi -ohjelman Arttu Kilpeläinen kertoi treffeillä viettävänsä paljon aikaa alasti",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-11T13:28:27Z",
       "urls": [
         {
@@ -6125,21 +6095,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-15T07:33:24Z",
-      "urls": [
-        {
-          "sign": "bdcb50d57ddcdb952c8e36e2d7279c1ea40fed3b31463ac39afcbeb1e1c8f9ce",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tilastokeskus: Pienituloisten osuus oli Suomessa vuonna 2025 suurempi kuin kertaakaan vuoden 1995 jälkeen – määrä kasvoi 54 300 hengellä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T07:39:21Z",
@@ -13865,7 +13820,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-16T12:18:26Z",
+      "updated": "2026-12-16T13:19:55Z",
       "urls": [
         {
           "sign": "de776d22cfd9c334bd85be449a314b0bd4db6168a918c3ba22fc591966226876",
@@ -13874,9 +13829,11 @@
           ]
         }
       ],
-      "title": "Poliisi pidätti Oulussa 25-vuotiaan miehen viidestä murhan yrityksestä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
+      "title": "Poliisi pidätti Oulussa 25-vuotiaan miehen epäiltynä viidestä murhan yrityksestä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14207,6 +14164,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T13:14:22Z",
+      "urls": [
+        {
+          "sign": "108573fc86253822d56530ebe88d601cf3122b6d2ff8d70d497d7199f8f4c979",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Etelä-Pohjanmaan aluevaltuusto muutti arviointimenettelyn aikana hyvinvointialueen talousarviota ja palveluverkkoa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T13:23:54Z",
+      "urls": [
+        {
+          "sign": "6b8165adbf7dd7a85ff3ec532729195c1323a201b7d9511973eaad22719fa13e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Armenian pääministerin hotellihuoneen video Trumpin lomakeskuksessa herätti keskustelua",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T13:29:44Z",
+      "urls": [
+        {
+          "sign": "a3391f73a266b3910c3ccc1d625168c41cb2974d7443c2e7231ef9de7ed5b946",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oikeusministeriön virkamiehet: Oikeudenkäyntien viivästykset ovat kohtuuttomia",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
