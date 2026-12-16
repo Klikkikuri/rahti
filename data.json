@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T07:42:22Z",
+  "updated": "2026-12-16T07:53:39Z",
   "entries": [
     {
       "updated": "2026-12-16T07:07:22Z",
@@ -1531,38 +1531,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-13T05:00:45Z",
-      "urls": [
-        {
-          "sign": "42af6a75fdddb0b2f2f0f5c03c01b89906b61fa8a4a484e2d7b43eba0bd80265",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Heikki Hiilamon kolumni: Valtiovarainministeriön virkamiehet katsovat hallituksen saavuttaneen 100 000 työpaikan tavoitteen – Hiilamo pitää tulosta vain laskennallisena",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-13T05:30:39Z",
-      "urls": [
-        {
-          "sign": "3cb7b0124803e6cfa572eba320272777651588f4f9bbc6a626fb534390e6f1c9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Terveystalon gynekologi Satu Wedenoja: suositut kuukautissovellukset eivät korvaa ehkäisyä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-13T06:00:35Z",
       "urls": [
         {
@@ -1574,21 +1542,6 @@
       ],
       "title": "Infloww syyttää kilpailijaansa Onlymonsteria yli 400 000 Onlyfans-asiakkaan tietojen kaappaamisesta",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-13T05:45:03Z",
-      "urls": [
-        {
-          "sign": "82f8de45fa40ddd7169e714748f52362a00272c715cfb0d3f00dc4a459c6ef9d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Alisha Potrykus kruunataan tänään Suomen Luciaksi Helsingin tuomiokirkossa",
-      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
     },
@@ -2219,23 +2172,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-13T14:15:00Z",
-      "urls": [
-        {
-          "sign": "6a474a9bb3ab5f543454d39a1af7d0c2e9069a1cc6ae65366cf9b878fedf4689",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomen kokkimaajoukkueen kapteeni Tiina Norkio sivelee joululaatikoiden pinnalle yrttivoita paahtamisen jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-13T14:18:26Z",
@@ -14097,6 +14033,70 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T07:52:32Z",
+      "urls": [
+        {
+          "sign": "a199bf3f7609aa70185943e330fe30044eee3c4d9665b465c4dccbd71973487b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ranskalaiset tutkijat yhdistävät ruoan käsittelyssä ja pakkauksissa esiintyvät kemikaalit korkeaan verenpaineeseen ja sydän- ja verisuonitauteihin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T07:53:11Z",
+      "urls": [
+        {
+          "sign": "2f34b58fe7d73e0dcbbfbd18663cd313650e1c62170d3b5956ad9a4a9d392baa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Eduskunta hylkäsi EU-direktiivin vaatimuksen sukupuolittuneiden ammattinimikkeiden kieltämisestä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T07:53:39Z",
+      "urls": [
+        {
+          "sign": "688e587783038f341de19ee56f85be167a067cdc23ef0b4cd5d41bfb94df4c5b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi: Kajaanin nuorten kuolemien tutkinta on pitkä – viranomaiset varoittavat vahvistamattomien tietojen levittämisestä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T07:50:54Z",
+      "urls": [
+        {
+          "sign": "c2de9b01f33455d1dec6574f10b183618db4a27b61b1769262506853ad1f3dc4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Riistakeskus myönsi poikkeuslupia koirien kouluttamiseen susia jäljittämään – luonnonsuojeluliitto valitti oikeuteen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
