@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T21:43:46Z",
+  "updated": "2026-12-16T21:57:02Z",
   "entries": [
     {
       "updated": "2026-12-16T16:37:48Z",
@@ -1539,21 +1539,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-14T09:42:00Z",
-      "urls": [
-        {
-          "sign": "ee1ff3c173c2a974fcea929d6ec762d0da56e923a58449be16537d35057046c8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "15-vuotias poika törmäsi koppimönkijällä kahteen 13-vuotiaaseen tyttöön jalkakäytävällä Kuopiossa – tytöt loukkaantuivat vakavasti",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-14T11:12:00+02:00",
       "urls": [
         {
@@ -1695,23 +1680,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-14T09:53:17Z",
-      "urls": [
-        {
-          "sign": "3d1e8b43d9618de36db23926a71dbd31f76a12bf44778ea59323b6109d6528bc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Viking Line ja TT-Line avaavat 27. tammikuuta uuden lauttareitin Helsingin Vuosaaren ja Viron Muugan välille",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-14T14:18:38Z",
@@ -6546,21 +6514,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-15T14:50:02Z",
-      "urls": [
-        {
-          "sign": "ee3810e6ce0069ee9b288f05d876ec80875960a20ae1cf8c7cebf89dd16c9984",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Saksan autojärjestö ADAC ohjeistaa: Suomessa sallittu muu kuin sininen parkkikiekko voi tuoda pysäköintivirhemaksun Saksassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T15:09:15Z",
@@ -14217,6 +14170,53 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T21:57:02Z",
+      "urls": [
+        {
+          "sign": "29ab76e7b45fcdbdedc070d19c4bbc1967ed8a475573a5f92f8aec8cc0246d7b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Orpo: Venäjä ei aio lopettaa Ukrainan sotaa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T21:56:43Z",
+      "urls": [
+        {
+          "sign": "ad9d1a967ca5b0a54b3874eda4260eacdb5c1f9be16a05103351bb3a07e313a0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump kertoo G20-kokouksessa keskustelleensa tekoälyn rajoituksista Kiinan presidentin Xi Jinpingin kanssa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T21:45:41Z",
+      "urls": [
+        {
+          "sign": "404f504ae3c5637e6e50c47f2036b37d8badc4222dc2cf625b2ceefe96b9b465",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Seralbialaisella ammustehtaalla räjähti, kuolonuhria – suunniteltu toimitus Ukrainan tukijalle keskeytyi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
