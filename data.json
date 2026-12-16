@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T23:27:42Z",
+  "updated": "2026-12-16T23:35:27Z",
   "entries": [
     {
       "updated": "2026-12-16T16:37:48Z",
@@ -1584,21 +1584,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T10:17:14Z",
-      "urls": [
-        {
-          "sign": "67fb2e6749d6ed7adc16abb9a986eb449c87ed572b4d5274870335cfd977b67c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin poliisi ei aloita esitutkintaa kaupunginvaltuutettu Otto Meren opiskelijanimilistasta",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-14T10:18:27Z",
@@ -14217,6 +14202,21 @@
       ],
       "title": "Ukrainan presidentti Zelenskyi tapaa tänään EU-johtajia Brysselissä – 45 miljardin euron laina yhä jumissa",
       "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-16T23:35:27Z",
+      "urls": [
+        {
+          "sign": "632f89469cb32d9ff532602a01c76f4ea00fb20b6f742eb9c60076123d63859f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Markkinat odottavat Euroopan keskuspankin nostavan ohjauskorkojaan tänään",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
     }
