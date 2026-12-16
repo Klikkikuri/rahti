@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T16:45:00+02:00",
+  "updated": "2026-12-16T17:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-16T12:44:35Z",
@@ -1042,21 +1042,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-13T09:00:00+02:00",
-      "urls": [
-        {
-          "sign": "bc07ce51f748c0216fc0fb61f4092179b831acf294722774c8f752d35a6d56b3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kirsikkaglögin suosio yllätti juomavalmistajat – HS maistoi kolme glögiä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-13T10:15:00+02:00",
       "urls": [
         {
@@ -1797,24 +1782,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-14T05:49:00Z",
-      "urls": [
-        {
-          "sign": "ec135fb92fcb1b3ccb4251ac8aa50771aee134fd4bd4d6de4710d7bd5e215413",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-14T07:00:00+02:00",
       "urls": [
         {
@@ -1830,21 +1797,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T06:17:53Z",
-      "urls": [
-        {
-          "sign": "e13027170d6dd1cca18e9b8fecda396eaafc225cabcb9cf4a117cffbb773a2a5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tilastokeskus: Inflaatio kiihtyi Suomessa marraskuussa 3,2 prosenttiin polttoaineiden hintojen nousun ja asuntolainakorkojen vuoksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-14T06:48:00Z",
@@ -2611,7 +2563,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-16T07:01:46Z",
+      "updated": "2026-12-16T14:58:23Z",
       "urls": [
         {
           "sign": "20899d1f5c0c67541a211a26dbb45c1ac5877ff700ea54211f08e7137c85f139",
@@ -2620,8 +2572,8 @@
           ]
         }
       ],
-      "title": "G20-huippukokous alkoi Miamissa – Putin osallistui etäyhteydellä, Zelenskyiä ei kutsuttu",
-      "clickbaitiness": "Very Clickbaity",
+      "title": "G20-huippukokous: Trump syytti Ukrainaa sodan jatkumisesta, Zelenskyiä ei kutsuttu",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -6071,21 +6023,6 @@
       "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T08:31:00Z",
-      "urls": [
-        {
-          "sign": "042506726fbecba07b16e63377ae1cde10364c0a84a2273dab5a1d95de079b9b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hannu Laturi pettyi Maajussille morsian -ohjelmassa saamiinsa neljään kirjeeseen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T08:31:26Z",
@@ -14197,6 +14134,72 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T17:00:00+02:00",
+      "urls": [
+        {
+          "sign": "cc78f217d88c5f6d936b0707a6215961a6c48b5c3f41d14eb8a1dfab44369e5f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Anthropicin perustajat lieventävät aiempia tekoälyuhkia",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-16T14:57:59Z",
+      "urls": [
+        {
+          "sign": "2aaf228e60ab32149a0d99fd838c139b07b25db4bc299dd13b634631c519c21e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ultrapyöräilijä Mikke Luostarinen syö 2 000 Vihreää kuulaa -marmeladia Helsingin autotallissa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T14:43:50Z",
+      "urls": [
+        {
+          "sign": "1a6a4b16824beae2b16af346c37c084f5e84fb21299da5aff23c1cbc98e2f830",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä ja Ukraina vaihtoivat satoja vankeja Valko-Venäjällä – vapautettujen joukossa lähes neljä vuotta vangittuina olleita",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T14:56:38Z",
+      "urls": [
+        {
+          "sign": "ff14357148f0423c533ed9945c2d35896dfae252a362fd43ab99049e25327aaa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Asiantuntijat arvioivat terrorismitilanteen Euroopassa parantuneeksi, mutta yksittäiset toimijat silti uhka",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
