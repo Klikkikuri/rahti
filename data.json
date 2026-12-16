@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-16T04:45:15Z",
+  "updated": "2026-12-16T07:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-15T21:54:57Z",
@@ -1037,21 +1037,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-12T15:00:00+02:00",
-      "urls": [
-        {
-          "sign": "9e2b8c01d165a87adadce35c8a2c5200900821b8b8d705f8db86607a40a47322",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukijan mielipide: Lihavuusepidemia vaatii toimia – professori Pekka Puska ehdottaa sokeriveron laajentamista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -2093,21 +2078,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-13T09:48:37Z",
-      "urls": [
-        {
-          "sign": "cc896071d2c1aa3df8532639fe49c10b5cfd3be891ae4f259c0dc9a768403f07",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Los Angeles Kingsin Samuel Helenius tappeli kahdesti samassa NHL-ottelussa Vancouver Canucksia vastaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-13T10:08:24Z",
       "urls": [
         {
@@ -2183,21 +2153,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-13T10:28:50Z",
-      "urls": [
-        {
-          "sign": "3946c7fba1f3ae445ac2bf77b54ee5c3d334b02e73513e738394c030b4805936",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "The Atlanticin mukaan Yhdysvallat valmistelee sotilasoperaatiota Kuuban johdon syrjäyttämiseksi",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-13T13:15:00+02:00",
@@ -14049,6 +14004,57 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-16T04:46:50Z",
+      "urls": [
+        {
+          "sign": "acc6f951ff1cb493c7b1be4bd509ff5439bd5569fd360f4b4e19c6ccf247bf94",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Carolina Hurricanes voitti Columbus Blue Jacketsin 8–2, Sebastian Aho osui – joukkue jatkaa NHL:n kärjessä ennätysvauhdissa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T04:55:00Z",
+      "urls": [
+        {
+          "sign": "d9ce1028dc23b1e687e6c3a210fcc94ba8164ab2417f68b13ac73098cd78e511",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ultrapyöräilijä Mikke Luostarinen syö jouluun mennessä reilut 50 kiloa vihreitä kuulia ja kerää varoja Lääkärit ilman rajoja -järjestölle",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-16T07:00:00+02:00",
+      "urls": [
+        {
+          "sign": "70db56832a652cb736116d3b35bd047fcf5d723ed52340e508defba8af3117ea",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
