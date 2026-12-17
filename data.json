@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T20:21:42Z",
+  "updated": "2026-12-17T20:38:12Z",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1524,24 +1524,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-15T09:29:34Z",
-      "urls": [
-        {
-          "sign": "ac840f63617ad3ea274638c55134cc223df93e289558e2d727c43a562c43632a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Palotutkinta: Helsingin Kalasataman kerrostalopalo sai alkunsa kaasugrillistä ja levisi poikkeuksellisesti sadevesiputkea pitkin kattoon",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-15T09:22:38Z",
       "urls": [
         {
@@ -1713,21 +1695,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-15T10:06:28Z",
-      "urls": [
-        {
-          "sign": "600a0a9b201725b15f363723e1fbf0a69be0abe13309303648d307293ba10b1f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Luke: Kainuun metsäpeurakanta taantuu nopeasti – vasatuotto on heikkoa jo kolmatta vuotta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-15T10:34:36Z",
@@ -14365,6 +14332,39 @@
       "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T20:37:17Z",
+      "urls": [
+        {
+          "sign": "17840f0e58ae82a19aa408b0e76411655cc2274b53fc8da3d58ac94694d3d80c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SM-liigan kurinpitodelegaatio päättää: Lukon puolustaja Anton Olssonille ei pelikieltoa mailakontaktista",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T20:38:12Z",
+      "urls": [
+        {
+          "sign": "948d2d7da2ebbf1ffe15d40e3d6d33d7bd8fd683fd7480ab73a127db81330a26",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump: Rubion ja Vancen yhteisellä ehdokaskaksikolla olisi vahvat mahdollisuudet vuoden 2028 vaaleissa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
