@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T11:12:59Z",
+  "updated": "2026-12-17T11:30:02Z",
   "entries": [
     {
       "updated": "2026-12-17T08:40:19Z",
@@ -1102,38 +1102,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-14T12:34:00+02:00",
-      "urls": [
-        {
-          "sign": "56cc91215588cf4bd13fa6c82d1d426120272a8e0895a11483f9255509d35bd6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T13:00:00+02:00",
-      "urls": [
-        {
-          "sign": "309e6ac34294080cf9dd8034458ac75f2ccebbea9833dbe0eb7e9d172206c8ff",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vantaan Mikkolan koulun rehtori vahvistaa: seitsemäsluokkalaisten kahdeksan oppitunnin koulupäivät loppuvat joulun jälkeen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-14T14:21:00+02:00",
       "urls": [
         {
@@ -1415,36 +1383,6 @@
         }
       ],
       "title": "Kaskisten kaupunginhallitus päätti äänin 4–3 hankkia ulkopuolisen selvittäjän käymään uudelleen läpi kaupunginjohtaja Markku Lumiota koskevat häirintäepäilyt",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T16:27:20Z",
-      "urls": [
-        {
-          "sign": "d96c084d0f96d575823acecb9c86a8916b8949fb5d62c20221b49094bd0c9cf2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vilppulan avovankilan vangit kasvattavat joulukukkia Suomen ainoassa vankien pyörittämässä puutarhassa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T16:39:32Z",
-      "urls": [
-        {
-          "sign": "517eef0292e2eac6bbc67da9df6ba2ca23ae6b09872cf0ea2ef3dcf3724c4529",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Euroopan keskuspankki valitsi uusien eurosetelien ulkoasun – seteleissä on lintuja ja jokia",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
@@ -6151,23 +6089,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-16T04:44:10Z",
-      "urls": [
-        {
-          "sign": "a082e6b9f44fafcdc4657422ab4d205ff344a5f0cffa5e7591198d2963814247",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T04:45:15Z",
@@ -14064,7 +13985,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T12:55:00+02:00",
+      "updated": "2026-12-17T13:18:00+02:00",
       "urls": [
         {
           "sign": "0e4a01b595efce4597a8982f19006d0c74835cc8e0b551828b7911af7b642115",
@@ -14312,7 +14233,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T11:11:24Z",
+      "updated": "2026-12-17T11:22:18Z",
       "urls": [
         {
           "sign": "a4754e5ec3e78a9bdf9d313ad17bbb42aac82b09d1baa39ac410bf4c0aa57bb6",
@@ -14321,10 +14242,89 @@
           ]
         }
       ],
-      "title": "Helsingin hovioikeus kumosi tuomion Kalasataman kuolemantapauksessa",
+      "title": "Helsingin hovioikeus kumosi tuomion Kalasataman kuolemantapauksessa menettelyvirheen vuoksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T11:30:02Z",
+      "urls": [
+        {
+          "sign": "dc7206def8226bd8d77593130f81bc27ca54aae8d16d12a9b0588b9eb4533360",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "EU määrää Tiktokille 1,9 miljardin euron sakot käyttäjäsuojan puutteesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-17T11:25:52Z",
+      "urls": [
+        {
+          "sign": "fa21911c98ccc32366cdb31ffc9fb6c82c246043f8790a76caec506bcb50f0da",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Junakilpailutus voi tarkoittaa matkustajille pakollisia junanvaihtoja ja useampaa lippua",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-17T13:23:00+02:00",
+      "urls": [
+        {
+          "sign": "dd0652c388fb0e29832656ce9dd46c942ead31b479bb36cb8497be7b57181d12",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "McDonald’s avaa Helsingin keskustaan pääkaupunkiseudun suurimman ravintolan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T13:15:00+02:00",
+      "urls": [
+        {
+          "sign": "977a3daf15d5e47c5a9345f61edb925127cb0bda10b185402f7fbc98efc37dec",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukija Emma Oksanen: Bussissa todistamani rasismi jätti matkustajat reagoimatta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T11:25:08Z",
+      "urls": [
+        {
+          "sign": "4796083b74fbdd86afa01542b7e00b497d6bb38054f7f5841c3c09f0f873d47c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tulli löysi Jyväskylän kotietsinnästä itse rakennetun laboratorion – salakuljetustutkinnassa yksi henkilö kiinniotettu",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
