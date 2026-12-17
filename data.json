@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T04:00:14Z",
+  "updated": "2026-12-17T04:04:24Z",
   "entries": [
     {
       "updated": "2026-12-17T00:24:57Z",
@@ -1040,23 +1040,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-13T20:30:00+02:00",
-      "urls": [
-        {
-          "sign": "f16f7755d8e3060ed55b0b64de6b8ea9185a5a17a5272143b1fac9bc55127271",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-13T21:00:00+02:00",
       "urls": [
         {
@@ -1603,23 +1586,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-14T12:01:00Z",
-      "urls": [
-        {
-          "sign": "104c58071e8e79eb9e29d328378ec9af5590f4af9ef9d533964d9d37de56d3b9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tanssija ja koreografi Sofia Ruija kertoo saaneensa kritiikkiä kaljuudestaan Linnan juhlien jälkeen – puolustaa oikeutta näyttää itseltään",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-14T13:15:00+02:00",
       "urls": [
         {
@@ -1760,21 +1726,6 @@
         }
       ],
       "title": "Poliisi: 17-vuotias mies ampui kaksi laukausta ja osoitti poliiseja aseella Joensuussa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-14T12:03:00Z",
-      "urls": [
-        {
-          "sign": "917462c1ed9d0f1b845caf88d70609ea84bbd6289e8bf4ba2d6a275b0fe4c940",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kevyenliikenteen silta romahti autotielle Turussa – poliisi epäilee jäteauton kuljettajaa törkeästä liikenneturvallisuuden vaarantamisesta",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
@@ -14236,6 +14187,55 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T04:03:00Z",
+      "urls": [
+        {
+          "sign": "3e809b0bed12c8599e74d392ca6d9411af42a37bf8c91340b21a5c8910560573",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hiihtoniilot-podcast tuomitsi Davosin eräyhteislähtökilpailut epäreiluiksi ja hylkää ne jatkosta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T04:04:24Z",
+      "urls": [
+        {
+          "sign": "53dbb1e6d408588dd23b7fe00c4fdf1492647b914b473e587027d47c96255eb5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Presidentti Stubb varoitti tekoälyriskistä G20-kokouksessa – Ruotsin pääministeri Kristersson suhtautuu ennusteeseen varauksella",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T06:00:00+02:00",
+      "urls": [
+        {
+          "sign": "b39148c46afeea9560735e7e5a4dd711444b27ca80b6ffd46490be0adfb7056b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
