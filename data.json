@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T09:59:21Z",
+  "updated": "2026-12-17T10:10:17Z",
   "entries": [
     {
       "updated": "2026-12-17T08:40:19Z",
@@ -1055,21 +1055,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-14T10:34:00+02:00",
-      "urls": [
-        {
-          "sign": "783cec7e60710b4c8cd5a6abcc75c0667987ba943422d33b8b6098e42feedc9b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pitbull esiintyy Tallinnan laululavalla 10. elokuuta",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-14T11:45:00+02:00",
       "urls": [
         {
@@ -1672,21 +1657,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T16:44:08Z",
-      "urls": [
-        {
-          "sign": "2858f197829e28afd7e4a24aab629a541967401347bcc2f0b3c16f885c9e2308",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "EU:n uusi pakotepaketti estää Venäjän miesten jääkiekkomaajoukkueen osallistumisen Saksan MM-kisoihin ensi toukokuussa",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-14T18:37:01Z",
@@ -6156,21 +6126,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-16T00:58:08Z",
-      "urls": [
-        {
-          "sign": "ae263b985dd96c71103ea12af19e4f51b65c89c47bbcf820d05fd432dca6365e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Fintraffic varoittaa: lumi- ja räntäsateet tekevät ajokelistä vaarallisen lähes koko Suomessa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-16T03:50:00+02:00",
       "urls": [
         {
@@ -6184,23 +6139,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T01:50:10Z",
-      "urls": [
-        {
-          "sign": "c0999f4583687ffb9f371f0917fbc4b1b247eecf499a11e3e555bb511e728eba",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump keskeytti korruptiokysymyksen G20-kokouksen yhteydessä – syytti toimittajaa valeuutisten tekemisestä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T02:34:53Z",
@@ -13074,7 +13012,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T07:38:29Z",
+      "updated": "2026-12-17T10:10:17Z",
       "urls": [
         {
           "sign": "d4ee8b712dff1c1b8e083db8a5410795c0de50277817950f20488b9ac81950cd",
@@ -13083,9 +13021,11 @@
           ]
         }
       ],
-      "title": "34-vuotias mies vastaa Oulun käräjäoikeudessa veljensä taposta – myöntää teon, mutta pitää sitä tahattomana",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
+      "title": "Oulun käräjäoikeus tuomitsi 34-vuotiaan Harjun veljensä taposta 8 vuoden, 11 kuukauden vankeuteen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -13967,7 +13907,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-17T11:37:00+02:00",
+      "updated": "2026-12-17T12:00:00+02:00",
       "urls": [
         {
           "sign": "9cd276cad8b6d67ac8c9db4f412ddb44f8e330931d253a835f70d634295a444a",
@@ -13976,7 +13916,7 @@
           ]
         }
       ],
-      "title": "Supo: Venäjän tiedustelu on kiristänyt Signal-tilien kaappaamisyrityksiä Suomessa",
+      "title": "Supo: Venäjä on kiristänyt Signal-tilien kaappaamisyrityksiä Suomessa",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14298,6 +14238,83 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T10:00:53Z",
+      "urls": [
+        {
+          "sign": "d869cf6c4d310c0fd2c08832eaebee471ebee0197e4e79e69f2d68d1f54ffaf5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ville-Veikko Liekkisen esikoisromaani Vedenperkele käsittelee pahuuden periytymistä ja kansanperinnettä keskisuomalaisessa Nevalahdessa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-17T12:00:00+02:00",
+      "urls": [
+        {
+          "sign": "f1b45d1bad48f6975dc0674cb1499b5d09fdac53eb9d2d56b3c4d1237eb651a2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin Sanomat välittää Cantores Minores -kuoron perinteisen joulukonsertin suorana 18. joulukuuta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T10:02:58Z",
+      "urls": [
+        {
+          "sign": "90bbb48b88415a4906d897662a8caf6abea70a433d92799f8a58d912ac521eae",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kauppaketjut: Pienet ja valmiit joulukinkut kasvattavat suosiotaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T10:01:02Z",
+      "urls": [
+        {
+          "sign": "79f467d004c34e0fe49aadb9f3f6c210f83e350d3af8849fe86efb4f4cb3f68f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Balettitanssija Hannu-Pekka Holmström kuoli syöpään",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T10:06:26Z",
+      "urls": [
+        {
+          "sign": "91bbcffb09c800a76af9866b8451e92d1825af357d459f2fe8d2c35d2e9daa5c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ivanka Trumpin G20-juhlan somekuvat herättävät kritiikkiä Yhdysvaltain taloustilanteen vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
