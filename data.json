@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T23:11:00+02:00",
+  "updated": "2026-12-17T21:28:06Z",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1569,21 +1569,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T09:34:51Z",
-      "urls": [
-        {
-          "sign": "f352a80cf82d97ab108ede327c18b9d0126ae3eaec3d0cc0f370964eb6423f80",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV Urheilun tietojen mukaan IF Gnistan hankkii keskushyökkääjä Aaron Appiahin Adeleke Akinyemin korvaajaksi – siirto odottaa lääkärintarkastusta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-15T09:52:01Z",
@@ -6582,21 +6567,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-16T15:51:54Z",
-      "urls": [
-        {
-          "sign": "80d318e84904a80cab1f4774eaedb5339a55ee5c05133de945471ae234cb015e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Asiantuntija arvioi eurooppalaisten tiedusteluyhteistyön Venäjän vastaiset kyberoperaatiot uskottaviksi",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T15:52:05Z",
@@ -13815,7 +13785,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T20:50:56Z",
+      "updated": "2026-12-17T21:18:14Z",
       "urls": [
         {
           "sign": "0762a3259e3363fc910d4a2291e7473612e1c10ad9f638dca814762e1365c5ca",
@@ -13824,7 +13794,7 @@
           ]
         }
       ],
-      "title": "KuPS hävisi avausjakson Nordsjællandille ja jäi Konferensiliigan liigavaiheen viimeiseksi",
+      "title": "KuPS hävisi Nordsjællandille 0–3, jäi Konferenssiliigan lohkovaiheen viimeiseksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14365,6 +14335,40 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T21:28:06Z",
+      "urls": [
+        {
+          "sign": "d4b1c8a4b9b4e2626888d22e49ff2c5369419f9f73dd175a6137c3afaff6ade3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kreml laajentaa väliaikaisen tulitauon Mustallamerelle joulun ajaksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T21:15:33Z",
+      "urls": [
+        {
+          "sign": "8e8259d41eb1147f4182efb5a0c3b47ad7d13e177c95c4995fbf6c3102a12894",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain kongressi kumosi Trumpin veton Epstein-asiakirjalain",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
