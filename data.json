@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T02:00:00+02:00",
+  "updated": "2026-12-17T00:16:05Z",
   "entries": [
     {
       "updated": "2026-12-16T16:37:48Z",
@@ -1424,21 +1424,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T10:18:27Z",
-      "urls": [
-        {
-          "sign": "c06d01f4dcf0715522e5a155ba0f4d77df7c1f8b281622380a6af8c07f63f20e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Israelin uusi hallitus hyväksyi yksimielisesti tutkintakomission Hamasin lokakuun 2023 hyökkäyksestä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-14T11:45:00+02:00",
@@ -14219,6 +14204,21 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T00:16:05Z",
+      "urls": [
+        {
+          "sign": "9703a8a2ed315b05eb288058ad80af1d432c30f23b47fecc643089ce4feeb5bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "EU ja Intia allekirjoittivat vapaakauppasopimuksen, tutkija kritisoi sopimuksen hehkutusta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
