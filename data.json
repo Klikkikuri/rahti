@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T09:11:00+02:00",
+  "updated": "2026-12-17T07:26:59Z",
   "entries": [
     {
       "updated": "2026-12-17T05:26:45Z",
@@ -1821,23 +1821,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T14:47:00Z",
-      "urls": [
-        {
-          "sign": "0aaefeaff210f18898d46bc7d1cb29c8f0094375f17a4f8bf525b28e6022f450",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Martat kertovat videolla, mikä on paistetun joulukinkun säilyvyyden takaraja",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-14T15:00:00+02:00",
@@ -6273,38 +6256,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-15T18:12:47Z",
-      "urls": [
-        {
-          "sign": "288ec27af72c462467b69ac564c6bd77d5af9e1d852ba1a084c8de3b5cb33f69",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "The Athleticin kysely: 28 prosenttia vastanneista NHL-pelaajista myöntää käyttävänsä nuuskaa tai nikotiinipusseja",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-15T18:05:57Z",
-      "urls": [
-        {
-          "sign": "826f57123644de708c31acd3cb176488c608fbd9ea03e8dcc9b42d18a311a544",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T18:04:17Z",
@@ -14208,7 +14159,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T07:08:17Z",
+      "updated": "2026-12-17T07:17:27Z",
       "urls": [
         {
           "sign": "d4ee8b712dff1c1b8e083db8a5410795c0de50277817950f20488b9ac81950cd",
@@ -14217,11 +14168,9 @@
           ]
         }
       ],
-      "title": "34-vuotias mies vastaa oikeudessa veljensä taposta Oulussa",
+      "title": "34-vuotias mies vastaa veljensä taposta Oulussa, piiloutui median edestä",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
+      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -14268,6 +14217,51 @@
       ],
       "title": "Maunulan kirjasto sulkee toisen sisäänkäyntinsä turvallisuussyistä",
       "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T07:23:17Z",
+      "urls": [
+        {
+          "sign": "2432214466b33447c0ac9ad160a596a5d77f9cca642dcd7088ef772b71c79f2b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Zelenskyi torjuu Trumpin väitteen Venäjän halusta rauhaan ja kutsuu sitä hölynpölyksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T07:25:03Z",
+      "urls": [
+        {
+          "sign": "db3f98c0e5ab4e3ae44661af2ff55ade1cc359347db75482da99105c9036c2c2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ranskalainen fitnessurheilija Amelie Trisson, 30, on kuollut",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T07:26:59Z",
+      "urls": [
+        {
+          "sign": "d232982f2d2008a3ea5b51cfa4b0f125a87026680efc799da35177fb54596b57",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puheenjohtajatentin jälkitunnelmat: Purra ja Meri kiistävät Kokoomuksen ja SDP:n väitteet",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
