@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T04:44:28Z",
+  "updated": "2026-12-17T07:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-17T00:24:57Z",
@@ -1040,38 +1040,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-13T21:00:00+02:00",
-      "urls": [
-        {
-          "sign": "b7b6e9b7c09d551e6c46106f3866751632f43d40bdd2003f4138d03074a6cf7d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-13T20:52:00+02:00",
-      "urls": [
-        {
-          "sign": "3360cb50918ad529948083955a4701686c0de4fcda9ec82390bedf482191ba82",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Saksalaislehti Bild julisti Helsingin Tuomaan markkinat yhdeksi Euroopan kalleimmista joulutoreista – kävijöiden mielipiteet hinnoista jakautuvat",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-14T00:12:00+02:00",
       "urls": [
         {
@@ -1697,21 +1665,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T11:52:39Z",
-      "urls": [
-        {
-          "sign": "c23f92956607e47d863f7d1a6a745c4d6e0adbe4dcf0a166ce1ec53888c46619",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Nokian muutosneuvottelut päättyivät – yhtiö vähentää Suomessa 213 työtehtävää",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-14T13:10:00+02:00",
@@ -14234,6 +14187,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T06:45:00+02:00",
+      "urls": [
+        {
+          "sign": "9d9352a97de674fcc628bff8ff347db68d5831450623c50c6d7748840893710d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Maunulan kirjasto sulkee toisen sisäänkäynnin vuodenvaihteessa häiriötilanteiden vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T04:58:31Z",
+      "urls": [
+        {
+          "sign": "d8a6e505f8933fed69113ed22011b663813edad8aee69d1e4af33bf7a0a81bd8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain presidentti Donald Trump käyttää veto-oikeuttaan Epstein-asiakirjojen julkaisulakia vastaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-17T07:00:00+02:00",
+      "urls": [
+        {
+          "sign": "331e56518b74f95e4847f01a622a71358e5d221329e9d9aa01555c01347863d8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
