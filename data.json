@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T19:58:39Z",
+  "updated": "2026-12-17T22:12:00+02:00",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1099,23 +1099,6 @@
       "title": "Euroopan johtajat arvostelivat Putinia Miamin G20-kokouksessa – Putin kiisti Venäjän hyökänneen Ukrainaan",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T06:00:00+02:00",
-      "urls": [
-        {
-          "sign": "c3ff75dbaa05d511c5ba23ea1214a1af75bbdcfd275ce384ddb6ffbedf666ab9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -6527,24 +6510,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-16T14:57:56Z",
-      "urls": [
-        {
-          "sign": "74fdc881398e440a1c259642d2947dfb66611fdacd658156c4a39d4c02180634",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-16T15:23:24Z",
       "urls": [
         {
@@ -8072,7 +8037,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-17T19:00:37Z",
+      "updated": "2026-12-17T20:09:53Z",
       "urls": [
         {
           "sign": "ceed11e6cf918760a639b40711a1befe613566102e6d8db1f375078cbfcc2349",
@@ -8082,7 +8047,7 @@
         }
       ],
       "title": "Yhdysvaltain kongressi kumosi presidentti Trumpin veton Epstein-tiedostojen julkistamislaista",
-      "clickbaitiness": "Moderately Clickbaity",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14387,6 +14352,36 @@
       ],
       "title": "Lauri Kaivoluoto läpäisi Erikoisjoukot-ohjelman",
       "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T22:12:00+02:00",
+      "urls": [
+        {
+          "sign": "cfcb86138b72f314fd41c97dd8f32299a626ea33455f2af41ddd88881908643b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin poliisi pysäytti takaa-ajon Mannerheimintiellä kuljettajan, joka ajoi punaisia päin",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T20:11:12Z",
+      "urls": [
+        {
+          "sign": "06676d46b4c91e0d3e0cd90f7679a9ba2c1f09353a044f0dfb2d096fb609b118",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Erikoisjoukot-voittaja laihtui kymmenen kiloa ja koki leirin fyysisesti raskaaksi",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
     }
