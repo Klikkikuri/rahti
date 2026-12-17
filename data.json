@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T06:42:43Z",
+  "updated": "2026-12-17T06:59:48Z",
   "entries": [
     {
       "updated": "2026-12-17T05:26:45Z",
@@ -961,7 +961,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-16T20:58:53Z",
+      "updated": "2026-12-17T06:54:30Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -970,7 +970,7 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel hyökkäsivät Iraniin helmikuussa 2026 – Iltalehti seuraa Lähi-idän tilannetta",
+      "title": "Yhdysvallat ja Israel hyökkäsivät Iraniin helmikuussa 2026 – Iltalehti seuraa Iranin sotaa ja sen seurauksia",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -1509,21 +1509,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-14T12:39:48Z",
-      "urls": [
-        {
-          "sign": "8b1aa7f7e38b57c5b39f12ddab6580c282923be360343a68d328c32846cc72d8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Finland's annual inflation rate rises to 3.2% in November",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-14T13:00:00+02:00",
       "urls": [
         {
@@ -1883,23 +1868,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-14T14:25:50Z",
-      "urls": [
-        {
-          "sign": "6cdb86280b865cffee11cdcfb5ed651c1c8cd1c32095eb5a184bbfc8363e58e9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "EU asetti pakotteita Iranin vallankumouskaartin kyberyksikölle ja sen johdolle ranskalaisiin supermarketteihin kohdistuneista kyberhyökkäyksistä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -6372,21 +6340,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T17:51:54Z",
-      "urls": [
-        {
-          "sign": "0171c0b880f04d1db1b61c8d193dc4d3e59af9312eff904d262007656c5793cf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehti kysyy lukijoiltaan, kenen pitäisi juontaa Putousta – juontaja julkistetaan tammikuussa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T17:56:00Z",
@@ -14266,6 +14219,53 @@
         }
       ],
       "title": "Sähköpolkupyörän akku syttyi palamaan Vantaalla – palomies muistuttaa latausturvallisuudesta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-17T06:53:38Z",
+      "urls": [
+        {
+          "sign": "fe6440b0ad19d65dc815d2951776f61e711e48eea8a3022c9d545aeda7dacef7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yrittäjien kysely: Purra suosituin pääministeriehdokkaaksi, Kokoomus menettää talouspolitiikan imagoaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T06:59:48Z",
+      "urls": [
+        {
+          "sign": "fcc84307979221c0238269fb853f7d97ba56a9aceafa959e88f713bcd5bea983",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Laboren tutkimus: Elektroniikkateollisuuden romahdus selitti 29 prosenttia Suomen tuottavuuskasvun hidastumisesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T06:50:56Z",
+      "urls": [
+        {
+          "sign": "f0b35edd437a64ed1bf76e8ba102b777e1dff77052b396bab296ae63b4a7c4c5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Porin kaupunginjohtaja ja Forcitin toimitusjohtaja: Serbian räjähdys ei muuta Noormarkun TNT-tehtaan suunnitelmia",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
