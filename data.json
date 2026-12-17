@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T00:16:05Z",
+  "updated": "2026-12-17T00:33:12Z",
   "entries": [
     {
-      "updated": "2026-12-16T16:37:48Z",
+      "updated": "2026-12-17T00:24:57Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -6211,23 +6211,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-15T15:02:48Z",
-      "urls": [
-        {
-          "sign": "cd278be7070b8854779e666521408c948abddefe28304d98514457de2b917d4a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T14:46:00Z",
@@ -14219,6 +14202,21 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-17T00:33:12Z",
+      "urls": [
+        {
+          "sign": "cb617c4086cbd21930ec231cb281e4e791c27804795064e6084990debc8a8327",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehti julkaisee etusivun uutisvalikoiman, johon kuuluvat Trump, Ukraina, horoskooppi ja muita ajankohtaisia aiheita",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
