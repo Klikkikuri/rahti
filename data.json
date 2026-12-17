@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T21:38:27Z",
+  "updated": "2026-12-17T23:58:00+02:00",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1083,23 +1083,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-15T07:00:00+02:00",
-      "urls": [
-        {
-          "sign": "66a04fc3179dfc16a81f3f32c7941ac41a30711e262dc9ab0dba172615830f88",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-10T14:03:11Z",
@@ -13785,7 +13768,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T21:38:27Z",
+      "updated": "2026-12-17T21:56:44Z",
       "urls": [
         {
           "sign": "0762a3259e3363fc910d4a2291e7473612e1c10ad9f638dca814762e1365c5ca",
@@ -13794,7 +13777,7 @@
           ]
         }
       ],
-      "title": "KuPS hävisi Nordsjællandille 0–5 ja jäi Konferenssiliigan lohkovaiheen viimeiseksi",
+      "title": "KuPS hävisi Nordsjællandille 0–5 ja jäi Konferenssiliigan lohkon viimeiseksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14369,6 +14352,21 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T23:58:00+02:00",
+      "urls": [
+        {
+          "sign": "30c7e9aed4661c41a4772c57ea66198f2346ea2ab9faf2ed0214b24fbf544c87",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain kongressi hyväksyi lakiesityksen kiinalaisten autojen kieltämiseksi vuoteen 2042",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
