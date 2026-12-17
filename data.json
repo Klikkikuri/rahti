@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T22:55:53Z",
+  "updated": "2026-12-18T01:02:00+02:00",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1004,23 +1004,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-15T07:27:00+02:00",
-      "urls": [
-        {
-          "sign": "4dd8b0965685c39e11f69c567f073ef692b7592c612f7533ffc41fd101be5a6f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Royal Caribbean Group vahvisti tilaavansa Turun telakalta kaksi uutta Icon-risteilyalusta, joiden yhteisarvo on yli neljä miljardia euroa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-16T10:28:02Z",
@@ -14369,6 +14352,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-18T01:02:00+02:00",
+      "urls": [
+        {
+          "sign": "74d81393f6fa4c814def86141563bc41eda43b9ba395be4d027df57387149e53",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tekoäly-yhtiö Anthropic julkaisi tekoälyn luomia biologian hypoteeseja ja tarjoaa yli 100 miljoonaa dollaria tutkimukseen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
