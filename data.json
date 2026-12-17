@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T07:26:59Z",
+  "updated": "2026-12-17T07:45:22Z",
   "entries": [
     {
       "updated": "2026-12-17T05:26:45Z",
@@ -1744,23 +1744,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-14T15:04:01Z",
-      "urls": [
-        {
-          "sign": "d8f2c4d186007756a862ae56f6e62fd9149e24f72dde682227b2d452ccf7b52f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tommy Karf on nälkälakossa protestina yhteydenpidon rajoituksille ja kertoo VG:lle vaikeasta tilanteestaan – Norjan käräjäoikeus harkitsee hänen ja vaimonsa luovuttamista Suomeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-14T15:00:22Z",
       "urls": [
         {
@@ -1789,23 +1772,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T15:10:00Z",
-      "urls": [
-        {
-          "sign": "ab894e8fbd1f6e00d1b10d07632cdb9eb6e68c86eb8612dae4d7c3302baff25e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Opetushallituksen opetusneuvos: Kotiopetuksessa olevalta puuttuu oikeus oppimisen tukeen – kuntien valvontakäytännöt vaihtelevat",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-14T13:47:25Z",
@@ -1883,21 +1849,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-14T13:29:35Z",
-      "urls": [
-        {
-          "sign": "3bc1ab9081a2817bd2e4fd96dd03f23aa56362c7ce5c22fe5f6e795cb2ae44b2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Finland Chamber of Commerce survey finds more than one in five Finnish export managers report attempts to evade Russia sanctions",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-14T14:55:58Z",
@@ -6335,21 +6286,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-15T18:22:59Z",
-      "urls": [
-        {
-          "sign": "93d7aa5b47423e9afde6727db80d52b318a536184c0c70a0f3002bef41afffb9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kotimaisten kielten keskus valitsi vuoden 2026 sanat – listalla muun muassa kusifiltteri, krääsätulli, seksitaantuma",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-15T18:42:51Z",
       "urls": [
         {
@@ -6427,25 +6363,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-15T18:39:06Z",
-      "urls": [
-        {
-          "sign": "c629b5146b1f300767923fa468307dffba1a16006724ee92aacc8cd392d91779",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        },
-        {
-          "sign": "8b3e7aebcbe015e5d3e2d4bc19789176babbc236c2b75b1fbfb3fe3e110a8b34",
-          "labels": []
-        }
-      ],
-      "title": "Katsojat ihmettelevät Justin Timberlaken käytöstä Apple TV:n uudessa dokumentissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-15T18:22:29Z",
@@ -13939,7 +13856,7 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-17T06:27:49Z",
+      "updated": "2026-12-17T07:45:22Z",
       "urls": [
         {
           "sign": "cc2026740db1c2727703eb0ec4c6d653a636cac13604851dfd6fdc87c380a40e",
@@ -13948,9 +13865,11 @@
           ]
         }
       ],
-      "title": "Kokoomuksen euroedustaja Pekka Toveri kutsui Donald Trumpia käsittämättömän tyhmäksi",
+      "title": "Kokoomuksen euroedustaja Pekka Toveri kutsuu Donald Trumpia käsittämättömän tyhmäksi tämän Ukraina-puheiden vuoksi",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14159,7 +14078,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T07:17:27Z",
+      "updated": "2026-12-17T07:38:29Z",
       "urls": [
         {
           "sign": "d4ee8b712dff1c1b8e083db8a5410795c0de50277817950f20488b9ac81950cd",
@@ -14168,8 +14087,8 @@
           ]
         }
       ],
-      "title": "34-vuotias mies vastaa veljensä taposta Oulussa, piiloutui median edestä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "34-vuotias mies vastaa Oulun käräjäoikeudessa veljensä taposta – myöntää teon, mutta pitää sitä tahattomana",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14264,6 +14183,85 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T07:37:00Z",
+      "urls": [
+        {
+          "sign": "1d012c693b50148c37fdb17c102dd9c47eefa5553dccf956ca6d3692c73ad3a8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Moderni perinnetyyli yhdistää vintagen ja modernin – näin koristellaan joulun ajattomasti",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T07:31:15Z",
+      "urls": [
+        {
+          "sign": "a70bad98f98eb0bad1192d5cf460c631039404610a1db135936c421438c5cec5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tanskan poliisi takavarikoi rajatarkastuksessa seitsemän poroa ja etsii niiden omistajaa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-17T07:37:55Z",
+      "urls": [
+        {
+          "sign": "cefbff349ff1aa214766759611b2cb1332d689acb9590863c4fea7e3e4a0bb91",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Zelenskyistä elokuva – näyttelijäksi Sebastian Stan, joka näyttelee Trumpia",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T07:40:25Z",
+      "urls": [
+        {
+          "sign": "40c54835d546d5e29adce5d910100f0d0e7a7b74a2d0c298e3f95ac768928de7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjän turvallisuuspalvelu FSB käyttää ukrainalaisia teinityttöjä sotilaiden murhiin hunaja-ansoin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T07:39:29Z",
+      "urls": [
+        {
+          "sign": "cab48232d2c5c77bb10d09d91674990b7c7cc26cfa0d767574e42b44ada3f23c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Fysioterapeutti suosittelee asennon vaihtelua ja pieniä liikuntataukoja niskahartiaseudun oireiden lievittämiseen",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
