@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T22:02:02Z",
+  "updated": "2026-12-17T22:55:53Z",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1699,21 +1699,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-15T10:47:27Z",
-      "urls": [
-        {
-          "sign": "2acf74f1c666c957718ece92046e07f2729de55f2d14800007022563d2a765a3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Norva Igloos Resortin ilman rakentamislupaa rakennettu iglukylä Rovaniemellä pysyy suljettuna ainakin tämän talven – toimitusjohtajan mukaan varauksia oli yli 1,5 miljoonan euron edestä, yhtiö irtisanoo 15 työntekijää",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-15T13:03:00+02:00",
       "urls": [
         {
@@ -1806,21 +1791,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-15T11:01:04Z",
-      "urls": [
-        {
-          "sign": "b0a7c3f7694c44a5654ffbf1452be7f9e75f0fda03fe43119eceb1abdd8313f2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kristillisdemokraattien kansanedustaja Peter Östman ei pyri viidennelle kaudelle eduskunnassa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-15T19:27:00+02:00",
@@ -14369,6 +14339,36 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-17T22:54:17Z",
+      "urls": [
+        {
+          "sign": "e29a08d04c9f20271c4c1393e9515a5d9852fa67dd614757a086c25f002a151f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin käski laajentamaan Venäjän sotilasinfrastruktuuria Suomen rajalla Nato-laajenemisen vastineeksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-17T22:55:53Z",
+      "urls": [
+        {
+          "sign": "1ecbfcbe34e9dc7631eb2612ed33952b592d27cea9f424f6167a2de1173ae186",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SpaceX:ää vastaan kanne: Grok-tekoälyä syytetään miehen velkaantumisen ja itsemurhan edistämisestä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
