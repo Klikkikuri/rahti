@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T10:10:17Z",
+  "updated": "2026-12-17T10:29:09Z",
   "entries": [
     {
       "updated": "2026-12-17T08:40:19Z",
@@ -1441,23 +1441,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-14T16:45:00Z",
-      "urls": [
-        {
-          "sign": "a3b32b044e9417bb2ba605815f8f62e85e7d0338edfd1e0bb42e1e343d470d9e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain ja Kiinan kilpailu hallitsee Miamin G20-kokousta – presidentti Trump ei kutsunut Zelenskyitä, presidentti Stubb välittänee Ukrainan viestiä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-14T19:32:17Z",
@@ -6139,36 +6122,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T02:34:53Z",
-      "urls": [
-        {
-          "sign": "c3284e3b547beb33b74497c5f384c4518254d3cbe8a87e49a6a427bbc47071b9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HS-gallup: Perussuomalaiset ohitti kokoomuksen niukasti – SDP johtaa selvästi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-16T03:00:03Z",
-      "urls": [
-        {
-          "sign": "aa03ed98f59b52ab08011a47fb28969ad9d8ade6410695c30d790fa0640d5270",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Netflixin Pamela Smart -dokumentti suututtaa – katsojien mukaan 'Vaarallinen suhde' antaa väärän kuvan 15-vuotiaan kanssa toimimisesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T03:05:04Z",
@@ -14315,6 +14268,54 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T10:29:09Z",
+      "urls": [
+        {
+          "sign": "4a0bf1c601c27522cb7d1f522aa6330631201d4cc1600d86e79e22857fe267ff",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustusvoimat luopuu M23-taisteluasuista kulutus- ja pesuongelmien vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T10:28:43Z",
+      "urls": [
+        {
+          "sign": "ec7d2abef26006fed866384e8f9e981a674f277145cccd4a368e3c3cc1a808d5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pyöräilylegenda Óscar Freire pidätetty ex-puolisonsa ja tämän kumppanin haavoittamisesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T10:15:12Z",
+      "urls": [
+        {
+          "sign": "60fcb3046840b465f572d8eddb76c0f0ec1517244462b922e2a1e4f8e343881a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tutkijat analysoivat Yksin kotona -elokuvan murtovarkaiden aivotärähdysriskit ja suosittelevat oireiden tunnistamista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
