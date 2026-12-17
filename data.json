@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T17:29:57Z",
+  "updated": "2026-12-17T17:44:53Z",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1617,23 +1617,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T08:08:53Z",
-      "urls": [
-        {
-          "sign": "67fb1f0834249e965a5def9f73fdbc5d4ac57e55c04253c2ef954442aafd4ddc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Eduskunta hyväksyi kiireellisessä järjestyksessä perustuslain 10. pykälän muutoksen, joka mahdollistaa poliisin ja tiedusteluviranomaisten laajemmat tiedusteluvaltuudet",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-15T10:17:00+02:00",
@@ -6091,21 +6074,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-16T12:28:36Z",
-      "urls": [
-        {
-          "sign": "00df06b28d9d92ca0431cb571d5be9dcd0e56c96f0508b2bd73a47be5ba107a6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HIFK:n kapteeni Iiro Pakarinen jatkaa seurassa ensi kauteen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-16T13:50:00+02:00",
       "urls": [
         {
@@ -6298,21 +6266,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-16T12:30:03Z",
-      "urls": [
-        {
-          "sign": "57998ddd4d77adb3359665a70940162f6c0ef0d83a4126e53a12c6be25014ea3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsinkiläinen Aleksi Raumo syytetään maanpetoksesta Venäjällä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T12:28:52Z",
@@ -14090,7 +14043,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T17:29:57Z",
+      "updated": "2026-12-17T17:44:53Z",
       "urls": [
         {
           "sign": "25181beb40d3b013f324bf66192d8df06f32fd56473d2195c3002b9ea5a888b6",
@@ -14099,8 +14052,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa SM-liigan otteluita ja päivittää joukkueiden uutisia",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Iltalehti seuraa SM-liigaa: Pelicansin valmentaja kommentoi potkuhuhuja, Kärpät hankki Jokerien tähden",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14386,6 +14339,53 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T17:41:51Z",
+      "urls": [
+        {
+          "sign": "bfe17a426dfe17f2f70a38f20c0b34b7429c0b4734503f46ca2bf1312cf4f914",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "NHL julkisti tähdistöottelun ehdokkaat: 27 suomalaista mukana, Ovetškin kieltäytyi ehdokkuudesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T17:36:19Z",
+      "urls": [
+        {
+          "sign": "a626fc7064ef94e6042b05db89a32f31154d7d01f9aba1bdc88ff55d97938719",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin kaupunginteatterin johtaja Kari Arffman kertoo tekoälyn käytön läpinäkyvistä linjauksista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-17T17:37:54Z",
+      "urls": [
+        {
+          "sign": "1734e828df89a5f31412a2d7e5ffe45921b0909e9ea2dccf5d4eaeb4865a2ea3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi pidätti Oulussa 25-vuotiaan miehen epäiltynä viidestä rasistisesta puukotuksesta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
