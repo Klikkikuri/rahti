@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-17T23:58:00+02:00",
+  "updated": "2026-12-17T22:02:02Z",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1584,21 +1584,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-15T09:54:42Z",
-      "urls": [
-        {
-          "sign": "9d557cf58ac0055ccc07fca2ac8df087dd05f46948cfae491782c25daa8f83c6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin Sanomat: Venäläismiljonäärin yritys osti konkurssiin ajautuneen Zsar-ostoskylän Virolahdella",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-15T10:21:22Z",
@@ -13768,7 +13753,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T21:56:44Z",
+      "updated": "2026-12-17T22:02:02Z",
       "urls": [
         {
           "sign": "0762a3259e3363fc910d4a2291e7473612e1c10ad9f638dca814762e1365c5ca",
@@ -13777,8 +13762,8 @@
           ]
         }
       ],
-      "title": "KuPS hävisi Nordsjællandille 0–5 ja jäi Konferenssiliigan lohkon viimeiseksi",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "KuPS hävisi Nordsjællandille Konferenssiliigan päätöspelissä 0–5 ja jäi lohkon viimeiseksi",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14367,6 +14352,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-17T22:01:10Z",
+      "urls": [
+        {
+          "sign": "b8692aff1e8029fb86f871b58605b4bb74a57021d093839819110f789f5617ef",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pohjoismaiden tutkimus: Lähes joka viides 7–12-vuotias lapsi ylipainoinen, THL ehdottaa elintarvikeverotuksen muutoksia",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
