@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T05:14:51Z",
+  "updated": "2026-12-18T05:30:28Z",
   "entries": [
     {
       "updated": "2026-12-18T01:57:28Z",
@@ -6458,40 +6458,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-16T18:25:32Z",
-      "urls": [
-        {
-          "sign": "f8ccb29e0cd3e4be6ddb5594a355980f77fb666ceff73240bab925a04959ddfd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-16T18:30:36Z",
-      "urls": [
-        {
-          "sign": "1984eace9772cd0abb68d1d20ddb65b8b3be7552e2f3d052d391c148e31366b6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi pidätti Oulun pyöräpuukottajaksi epäillyn Kempeleessä, naapurusto ei kommentoi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T18:33:25Z",
@@ -14374,6 +14340,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-18T05:30:28Z",
+      "urls": [
+        {
+          "sign": "70b766077879f2e018210acc155ea526541c88a748a4f5d8ff98fadbdc85ac80",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kauppapuutarhaliitto: Liiallinen kastelu on yleisin virhe joulukukkien hoidossa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T05:22:47Z",
+      "urls": [
+        {
+          "sign": "1a81d33075f7719a5b26ab6dc43f981ad3b1ec5713e1fc7403166086af4db577",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "KooKoo voitti Ilveksen 3–0 – Suikkanen pilkkasi lehdistötilaisuudessa valmentajien jälkipelitunteja",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
