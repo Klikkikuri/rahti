@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T02:04:00+02:00",
+  "updated": "2026-12-18T00:44:21Z",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -6407,23 +6407,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T16:01:25Z",
-      "urls": [
-        {
-          "sign": "5ba81a372334904416a1850b549c3ec729bdfb3dbdd522203fd76283599076d1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T16:03:33Z",
@@ -14365,6 +14348,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-18T00:44:21Z",
+      "urls": [
+        {
+          "sign": "63dedffd3f25c237c9f46864e9ec861381ba376c52a1408246c3383634803773",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehden horoskooppi tarjoaa pohdittavaa, neuvoja jokaiselle Eläinradan merkille",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
