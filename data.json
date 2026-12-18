@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T23:46:00+02:00",
+  "updated": "2026-12-18T22:05:15Z",
   "entries": [
     {
       "updated": "2026-12-18T20:22:34Z",
@@ -1385,23 +1385,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-16T07:52:32Z",
-      "urls": [
-        {
-          "sign": "a199bf3f7609aa70185943e330fe30044eee3c4d9665b465c4dccbd71973487b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ranskalaiset tutkijat yhdistävät ruoan käsittelyssä ja pakkauksissa esiintyvät kemikaalit korkeaan verenpaineeseen ja sydän- ja verisuonitauteihin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T08:00:00Z",
@@ -6900,21 +6883,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T15:47:02Z",
-      "urls": [
-        {
-          "sign": "96641c718515d137d683737b71b0252cd4252b5e939c21f600af12531d731103",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kassan jakajan käytännöstä käy keskustelua: lukija kertoi ottaneensa toisen asiakkaan tavarat hihnalta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-17T16:13:20Z",
       "urls": [
         {
@@ -6947,21 +6915,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T16:02:34Z",
-      "urls": [
-        {
-          "sign": "f2a7801f5f61e7b0b44c93ae118aa2de9c436cf177c3154ae72522f77de8d49a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Digi- ja väestötietoviraston asiantuntija varoittaa: tietomurtojen aalto jatkuu ja tekoäly lisää uhkaa",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T15:59:04Z",
@@ -14499,6 +14452,55 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-18T22:05:15Z",
+      "urls": [
+        {
+          "sign": "5c7a59a6af825a6857f71afe5dd4e9d2372bb7db9c8aee6c25f3c5e4637f9b9b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ukrainan Britannian-suurlähettiläs Valeri Zalužnyi jätti eronpyyntönsä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T22:01:56Z",
+      "urls": [
+        {
+          "sign": "e83b281af10bb34e69bdf506e391d5c82a2fe376bdc20a3f8861c95a7fc5001e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mangione tuomittiin yli 35 vuodeksi vankeuteen vakuutusyhtiön toimitusjohtajan ampumisesta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-18T22:01:04Z",
+      "urls": [
+        {
+          "sign": "734767a4447b54ee5b0ce5a293c1dabea0db34d694f7457d4fe9f9a67b03655a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Matkustaja raahautui bussin alle Tampereella ja loukkaantui vakavasti",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
