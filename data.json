@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T01:00:59Z",
+  "updated": "2026-12-18T01:57:28Z",
   "entries": [
     {
-      "updated": "2026-12-17T15:18:41Z",
+      "updated": "2026-12-18T01:57:28Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -1533,21 +1533,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T11:27:53Z",
-      "urls": [
-        {
-          "sign": "741a51085e00c296a5ef13fdd1fc09f264d87ff95bb29e7d44995e6f80054482",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomessa ympäristövaikutusten arviointien määrä kolminkertaistui viidessä vuodessa – tutkijatohtori Laura Lakanen epäilee kiireen ja osaamispulan heikentävän laatua",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-15T13:33:00+02:00",
@@ -14362,6 +14347,23 @@
       "title": "Yhdysvaltalainen hallintolähde kertoo AFP:lle Kuuban viranomaisten pyytäneen apua maanpakoon",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-18T01:53:09Z",
+      "urls": [
+        {
+          "sign": "489b2a97dab37e1e5da3b896b6b2041b1b0e4e2171a0845febb27d121f9f5364",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lähteet: Witkoff viivyttää Venäjällä pidettyjen yhdysvaltalaisten perusteettomasti pidätetyiksi määrittelyä – Valkoisen talo kiistää väitteet",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
       "outlet": "Yle Uutiset"
     }
   ]
