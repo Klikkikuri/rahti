@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T21:44:00+02:00",
+  "updated": "2026-12-18T20:00:06Z",
   "entries": [
     {
       "updated": "2026-12-18T18:02:55Z",
@@ -6707,21 +6707,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T14:37:36Z",
-      "urls": [
-        {
-          "sign": "c0bbeafefc107bf33e3e1937e0ce0f5ee17a8d8183fac3e65f46793845da7b6f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kansanedustaja Ville Merinen pahoittelee käytöstään helsinkiläisessä ravintolassa hampurilaiskiistan jälkeen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-17T14:59:27Z",
       "urls": [
         {
@@ -12416,7 +12401,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-18T19:29:44Z",
+      "updated": "2026-12-18T20:00:06Z",
       "urls": [
         {
           "sign": "51a0d8f59af8ca412a52b04dd427750d238a94b7b9240b12ff79c4f4c937a35b",
@@ -12425,10 +12410,11 @@
           ]
         }
       ],
-      "title": "Perjantain SM-liigassa Pelicans kohtaa TPS:n ja Jokerit juhli voittoa",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": null,
+      "clickbaitiness": null,
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
     },
@@ -14427,7 +14413,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-18T19:31:17Z",
+      "updated": "2026-12-18T19:53:09Z",
       "urls": [
         {
           "sign": "de19f3cc0f8d62843df8f1d62058bf05ac793df647cd071b28b8a32261ce0b06",
@@ -14436,7 +14422,7 @@
           ]
         }
       ],
-      "title": "Jokerien kannattajat sytyttivät savusoihtunsa Mikkeli-jäähallissa, aiheuttaen palohälytyksen ja hallin tyhjennyksen",
+      "title": "Jokerien kannattajat aiheuttivat palohälytyksen ja hallin tyhjennyksen Mikkeli-jäähallissa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14506,6 +14492,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-18T19:57:44Z",
+      "urls": [
+        {
+          "sign": "2ceaf6085a32e7cfcb49f094f075054ee6d52d9bbc821917dffe3cadfdc9d393",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sisällöntuottaja Tommi Finnilä lopettaa Donald Trumpin tukemisen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
