@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T22:05:15Z",
+  "updated": "2026-12-18T22:23:46Z",
   "entries": [
     {
       "updated": "2026-12-18T20:22:34Z",
@@ -1416,23 +1416,6 @@
       "title": "Korkein oikeus: Pankki vastaa huijauksen uhrien menetyksistä, ellei asiakas toiminut törkeän huolimattomasti",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T10:05:00+02:00",
-      "urls": [
-        {
-          "sign": "2b0e27438254733629882f93954724e1dc13e85739f8503e881622d40dc21711",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -6949,21 +6932,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-17T16:03:54Z",
-      "urls": [
-        {
-          "sign": "e79947b3dcece832c29da2227fbb1caf3729c196c17081bf3cdc0c9b74731c52",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "KooKoon puheenjohtaja Peltola linjaa: Muut seurat eivät ole kyselleet joukkueen pelaajia – seura ei luovu putoamistaistelussa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-17T17:33:00+02:00",
       "urls": [
         {
@@ -7022,21 +6990,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T16:12:32Z",
-      "urls": [
-        {
-          "sign": "fb9563853822054bf0d7ee0f49ed9088b5aac0c8aa3b12c77f581b17b36bba20",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SDP:n Lindtman kritisoi hallituksen työllisyystavoitetta joululahjamerkillä – Purra vastasi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T16:08:07Z",
@@ -14500,6 +14453,53 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T00:22:00+02:00",
+      "urls": [
+        {
+          "sign": "b1566f73e897f5a3f1285206f43fa8181ea829be106f4ddcf88e6ccbd8fe2cd1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Bussi raahautui Tampereella matkustajan mukana yli 100 metriä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-18T22:23:46Z",
+      "urls": [
+        {
+          "sign": "8b841cf6208f03b7e2b6c256ee3c091f5e441d3415e6daf078fa078f1df7b93b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Romanialainen käsipalloseura purki saksalaiskäsipalloilija Julia Maidhofin sopimuksen raskauden vuoksi sopimusehdon nojalla",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T22:18:26Z",
+      "urls": [
+        {
+          "sign": "048ae4d0ef5db00f15134404b08c1d602c86d3a777df5b4438094c5cefcb52c2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Luigi Mangione tuomittiin 35 vuodeksi UnitedHealthcaren toimitusjohtajan ampumisesta",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
