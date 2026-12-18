@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T02:58:47Z",
+  "updated": "2026-12-18T03:14:01Z",
   "entries": [
     {
       "updated": "2026-12-18T01:57:28Z",
@@ -1424,21 +1424,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-15T10:13:16Z",
-      "urls": [
-        {
-          "sign": "861a6d292b9f7f3135ca2fd02c6146b68a3dd609a5e7554f38bfa9b4cc471062",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Israelin ulkoministeri Lapid sanoo kriitikoiden olevan oikeassa siirtokuntalaisten väkivallasta Länsirannalla",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-15T10:34:36Z",
       "urls": [
         {
@@ -1610,21 +1595,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-15T12:01:00Z",
-      "urls": [
-        {
-          "sign": "9884d091370d7f4377b339e918a7b805431893d47963dd1ed2876175787cfcf7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "STEAn avustuksen loppuminen uhkaa Jyränkölän Setlementin vapaaehtoistoimintaa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-15T11:57:42Z",
@@ -6360,21 +6330,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-16T16:23:56Z",
-      "urls": [
-        {
-          "sign": "f3f31028a6d93c52d4a17cbc069093792a970af3db4fd5e85d7f0ffd80806545",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Osuuskunta Kainuun Kanerva hakee konkurssia Kajaanissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T18:15:00+02:00",
@@ -14335,7 +14290,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-18T02:58:47Z",
+      "updated": "2026-12-18T03:14:01Z",
       "urls": [
         {
           "sign": "80138b224ab66f55dd92b2646e6c4bde8f2f78eeaa1b3b87b84797baa25d90c9",
@@ -14344,7 +14299,7 @@
           ]
         }
       ],
-      "title": "Joel Armian taklaus Jevgeni Malkinia kohti aiheutti tappelutilanteen NHL-ottelussa – Erik Haula ratkaisi Penguinsin voiton jatkoajalla",
+      "title": "Joel Armian taklaus Jevgeni Malkinia kohti aiheutti tappelun NHL-ottelussa – Erik Haula ratkaisi Kingsin voiton jatkoajalla",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14365,6 +14320,53 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T03:01:35Z",
+      "urls": [
+        {
+          "sign": "3dde57e93daf9fcba2e8f75cbdbe158c8a68ed07ff9df6ecd3230ab611da1587",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vain elämää -ohjelman 17. kausi päättyy joulusikermään, jossa kauden vakiokäräiset eivät esiinny",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T03:10:35Z",
+      "urls": [
+        {
+          "sign": "6bd6f4a48871994207426eccc8fd4e3a9ed2e323e2f0f1c2816d2470346e0e80",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Romanian viranomaiset torjuivat viime kuukausina useita Venäjältä ohjattuja sabotaasiyrityksiä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-18T03:00:00Z",
+      "urls": [
+        {
+          "sign": "4b34d049ecbb1a6997c4dfebf47578546ba5deb9489f36f75cf30fd1140f7542",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Influenssa, korona ja norovirus nostavat Ruotsin sairaaloiden valmiustasoa – Suomessa tartunnat kasvavat",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
