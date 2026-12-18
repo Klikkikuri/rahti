@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T20:00:06Z",
+  "updated": "2026-12-18T20:15:17Z",
   "entries": [
     {
       "updated": "2026-12-18T18:02:55Z",
@@ -1385,23 +1385,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-16T07:21:34Z",
-      "urls": [
-        {
-          "sign": "7ec83a85279927946441641654f8f2ab76542314bb4e62d4004222ef5c90c6be",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jensen Huang myönsi kongressinkuulemisessa suhteita useampaan ulkomaalaiseen naiseen",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T07:31:41Z",
@@ -6737,25 +6720,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T14:44:39Z",
-      "urls": [
-        {
-          "sign": "cf56bf3897b4c88ea08abde851b101a0d5662c84699d6e7a3859d393c73ce9e4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        },
-        {
-          "sign": "f23c49f8616a4af7166c31fdf7a665d8df16a6d26d0b428eea82c1f9160ee37e",
-          "labels": []
-        }
-      ],
-      "title": "Grönborg uskoo Tapparan hyökkääjien tehojen kääntyvän – Blichfeld ja Rautiainen aloittaneet kauden vaisusti",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-17T16:37:00+02:00",
       "urls": [
         {
@@ -6771,23 +6735,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T14:46:28Z",
-      "urls": [
-        {
-          "sign": "f41030ee252e8c17305e8136a4421e74b51c013cde1b93a70fe29ed2132c3906",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lidl selittää joulupukkitikkarin reiken valmistusprosessilla",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T14:57:32Z",
@@ -14063,7 +14010,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-18T18:10:36Z",
+      "updated": "2026-12-18T20:04:09Z",
       "urls": [
         {
           "sign": "2d7d1251b2f932d69de13fa98ca3d75e03bae947a99cfe2f8f7e83e21d046659",
@@ -14158,7 +14105,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-18T19:25:18Z",
+      "updated": "2026-12-18T20:10:18Z",
       "urls": [
         {
           "sign": "7b780876085c8c4c8315fbbdf1d8191a7876e9dfa27ae7fa7eeac74bb6602f06",
@@ -14167,7 +14114,7 @@
           ]
         }
       ],
-      "title": "Sosiaali- ja terveysministeri Wille Rydman kritisoi talvitoivotuskohua videolla – VNK kiistää väitteen joulukorttien sisällöstä",
+      "title": "Sosiaali- ja terveysministeri Wille Rydman vastasi joulukorttikohuun videolla – VNK kiistää korttien sisällöstä tehdyt väitteet",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14506,6 +14453,55 @@
       "title": "Sisällöntuottaja Tommi Finnilä lopettaa Donald Trumpin tukemisen",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T20:11:59Z",
+      "urls": [
+        {
+          "sign": "e4a5420fd61bcc454e35404a14ac8b3ebd6f42b06db5772ec0c1b3846399b4d1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "NHL-tähti Quinn Hughes ja malli Kaia Gerber seurustelevat TMZ:n mukaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T20:04:15Z",
+      "urls": [
+        {
+          "sign": "f5e5a0c55f0aa58fdb1a94fb6c3c96eaa1e7f8e69a00a9b371a5c4409c7c763c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jokerit voitti Jukurit 5–3 – päävalmentaja Juuso Hahl kommentoi maalivahdin loukkaantumista ja kapteeni Markus Hännikäinen rauhoitteli faneja",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-18T20:15:17Z",
+      "urls": [
+        {
+          "sign": "43e30fa3865c7316c103caea32ba05b8192fe141b8cf11f2e0632ccec436c952",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Brittiläinen Jessie kertoo rintojensa muuttuneen huomattavasti laihduttuaan Mounjaro-lääkkeellä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
