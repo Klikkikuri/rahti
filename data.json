@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T11:29:00+02:00",
+  "updated": "2026-12-18T09:45:07Z",
   "entries": [
     {
       "updated": "2026-12-18T06:28:42Z",
@@ -1467,38 +1467,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-15T15:35:03Z",
-      "urls": [
-        {
-          "sign": "448621987effc72f91d5d3e145f54fd7a34db6f4ebe2921d10366cc26677b3c0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Emeritusprofessori Olli Mäenpää vaatii lakimuutosta, jolla kuntien omistamat osakeyhtiöt saatetaan osittain julkisuuslain piiriin – taustalla Business Lahden suljettu toimitusjohtajahaku",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-15T17:49:00+02:00",
-      "urls": [
-        {
-          "sign": "c8b280f6d87d588f4870419bafb185bd74a4cc4dda34eb9f690572ef961a3dba",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tilastokeskus: Pienituloisten määrä Suomessa nousi viime vuonna korkeimmilleen ainakin 30 vuoteen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-15T18:00:00+02:00",
@@ -6705,21 +6673,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T05:29:15Z",
-      "urls": [
-        {
-          "sign": "0d5ff1c7d6a4823b505f44385505d5dfa184ef3c8d01a751306e48751cf088c4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "NHL-ottelussa New York Islandersin maalivahti Semjon Varlamov huitoi Colorado Avalanchen Nazem Kadria mailalla, sai ulosajon – Avalanche voitti 5–3",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T05:40:10Z",
@@ -14144,7 +14097,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-18T11:29:00+02:00",
+      "updated": "2026-12-18T11:33:00+02:00",
       "urls": [
         {
           "sign": "19fd400dcda5275371a63d0acd8d28d48d2d6a34e0a9b56b44e54261e3976228",
@@ -14153,8 +14106,8 @@
           ]
         }
       ],
-      "title": "Suomen Pankki: Talouskasvu jatkuu, mutta julkinen velka nousee 96 prosenttiin bruttokansantuotteesta",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Suomen Pankki ennustaa talouskasvun jatkuvan, mutta julkisen velan nousevan ennätykselliseen 96 prosenttiin BKT:stä",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14389,6 +14342,53 @@
         }
       ],
       "title": "Parolan yhteiskoulun rakennustyömaalla sattui työtapaturma – työntekijä menehtyi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-18T09:45:07Z",
+      "urls": [
+        {
+          "sign": "445e798b876aa283016cd2daecb31a5921e8b758de0c2a3be2e39389745634bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "IL-arvio: Avengers: Doomsday saa kaksi tähteä – hahmokuorma ja kaupallinen mittakaava heikentävät elokuvaa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T11:41:00+02:00",
+      "urls": [
+        {
+          "sign": "7ad48afaaeff2a71f988f35e97e17b9a21e520ddf37dce3c6858d9e0bda8e1ff",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-18T09:38:11Z",
+      "urls": [
+        {
+          "sign": "9c1eb969f951c074454c6f7a10cbb5963041db01adda829cf8d5addfddb1cb74",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pohjois-Savon käräjäoikeus hylkäsi syytteet: Mies kuoli viisaudenhampaan poiston jälkeen",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
