@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T00:44:21Z",
+  "updated": "2026-12-18T01:00:59Z",
   "entries": [
     {
       "updated": "2026-12-17T15:18:41Z",
@@ -1518,21 +1518,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T11:09:05Z",
-      "urls": [
-        {
-          "sign": "2ec1ba78c26df2400c78106571e32d292dc67866c69f8f160a6c7ec33e663eb3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi etsii kadonnutta 75-vuotiasta miestä Taivalkosken Tyräjärvellä – pitää hukkumista mahdollisena",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-15T13:15:00+02:00",
@@ -14363,6 +14348,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T01:00:59Z",
+      "urls": [
+        {
+          "sign": "f650e9f1e682824ea7340dac6abb0408d463e932af1be91cefcbf457623fcaa3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltalainen hallintolähde kertoo AFP:lle Kuuban viranomaisten pyytäneen apua maanpakoon",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
