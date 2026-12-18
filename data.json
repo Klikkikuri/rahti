@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T20:27:49Z",
+  "updated": "2026-12-18T22:42:00+02:00",
   "entries": [
     {
       "updated": "2026-12-18T20:22:34Z",
@@ -1385,23 +1385,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-16T07:31:41Z",
-      "urls": [
-        {
-          "sign": "769c7afe2f0e592a57b729fc7560f36a8c3f48d3ee942a47ac6ffeeee617e96e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomen maastohiihto voi jäädä ilman maailmancupin palkintosijaa ennätyspitkään Tour de Skin avauksessa – Jari Isometsä: ”Olemme vähän lirissä”",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T07:33:24Z",
@@ -6934,40 +6917,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T15:04:20Z",
-      "urls": [
-        {
-          "sign": "8810207c56dd91e87eb9183b56e3f1de86b0dd979f9fc35e3f4aef6c6ec1da91",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusministeri Häkkänen kehottaa varovaisuuteen Signal-sovelluksen käytössä Venäjän kyberuhkien vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-17T15:00:40Z",
-      "urls": [
-        {
-          "sign": "d9f82a147fd91820e917c0925a13792c44cef0c13d63f3132200269d0161b9d0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T15:21:44Z",
@@ -14237,7 +14186,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T21:32:00+02:00",
+      "updated": "2026-12-18T22:42:00+02:00",
       "urls": [
         {
           "sign": "8ed8dca4eef7894a546022fa5206a897881ed50fde922ab4ea53b9c815c086c3",
@@ -14246,7 +14195,7 @@
           ]
         }
       ],
-      "title": "Yhdysvaltain kongressi kumosi Trumpin veton Epstein-asiakirjojen julkistamisesta",
+      "title": "Yhdysvaltain kongressi kumosi Trumpin veton Jeffrey Epstein -asiakirjojen julkistamisesta",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14503,6 +14452,55 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T20:34:06Z",
+      "urls": [
+        {
+          "sign": "71f905b19f60abee8c15d700a4f5068c866d02f1987e5ce904d3018eaf1a1b9e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ikea toi ramadan-malliston Suomeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T20:36:31Z",
+      "urls": [
+        {
+          "sign": "83d21f4f01a06720071d568882bc318a6207810e219f33fe2184109517725276",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jokerit voitti Jukurit 5–4 – palohälytys keskeytti ottelun Mikkelissä",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T20:35:59Z",
+      "urls": [
+        {
+          "sign": "bf139949400658c43092ce75daaf4341cc6b5807364b1675d271102b0696cb78",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kongressi kumosi Trumpin veton Epstein-asiakirjoista – republikaanit kyseenalaistavat presidentin toiminnan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
