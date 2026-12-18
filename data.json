@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T21:05:54Z",
+  "updated": "2026-12-18T21:28:34Z",
   "entries": [
     {
       "updated": "2026-12-18T20:22:34Z",
@@ -2130,23 +2130,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T12:13:44Z",
-      "urls": [
-        {
-          "sign": "284ee088c61afbd6a3fa470ae8ba5a4c2646255bf72990312282317126f4c71f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HS: Neljä Nokian johtajaa eroaa toimitusjohtaja Justin Hotardin erimielisyyksien vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-16T12:28:52Z",
@@ -6153,21 +6136,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-17T15:45:42Z",
-      "urls": [
-        {
-          "sign": "077c9a865d5a2813d27665138b3389bdbb567c5902a77d59fb8301ae1318a6c7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yleisradion paikallisuutisten päätoimittaja Riikka Räisänen kuoli 55-vuotiaana – Yle menetti toisen päätoimittajansa alle puolessa vuodessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-17T13:10:33Z",
       "urls": [
         {
@@ -6930,21 +6898,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T15:44:50Z",
-      "urls": [
-        {
-          "sign": "13b01a4cd98f57054a7f7015a857b61310b2d78f6365f332ae5f5d0d336c41f3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "New Jersey Devils kutsui suomalaispuolustaja Topias Vilénin NHL:ään",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T15:47:02Z",
@@ -14499,6 +14452,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-18T21:28:34Z",
+      "urls": [
+        {
+          "sign": "2ceaa21962dae4d9a264771eb990477ee641c69b4cef585c1f394bc561b07ea2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ranska poistaa avioliiton seksivelvollisuuden laista",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T21:25:41Z",
+      "urls": [
+        {
+          "sign": "59489acc9603be3371ccaaaf1cadb9bcb3d1e50138d46b5770e6ffb3d32f0aa8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Eurojackpot-arvonta toi Lahteen yli 717 000 euroa, Suomeen kolme voittoa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T21:28:23Z",
+      "urls": [
+        {
+          "sign": "bd92b631a6f186a1f4ce8e704309f34015a460340c3b8fd39f3c4be2f7d0f1e4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain tuomioistuin tuomitsi Luigi Mangionen yli 35 vuodeksi vankeuteen UnitedHealthcaren toimitusjohtajan murhasta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
