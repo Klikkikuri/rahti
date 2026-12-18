@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T04:33:50Z",
+  "updated": "2026-12-18T04:47:16Z",
   "entries": [
     {
       "updated": "2026-12-18T01:57:28Z",
@@ -6379,21 +6379,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T17:44:33Z",
-      "urls": [
-        {
-          "sign": "4ce082b03de0fa2b4ca7f137851ad467135c729a356479e9cafd9801307904ee",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin hovioikeus päätti vapauttaa ehdonalaiseen 2010 Tampereella vaimonsa surmannut mies",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T19:09:53Z",
@@ -14367,6 +14352,23 @@
       "title": "Parkkipaten toimitusjohtaja vertasi yövuorojen lakkauttamista valmispizzaan, työntekijät pitävät sitä halventavana",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T04:47:16Z",
+      "urls": [
+        {
+          "sign": "52355a06a07a5c04a5764569e5711e9f0a1b4a707b5a14d8d59e05281e13b12e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Edmonton Oilers voitti Dallas Starsin 5–1 – Draisaitl ja McDavid johdattivat Oilersin voittoon",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
