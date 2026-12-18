@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-18T01:57:28Z",
+  "updated": "2026-12-18T02:42:46Z",
   "entries": [
     {
       "updated": "2026-12-18T01:57:28Z",
@@ -1580,23 +1580,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-15T11:57:14Z",
-      "urls": [
-        {
-          "sign": "bc97075e1a4b38ab2b45dbd7dcd4dc9ea16f68e54c0481aa5d643953538872bb",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Stubb pitää tiedotustilaisuuden Miamissa G20-kokouksen yhteydessä – Yle seuraa suorana kello 15.30 Suomen aikaa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-15T12:03:50Z",
@@ -6377,21 +6360,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T16:03:33Z",
-      "urls": [
-        {
-          "sign": "344932eb05c7c92978ee15d5024c77d2fb67bdc77b31b87cef890e513c7e7afa",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Testaa tietämyksesi maailmanhistorian vuosiluvuista 10 kysymyksellä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-16T16:27:50Z",
@@ -14365,6 +14333,36 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-18T02:42:46Z",
+      "urls": [
+        {
+          "sign": "bc55cba2ee2a191f9f8fbdd21746f018cccaf42978614620d6ae1be40d9569a3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kongressi kumosi Trumpin veton Epstein-asiakirjojen julkistamisesta – oikeudellinen prosessi jatkuu",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-18T02:36:31Z",
+      "urls": [
+        {
+          "sign": "80138b224ab66f55dd92b2646e6c4bde8f2f78eeaa1b3b87b84797baa25d90c9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Joel Armian taklaus Jevgeni Malkinia kohti johti tappelukseen ja rangaistuksiin NHL-ottelussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
