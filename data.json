@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T14:14:37Z",
+  "updated": "2026-12-19T14:22:48Z",
   "entries": [
     {
       "updated": "2026-12-19T13:43:41Z",
@@ -1601,23 +1601,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-16T16:07:00Z",
-      "urls": [
-        {
-          "sign": "06d7ccb87d027f5b2cd72d064559f2b69c32ae0c63de7b978f6e43904ca72a74",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Croissant-taikinasta valmistetut joulutortut tarjoavat helpon vaihtoehdon perinteiselle reseptille",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T16:57:45Z",
@@ -6943,23 +6926,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T07:17:58Z",
-      "urls": [
-        {
-          "sign": "82997f088af8631d62285e8b448b22a9fc6cd66d5d8786104e4fc6d84551e9e0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T07:24:55Z",
@@ -13972,7 +13938,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-19T12:28:43Z",
+      "updated": "2026-12-19T14:21:39Z",
       "urls": [
         {
           "sign": "070256c306e02d568c5e5d7f50d8faa3f6fb18525ed71c6a18b567e949141ec7",
@@ -13981,9 +13947,11 @@
           ]
         }
       ],
-      "title": "Turistibussi ajoi ojaan Rovaniemen Nelostiellä, 27 matkustajaa selvisi ilman loukkaantumisia",
+      "title": "Turistibussi ajoi ulos Rovaniemen Nelostieltä, 27 matkustajaa selvisi ilman loukkaantumisia",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14533,6 +14501,36 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T14:22:48Z",
+      "urls": [
+        {
+          "sign": "a528636f7d2f2900209729fd03ecd90b0d9add100e8473726bd5f374cf0b2ca8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilkka Herola sijoittui viidenneksi yhdistetyn maailmancupissa Ramsaussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T14:21:51Z",
+      "urls": [
+        {
+          "sign": "030f04c3e6e86d921d81e64ce96d98f5c65ad6d1b4fc15f26abec4f266ead66c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sofia Mattila sijoittui kahdeksanneksi mäkihypyn maailmancupissa Engelbergissä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
