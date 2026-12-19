@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T11:09:49Z",
+  "updated": "2026-12-19T11:27:41Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -1588,23 +1588,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-16T14:40:17Z",
-      "urls": [
-        {
-          "sign": "6241bd9ce26046aa920c0c413fec320acff54919577aceee9afa22c0063be260",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläistoimittajat pyrkivät haastattelemaan presidentti Stubbia G20-kokouksessa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-16T14:44:00Z",
       "urls": [
         {
@@ -1730,21 +1713,6 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T17:55:00+02:00",
-      "urls": [
-        {
-          "sign": "bc50988a8d92fa72a02069f6fe11864e4b88af879c84c77c13dfa2ab064d259f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomalaistekijöitä mukana kahdessa Oscar-lyhytlistoille päässeessä elokuvassa – toinen jo Areenassa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -7015,23 +6983,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T05:01:32Z",
-      "urls": [
-        {
-          "sign": "effee67376a18b16e1a2590def6cc3ca3b2ba63e32d4ee4e9c8c38e02f188161",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T05:02:03Z",
@@ -14527,6 +14478,53 @@
         }
       ],
       "title": "Vedonlyöntivinkit: KooKoo–Pelicans ja Liverpool–Tottenham lauantain huippuotteluina",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T13:15:00+02:00",
+      "urls": [
+        {
+          "sign": "9d8dd19e50b3d07b9829664500a7e7d0baf8cb9e2c5d14ff9f2807b3969c9e22",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Finanssiala ja TELA puolustavat eläkerahastojen sijoituskuluja riskien hajauttamisen ja tuoton vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-19T11:14:58Z",
+      "urls": [
+        {
+          "sign": "17cec3ca84934e5874be0290cc493ea93ddd118cb9b9709637cd467c91a2ee13",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Meteorologi Liisa Rintaniemi kertoo kuukausiennusteen lupaavan lauhaa säätä vuodenvaihteessa ja aina tammikuun kolmannelle viikolle asti",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T11:27:41Z",
+      "urls": [
+        {
+          "sign": "ce119f5310e2e6819067e49caab9ca4871c805030819c143dde8cb36f75c1274",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuopion asuntomyyjä käyttää savolaista huumoria mainoksessaan asuntojen edullisuuden korostamiseksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
