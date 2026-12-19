@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T09:15:09Z",
+  "updated": "2026-12-19T09:42:06Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -1554,21 +1554,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-16T12:59:15Z",
-      "urls": [
-        {
-          "sign": "77e8cc998e28ffb40e816c2efb237735265c93832cc2d63b0ec6784ec3b9f663",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV:n vaalitenttiin osallistuvat Purra, Lindtman ja Partanen – asiantuntija odottaa talouspolitiikan keskustelua",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T13:07:13Z",
@@ -6974,36 +6959,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-18T03:14:01Z",
-      "urls": [
-        {
-          "sign": "80138b224ab66f55dd92b2646e6c4bde8f2f78eeaa1b3b87b84797baa25d90c9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Joel Armian taklaus Jevgeni Malkinia kohti aiheutti tappelun NHL-ottelussa – Erik Haula ratkaisi Kingsin voiton jatkoajalla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-18T03:01:35Z",
-      "urls": [
-        {
-          "sign": "3dde57e93daf9fcba2e8f75cbdbe158c8a68ed07ff9df6ecd3230ab611da1587",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vain elämää -ohjelman 17. kausi päättyy joulusikermään, jossa kauden vakiokäräiset eivät esiinny",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-18T03:10:35Z",
       "urls": [
         {
@@ -7141,21 +7096,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T03:30:55Z",
-      "urls": [
-        {
-          "sign": "c5d13d31668f0941f88c527806654fe4045f9be424fb1d2d2eeb642273b724ad",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Digi- ja väestötietoviraston asiantuntija Kimmo Rousku varoittaa tietomurtojen pitkäaikaisista seurauksista ja antaa toimintaohjeet",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T03:48:11Z",
@@ -11318,7 +11258,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-18T15:58:25Z",
+      "updated": "2026-12-19T09:37:03Z",
       "urls": [
         {
           "sign": "d0b32a03df7e4192139106672dbc8d6869d16480c5bd893fe232c0ea49e01bc3",
@@ -11327,9 +11267,10 @@
           ]
         }
       ],
-      "title": "Kaksi vankia paennut Monsin vankilasta Belgiassa – etsintä käynnissä",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Kaksi vankia paennut Monsin vankilasta Belgiassa",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
+        "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
@@ -14510,6 +14451,72 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-19T09:30:50Z",
+      "urls": [
+        {
+          "sign": "0617858b703a1bc522863b1bb574a86b7b3963c956b9bbb8168b5d84ff2bdf0e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Andy McCoy:n asuntoon syttyi tulipalo – kitaristi pääsi sairaalasta häkämyrkytyksen jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T09:42:06Z",
+      "urls": [
+        {
+          "sign": "5810b918ea4c20fafcdc6c1e7fb1bb47c2ccea775b2ca2226062bfb50f472e15",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Virolaismedia kertoo Stubbin pyynnöstä hillitä Viron ulkopolitiikan lausuntoja, mutta lähteet pitävät sitä huhuna",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T09:37:00Z",
+      "urls": [
+        {
+          "sign": "88c5d9048f03b7e7422d9f24667ec76aa4a6728495ff925d8bf67c978e70608a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jukurit teki rikosilmoituksen Jokerifaneista soihduttamisen vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T09:38:00Z",
+      "urls": [
+        {
+          "sign": "9df5be084ee5f8e5a23fe7154c8b57a4f235a0fc0130756798683019d0094681",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Autoliiton koulutuspäällikkö: Sohjossa auto lähtee herkästi liirtoon – aja ajourissa ja kierrä tulvapaikat",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
