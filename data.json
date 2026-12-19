@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T15:43:05Z",
+  "updated": "2026-12-19T15:57:09Z",
   "entries": [
     {
       "updated": "2026-12-19T13:43:41Z",
@@ -1601,40 +1601,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-16T18:00:00Z",
-      "urls": [
-        {
-          "sign": "af3e1765def127d257ee95544c138d746dfaa3e06283564a5b79ecb052cdb8af",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV:n vaalitentissä Orpon korvaaja Karoliina Partanen sai Pöllöraadin kiitokset",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T17:56:49Z",
-      "urls": [
-        {
-          "sign": "a47fcad5125e10be568214a0d2ca3e7f282172277424d98513c85538eb8294c4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tekoäly esitti kiperiä kysymyksiä puoluejohtajille MTV:n vaalitentissä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T20:00:00+02:00",
@@ -6788,23 +6754,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-18T08:01:58Z",
-      "urls": [
-        {
-          "sign": "e11ea8ce4002edbd7a43bdf3106b677301f26f4c98bcaed1bfb7aba113df7f8e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-18T08:11:53Z",
       "urls": [
         {
@@ -9048,7 +8997,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-19T11:51:00+02:00",
+      "updated": "2026-12-19T17:47:00+02:00",
       "urls": [
         {
           "sign": "28061a9730355fef46865e2e65170f673563fe71c625cdbea4b679284615a2a6",
@@ -13684,7 +13633,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-19T14:37:00+02:00",
+      "updated": "2026-12-19T17:49:00+02:00",
       "urls": [
         {
           "sign": "2c88096d8b30ad9a142e92ad78f4cbdf23e85c8a17c3dfa4147dca890d6908e7",
@@ -13693,7 +13642,7 @@
           ]
         }
       ],
-      "title": "Ohjelmistosuunnittelija Riley Walz suoritti tekoälyagentillaan kanditason korkeakoulututkinnon Utahissa jäämättä kiinni – OECD:n raportin mukaan tekoälyvilpin määrä kasvaa korkeakouluissa maailmanlaajuisesti",
+      "title": "Tekoälyagentti suoritti verkkoyliopiston tutkinnon – OECD:n raportti kertoo tekoälyvilpin kasvusta",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14253,7 +14202,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-19T14:47:49Z",
+      "updated": "2026-12-19T15:55:12Z",
       "urls": [
         {
           "sign": "caff20a5e18c6f46a1a61653b78cc0bb9e912d72b60d1a9f995a6cb7c2ed2183",
@@ -14263,14 +14212,14 @@
         }
       ],
       "title": "Lidlin vartija kuoli Tampereella seurattuaan epäiltyjä myymälävarkaita – poliisi tutkii tapahtunutta ryöstönä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-19T15:42:28Z",
+      "updated": "2026-12-19T15:50:43Z",
       "urls": [
         {
           "sign": "9cf9ef223021d7a4460f19ceec4d9fb8354fb9a120b8ae5e70378b2f253b8606",
@@ -14279,7 +14228,7 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa Ice Cage 9 -kamppailutapahtumaa Veikkaus-areenalla",
+      "title": "Iltalehti seuraa Ice Cage 9 -tapahtumaa: suomalaisottelijat kamppailevat Veikkaus-areenalla",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14557,6 +14506,55 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-19T15:45:31Z",
+      "urls": [
+        {
+          "sign": "08a7dbfecac43a406f442ca1039bbb3468e173f406fc1d0b739e8052f83e2680",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kokoomuksen Jukka Kopra kritisoi perussuomalaisten linjausta ammattiliittojen kanneoikeudesta ja Purran kannan muutoksesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T15:57:09Z",
+      "urls": [
+        {
+          "sign": "c6d9e9d5895c16b7436e5c9f3117d7ad33b8797f366dce832fe192054c988d83",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ranskan viranomaiset jalkauttavat 70 000 poliisia joulua edeltävien mielenosoitusten varalta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T15:48:43Z",
+      "urls": [
+        {
+          "sign": "17acaa34eb7bf5e38421986f2404139e55e883bc383f34e236275afe8681e9e7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Presidentti Niinistö onnitteli Rauman Lukkoa 90-vuotisjuhlaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
