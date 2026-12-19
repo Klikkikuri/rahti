@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T09:42:06Z",
+  "updated": "2026-12-19T10:00:04Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -1632,21 +1632,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T16:45:00+02:00",
-      "urls": [
-        {
-          "sign": "b6607d937ac9444b76b4112cb075751641b071063201b30c543e3bfa0a011cfd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukija: Kuninkaantammesta puuttuvat ruokakauppa, postilaatikot – vetoaa Helsingin päättäjiin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -7038,21 +7023,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-18T03:34:20Z",
-      "urls": [
-        {
-          "sign": "dc45b1dc7fb36a63d9faf2bdc91c153460958b1353dc4d74d1431e23b932a7bc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Boston Bruins päästää vastustajan avauslaukauksen maaliin neljässä peräkkäisessä NHL-ottelussa",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-18T03:29:57Z",
       "urls": [
         {
@@ -10453,7 +10423,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-18T23:46:00+02:00",
+      "updated": "2026-12-19T11:51:00+02:00",
       "urls": [
         {
           "sign": "28061a9730355fef46865e2e65170f673563fe71c625cdbea4b679284615a2a6",
@@ -10462,7 +10432,7 @@
           ]
         }
       ],
-      "title": "Yhdysvaltain tuomioistuin tuomitsi Luigi Mangionen yli 35 vuodeksi vankeuteen United Healthcare -toimitusjohtajan murhasta",
+      "title": "Yhdysvaltain tuomioistuin tuomitsi Luigi Mangionen yli 35 vuodeksi vankeuteen United Healthcare -toimitusjohtajan ampumisesta",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14423,7 +14393,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T09:04:21Z",
+      "updated": "2026-12-19T09:53:00Z",
       "urls": [
         {
           "sign": "693a4704b359916010b8445eaa1b708e1382d4d714425a8f40628eee1328ec5e",
@@ -14432,8 +14402,8 @@
           ]
         }
       ],
-      "title": "Thomas Rettenegger voitti mäkihypyn yhdistetyn maailmancupissa Ramsaussa – suomalaiset jäivät kauas kärjestä",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Minja Korhonen viides yhdistetyn mäkiosuudella Ramsaussa – Hagen kaatui, Brabec hylättiin",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14517,6 +14487,40 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T10:00:04Z",
+      "urls": [
+        {
+          "sign": "02611abb5c11eee26f124b5133e8df3c5ef57390216eadd0a03a0c16ab68d678",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T11:45:00+02:00",
+      "urls": [
+        {
+          "sign": "8337ae08c95e33c9fe198d4b24e815af2b53b33873efd71e076e0cde08b065d1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukijan mielipide: 87-vuotias sotaorpo Pirjo Tuominen kirjoittaa elinikäisestä surusta ja veteraanituen eroista",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
