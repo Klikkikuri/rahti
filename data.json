@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T00:35:00+02:00",
+  "updated": "2026-12-19T23:09:42Z",
   "entries": [
     {
       "updated": "2026-12-19T18:34:07Z",
@@ -7010,21 +7010,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-18T11:50:59Z",
-      "urls": [
-        {
-          "sign": "a356b726139763e218d242c3be483ae12dbed3c53120f6fffbe3985e08fa7a58",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vedonlyöntianalyysi arvioi englantilaisia jalkapallo-otteluita ja tilastohavaintoja",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -14558,6 +14543,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-19T23:09:42Z",
+      "urls": [
+        {
+          "sign": "f9f10c000fe4e53089f1eda76b728f4fd026d68e759e0fd3660ef1f07add916d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Niko Aikonen voitti Ice Cagen kevyensarjan mestaruuden kaadettuaan Omar Tugarevin",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
