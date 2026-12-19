@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T16:30:27Z",
+  "updated": "2026-12-19T16:43:50Z",
   "entries": [
     {
       "updated": "2026-12-19T16:08:34Z",
@@ -1842,21 +1842,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T23:35:27Z",
-      "urls": [
-        {
-          "sign": "632f89469cb32d9ff532602a01c76f4ea00fb20b6f742eb9c60076123d63859f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Markkinat odottavat Euroopan keskuspankin nostavan ohjauskorkojaan tänään",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-17T02:00:00+02:00",
@@ -12732,7 +12717,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-19T15:09:59Z",
+      "updated": "2026-12-19T16:38:16Z",
       "urls": [
         {
           "sign": "81fc6e55fcad7ed0b6c04dfd2ce4a20a5a052654b2ae86dd6cf47e767c23f541",
@@ -12741,9 +12726,10 @@
           ]
         }
       ],
-      "title": "Poliisi pyytää silminnäkijöitä Tampereen Rongankadun ja Rautatienkadun välisellä tasanteella perjantaina kello 15.21–15.30 tapahtuneeseen epäiltyyn ryöstöön – vartija on kuollut",
+      "title": "Poliisi pyytää silminnäkijöitä Tampereen Rongankadun ja Rautatienkadun välisellä tasanteella perjantaina kello 15.21–15.30 tapahtuneesta epäillystä ryöstöstä, jossa vartija kuoli",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
+        "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
@@ -14093,7 +14079,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-19T15:55:12Z",
+      "updated": "2026-12-19T16:35:03Z",
       "urls": [
         {
           "sign": "caff20a5e18c6f46a1a61653b78cc0bb9e912d72b60d1a9f995a6cb7c2ed2183",
@@ -14102,15 +14088,16 @@
           ]
         }
       ],
-      "title": "Lidlin vartija kuoli Tampereella seurattuaan epäiltyjä myymälävarkaita – poliisi tutkii tapahtunutta ryöstönä",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Lidlin vartija kuoli Tampereella seurattuaan epäiltyjä myymälävarkaita – poliisi kaipaa havaintoja",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
+        "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-19T16:29:06Z",
+      "updated": "2026-12-19T16:43:50Z",
       "urls": [
         {
           "sign": "9cf9ef223021d7a4460f19ceec4d9fb8354fb9a120b8ae5e70378b2f253b8606",
@@ -14120,7 +14107,7 @@
         }
       ],
       "title": "Iltalehti seuraa Ice Cage 9 -tapahtumaa Veikkaus-areenalla: Tugarev ja Aikonen mestaruusottelussa",
-      "clickbaitiness": "Very Clickbaity",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14161,7 +14148,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T16:20:25Z",
+      "updated": "2026-12-19T16:42:59Z",
       "urls": [
         {
           "sign": "d73c03fc85c5c0a59f48af3aa0dc469ca7d7459d0a55529503d48138d1d643c1",
@@ -14561,7 +14548,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-19T16:30:27Z",
+      "updated": "2026-12-19T16:35:19Z",
       "urls": [
         {
           "sign": "b5209b8d9dff7c8c1ee2f80a9aa76a024006b3089ac1071679d29a453c266f4b",
@@ -14570,12 +14557,27 @@
           ]
         }
       ],
-      "title": "Lidlin vartija kuoli Tampereella kauppavarkaiden takaa-ajon yhteydessä",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Lidlin vartija kuoli Tampereella kauppavarkaiden takaa-ajon yhteydessä – poliisi tutkii tapausta ryöstönä",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T16:31:51Z",
+      "urls": [
+        {
+          "sign": "587505404278a29ea8482866c29959b130c06fe9772e14c9c93ac0d8dfd48eb3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuuma Aperol, piparimatcha ja alkoholinen julmust nousevat suosioon joulumarkkinoilla Euroopassa ja Yhdysvalloissa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
