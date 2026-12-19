@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T11:55:00Z",
+  "updated": "2026-12-19T12:10:25Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -532,7 +532,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-18T12:15:29Z",
+      "updated": "2026-12-19T12:03:50Z",
       "urls": [
         {
           "sign": "9a4ba9210ad1e54f1fa063f90f06d7eb82abcd2fa4c7e864d24c6bfc79836479",
@@ -1586,21 +1586,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T14:56:38Z",
-      "urls": [
-        {
-          "sign": "ff14357148f0423c533ed9945c2d35896dfae252a362fd43ab99049e25327aaa",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Asiantuntijat arvioivat terrorismitilanteen Euroopassa parantuneeksi, mutta yksittäiset toimijat silti uhka",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T15:27:16Z",
@@ -6951,21 +6936,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T05:14:51Z",
-      "urls": [
-        {
-          "sign": "03966c71e5fbf84fb4e652b9557b5dcfb3eec6367936d4d110d974174082ae80",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hannu-Pekka Holmström kuoli syöpään – Danita Westphal ehti sairaalaan askelmatansa viimeisille hetkilleen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T05:00:16Z",
@@ -14527,6 +14497,38 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T12:05:03Z",
+      "urls": [
+        {
+          "sign": "070256c306e02d568c5e5d7f50d8faa3f6fb18525ed71c6a18b567e949141ec7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Linja-auto ajoi ojaan Rovaniemen Nelostiellä, 27 matkustajaa selvisi ilman loukkaantumisia",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T12:10:25Z",
+      "urls": [
+        {
+          "sign": "5248f9b5e878f6ada16ac3124c07f5cec53aa7cf979042ae91256d784505f00e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Turistibussi suistui ojaan Rovaniemen lähellä Nelostiellä – kyydissä vajaa 50 ihmistä, kukaan ei loukkaantunut vakavasti",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     }
   ]
