@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T11:36:00Z",
+  "updated": "2026-12-19T11:55:00Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -1588,23 +1588,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-16T14:44:00Z",
-      "urls": [
-        {
-          "sign": "14b1593db16a5d424284032dc125397c7239874edf81d66bb44095feec917b94",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Fysioterapeutti varoittaa sosiaalisen median niskaliikkeistä: liikkeet voivat pahentaa kipua",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-16T14:56:38Z",
       "urls": [
         {
@@ -1763,21 +1746,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T16:27:50Z",
-      "urls": [
-        {
-          "sign": "b8f3b83b10e66e234fa6b35640baf439ed7d36243b4730507ca1a0b10dc267e4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oikeusministeriö: Velka ja työttömyys altistavat kansainvälisiä opiskelijoita hyväksikäytölle",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-16T18:15:00+02:00",
@@ -6983,23 +6951,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T05:02:05Z",
-      "urls": [
-        {
-          "sign": "7a64413863741b3fc48e08ba68f8f6b1408d6e61418ec8b0771ef3f62b6a0cb3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Alisa Vainio avasi Lappeenrantaan oman kuntoradan ja kommentoi jalkavammaansa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T05:14:51Z",
@@ -14527,6 +14478,55 @@
       "title": "Dominik Hasek kehottaa tshekkiläisiä NHL-tähtiä boikotoimaan tähdistöottelua venäläispelaajien vuoksi",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T11:46:50Z",
+      "urls": [
+        {
+          "sign": "c96fbce6fe79fa4c470ba1342effe6e432be9f8c9d947be126882e6b22eca30f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehden arviossa: Dyyni: Osa kolme tekee virheen heti alussa kiirehtimällä aikahyppyä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T11:46:59Z",
+      "urls": [
+        {
+          "sign": "2d69f90fa5d192e6767938ab9c2a2f4ad433b4878ede7a42056eff129b14d01c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Työsuojeluviranomainen tarkastaa Parolan työmaan kuolemantapaturman jälkeen – työt jatkuvat siihen asti",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-19T11:55:00Z",
+      "urls": [
+        {
+          "sign": "583856770cbea5735ba4320feb17af62e6e73c0acf69d0c6ebd28ad48d84b61a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lastenpsykiatri Jari Sinkkonen ja tyttärensä kannustavat lapsiperheitä ottamaan joulunvieton rennommin",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     }
   ]
