@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T05:41:48Z",
+  "updated": "2026-12-19T08:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -1595,21 +1595,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-16T14:01:00+02:00",
-      "urls": [
-        {
-          "sign": "2e0bf3de6abc4946fc8d63588538affed89bf06270349d61cce01fdb3ccac625",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oulun käräjäoikeus tuomitsi Haapajärven naisen syrjinnästä, koska hän kieltäytyi palvelemasta homoista yrittäjää",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-16T11:32:35Z",
       "urls": [
         {
@@ -1721,21 +1706,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T15:00:00+02:00",
-      "urls": [
-        {
-          "sign": "c1a1a03a648a04c4a048a0920b8b90c50fadb2a403b6e870211a8298f5edbd71",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sosteen pääsihteeri: Hallitus leikkaa sote-järjestöjen rahoitusta ja vaatii samanaikaisesti omavaraisuutta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-16T12:54:31Z",
@@ -6807,24 +6777,6 @@
       "title": "Norjalaisvalmistaja Oskar Pedersen AS: Puolustusvoimien hylkäämät M23-taisteluasut riittävät harjoituksiin ja talviolosuhteisiin",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-17T18:00:42Z",
-      "urls": [
-        {
-          "sign": "cad27bff5b4028a914053c1ec91cc95c10b30d9eded6769733ad16f3b3a318d6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14508,6 +14460,55 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T08:00:00+02:00",
+      "urls": [
+        {
+          "sign": "decc3cc21feed037c747099a9a9f573ff343b6a5cf9e18b1310b22a3e091536f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-19T05:57:02Z",
+      "urls": [
+        {
+          "sign": "a3ee48c1537029da8707ac28d5137e012c2537d959fea4c24fe43ee1ac645adf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sebastian Aho teki maalin ja syötti voittomaalin – Hurricanes voitti Avalanche jatkoajalla",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T08:00:00+02:00",
+      "urls": [
+        {
+          "sign": "cd2c7b1d722649cc63d5cc4682436cd62074e077dd0091eebc0b56ca87d0057e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
