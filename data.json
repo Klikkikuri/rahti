@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T04:02:37Z",
+  "updated": "2026-12-19T04:30:27Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -1400,41 +1400,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T08:31:16Z",
-      "urls": [
-        {
-          "sign": "0457569c5b440179d2d791fd23bc8ecfeae74dfabe223ff25dfcdea48a484b68",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Meteorologi Pekka Pouta varoittaa keskiviikon liukkaista keleistä ja mahdollisesta päivystyskiireiden noususta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T08:34:46Z",
-      "urls": [
-        {
-          "sign": "2a1224f409f9bbb5f78e054537ea68962fe6f898c212d701b36a05cfebfb6376",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Stubb varoitti tekoälyriskistä G20-kokouksessa – Helsingin yliopiston professorit analysoivat ennustetta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T17:11:00+02:00",
@@ -6899,21 +6864,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T17:10:48Z",
-      "urls": [
-        {
-          "sign": "4975ea2e48ec54654e67397d373a9205a829a9bc645df4f60623bb56e0edf386",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "JYPin Leevi Tukiainen pelasi 29 minuuttia ja 33 sekuntia SM-liigaottelussa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T19:08:00+02:00",
@@ -14524,6 +14474,51 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-19T04:21:00Z",
+      "urls": [
+        {
+          "sign": "fbc2dfe7f84040b1e666a259a7f1ffecd401b2ef9da0e71c7c80b701d713f4a2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kirja-arvio: Evan Gershkovichin vankilakirja syventyy venäläiseen mielenlaatuun ja vankilakulttuuriin",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T04:30:27Z",
+      "urls": [
+        {
+          "sign": "0c7216ccc7679a8d8bf8b23a71fccabdd8dfd1cfb9ac8cb910ca16473abf8504",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Äiti kysyi somessa, miksi kukaan aikuinen ei auttanut tyttärensä väkivallan kohteeksi joutumista Tampereen Ratinassa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T04:22:09Z",
+      "urls": [
+        {
+          "sign": "3eed2b976ff0662877732cf0c6ece5acb6b1da6a3e03511605d59a582fcca3c5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Bussi raahasi henkilön pitkän matkan Tampereella perjantai-iltana – vakavasti loukkaantunut kuljetettiin sairaalaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
