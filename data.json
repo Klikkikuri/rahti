@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T07:13:00+02:00",
+  "updated": "2026-12-19T05:20:24Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -1957,21 +1957,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T14:10:59Z",
-      "urls": [
-        {
-          "sign": "cb33e825ff4f7d61b49bd01f387e38c1d28aa20049876a027f838ddfd0dbd862",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "G20-huippukokouksessa Venäjä oli edustettuna, Ukrainaa ei kutsuttu eikä mainittu loppulausumassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-16T16:45:00+02:00",
@@ -6843,21 +6828,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T17:52:04Z",
-      "urls": [
-        {
-          "sign": "be28d875867510a8171d2157ea4feff5eefe16b88e57d6a4f60af23fde79c5d0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ravintolayrittäjä huomasi asiakkaiden varastavan astioita ja aikoo hinnoitella tavarat valikkoon",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T17:50:56Z",
@@ -14509,6 +14479,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-19T05:15:34Z",
+      "urls": [
+        {
+          "sign": "52adbdd80d2f672f71b704baa4e0f1996994b2dc01f6343d85ab854dd990e094",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ryan VandenBussche kertoo ensimmäistä kertaa 2006 SM-liigatappelusta ja sen oikeudellisista seurauksista",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T05:20:24Z",
+      "urls": [
+        {
+          "sign": "0e7906c15d86f130dacdb6636ba480e17e438f3451174c3265a5417df10acf16",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain ulkoministeriö myöntää tuhansien somalipakolaisten karkotukset",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
