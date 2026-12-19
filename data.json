@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T13:43:41Z",
+  "updated": "2026-12-19T13:59:07Z",
   "entries": [
     {
       "updated": "2026-12-19T13:43:41Z",
@@ -1601,23 +1601,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-16T16:02:00Z",
-      "urls": [
-        {
-          "sign": "a99bf557b5d47ef465328af8532a48ed09a9f8dc9e530fa68de8f9527eec4904",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Maija Vilkkumaa kertoo esikoistyttären muuttoon liittyvästä pelosta ja identiteetin muutoksesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-16T16:07:00Z",
@@ -6848,21 +6831,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T06:37:00Z",
-      "urls": [
-        {
-          "sign": "afed5acb75d108b66739eab9f50abc33fd374e3528a26f0c2ec3aa3d96259750",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ylen tv-ohjelmassa esiintynyt Kalle muutti muistisairauden edettyä hoivakotiin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T06:44:47Z",
@@ -14534,6 +14502,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-19T13:54:24Z",
+      "urls": [
+        {
+          "sign": "de05762e2fb1b1be281846efa1b2ec69393ac4a421df93759477100eb25fe12a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi varoittaa Huittisten ja Alastaron rajalla olevasta vaarallisesta villisikalaumasta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T13:59:07Z",
+      "urls": [
+        {
+          "sign": "0b67b2384cfe0dae4f7d858bccfe3bf97629b70a6258bae61812582d7ea3541f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hallitus hylkäsi matkailijaveroesityksen, Rovaniemeläiset kannattavat veroa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
