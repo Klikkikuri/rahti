@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T08:30:14Z",
+  "updated": "2026-12-19T08:39:30Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -6512,21 +6512,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T22:02:02Z",
-      "urls": [
-        {
-          "sign": "0762a3259e3363fc910d4a2291e7473612e1c10ad9f638dca814762e1365c5ca",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "KuPS hävisi Nordsjællandille Konferenssiliigan päätöspelissä 0–5 ja jäi lohkon viimeiseksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-17T20:15:00+02:00",
       "urls": [
         {
@@ -6765,23 +6750,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T21:28:06Z",
-      "urls": [
-        {
-          "sign": "d4b1c8a4b9b4e2626888d22e49ff2c5369419f9f73dd175a6137c3afaff6ade3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kreml laajentaa väliaikaisen tulitauon Mustallamerelle joulun ajaksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T21:15:33Z",
@@ -14512,6 +14480,38 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-19T08:39:00Z",
+      "urls": [
+        {
+          "sign": "6c4cae28e4779256b55e8c819c9089a8f1ae993fa08458937651741f160585b2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puhelinvarkaat huijaavat uuden viestin avulla pääsykoodin luovuttamisesta – Kyberturvallisuuskeskus varoittaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T08:39:30Z",
+      "urls": [
+        {
+          "sign": "81fc6e55fcad7ed0b6c04dfd2ce4a20a5a052654b2ae86dd6cf47e767c23f541",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi pyytää todistajia Tampereen Rongankadun ja Rautatienkadun välisellä tasanteella perjantaina tapahtuneeseen ryöstöön",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
