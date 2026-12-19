@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T04:00:15Z",
+  "updated": "2026-12-19T04:02:37Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -2045,21 +2045,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T13:38:05Z",
-      "urls": [
-        {
-          "sign": "fc78f37b60bebc178afaf06a559f2ba70ce47d723c2d93b3e75bec502476d2b5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Korkein hallinto-oikeus on luokitellut Woltin lähettien työntekijöiksi, mutta yhtiö jatkaa yrittäjämallia",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-16T15:46:00+02:00",
@@ -6832,21 +6817,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T17:09:43Z",
-      "urls": [
-        {
-          "sign": "9bbee16f3698c4be1db8a0e15e881c97e8d532307e744da6468ca339948c5515",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Alisa Vainio selittää valmentajanvaihdostaan: Muutos ei tullut kummallekaan yllätyksenä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-17T16:56:18Z",
@@ -14522,6 +14492,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T04:02:37Z",
+      "urls": [
+        {
+          "sign": "add0554017de94227b8a0321ec02b8394ff52ec655d18fc147ed2610059be432",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-18T22:20:15Z",
+      "urls": [
+        {
+          "sign": "b6da706dd0f83bb5240e14195777e3bc9df68e2714c42ae2080b215fdd6c7d5f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tampereella henkilö jäi bussin alle pitkän matkan ja loukkaantui vakavasti",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
