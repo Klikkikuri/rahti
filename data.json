@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T15:57:09Z",
+  "updated": "2026-12-19T16:12:40Z",
   "entries": [
     {
-      "updated": "2026-12-19T13:43:41Z",
+      "updated": "2026-12-19T16:08:34Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -1603,38 +1603,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-16T20:00:00+02:00",
-      "urls": [
-        {
-          "sign": "3693546a92e1cf8cb043e0f25f2ed55258b6042ab7e1433217ba25e54e1e35cb",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-16T18:01:06Z",
-      "urls": [
-        {
-          "sign": "aabba8a8cb5b9758aa463ad9ebe2ed253894319bf9ca138d4001cd01f74a1c35",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "EU ja Intia allekirjoittivat kauppasopimuksen, jota EU:n komissio pitää historian suurimpana",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-16T18:28:20Z",
       "urls": [
         {
@@ -1648,21 +1616,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-16T20:24:00+02:00",
-      "urls": [
-        {
-          "sign": "4fb026e3ac17905ab6a9065e40bb61e413f7af21493dd4dacb9c405c5bdeb02a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ukraina ja Venäjä vapauttivat yli 2 000 sotavankia sodan laajimmassa vaihdossa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-16T18:53:41Z",
@@ -14219,7 +14172,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-19T15:50:43Z",
+      "updated": "2026-12-19T16:12:40Z",
       "urls": [
         {
           "sign": "9cf9ef223021d7a4460f19ceec4d9fb8354fb9a120b8ae5e70378b2f253b8606",
@@ -14230,7 +14183,9 @@
       ],
       "title": "Iltalehti seuraa Ice Cage 9 -tapahtumaa: suomalaisottelijat kamppailevat Veikkaus-areenalla",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14268,7 +14223,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T15:25:17Z",
+      "updated": "2026-12-19T16:06:16Z",
       "urls": [
         {
           "sign": "d73c03fc85c5c0a59f48af3aa0dc469ca7d7459d0a55529503d48138d1d643c1",
@@ -14555,6 +14510,68 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T18:00:00+02:00",
+      "urls": [
+        {
+          "sign": "b1b4e6c80ba04c2f29fd7ffde521da6e3dbdf2b8f88aaef25f3b0a73010130ca",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pääkirjoitus: Äärioikeiston nuorisorekrytointiin ei riitä pelkkä järkyttyminen",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-19T16:02:29Z",
+      "urls": [
+        {
+          "sign": "37e09ec0818daad789e0ea359d1a248e4d6a9d2e81e566de888aa94567235d57",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lahti Basketball voitti Kipinän 88–85: äänekoskelaisjoukkueen kolmosheittopeli petti ratkaisussa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-19T16:09:00Z",
+      "urls": [
+        {
+          "sign": "80c6b81545ae518323631f663f4708a61b0fa1d4f1b768f9932c495dee43100a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Martat suosittelee jääkaapin säännöllistä puhdistusta: huomaamatta jäävä osa voi aiheuttaa hajuja, energiahukkaa tai vesivahinkoja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T18:05:00+02:00",
+      "urls": [
+        {
+          "sign": "81ea56e19d78311ca67b131eccdf1a3afe291a87c3f29da8cfec16a01cc4514e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kylmään kadonneet -sarja saa brittikriitikoilta neljän tähden arviot",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
