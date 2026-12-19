@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-19T08:39:30Z",
+  "updated": "2026-12-19T09:00:17Z",
   "entries": [
     {
       "updated": "2026-12-19T02:02:29Z",
@@ -1556,23 +1556,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-16T12:28:52Z",
-      "urls": [
-        {
-          "sign": "b82ef1fc491bee11ca303171cf9cd52bd287266d5eb7767dea284db8e26a4ade",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oulun käräjäoikeus tuomitsi naisen syrjinnästä ja kunnianloukkauksesta tilojen vuokrauskiellosta seksuaalivähemmistöön kuuluvaa yrittäjää kohtaan",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-16T12:54:31Z",
       "urls": [
         {
@@ -1859,21 +1842,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-16T15:15:27Z",
-      "urls": [
-        {
-          "sign": "690ed26e0fdb1e9348370e997f62d04a8aac516f0c635b4f4e5ead528ae85348",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Työministeri Marttinen ei aio muuttaa alustatyölakia Woltin maksupäätöksestä huolimatta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-16T15:55:27Z",
@@ -6844,21 +6812,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T23:26:38Z",
-      "urls": [
-        {
-          "sign": "c80527629a9a2d1ae26d59e24f8e7eaf404ed97f7db366c0280d24839e5ac59e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain oikeusministeriö haastaa oikeuteen uuden Epstein-asiakirjalain",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T02:00:00+02:00",
@@ -14499,7 +14452,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-19T08:39:30Z",
+      "updated": "2026-12-19T08:55:56Z",
       "urls": [
         {
           "sign": "81fc6e55fcad7ed0b6c04dfd2ce4a20a5a052654b2ae86dd6cf47e767c23f541",
@@ -14508,10 +14461,57 @@
           ]
         }
       ],
-      "title": "Poliisi pyytää todistajia Tampereen Rongankadun ja Rautatienkadun välisellä tasanteella perjantaina tapahtuneeseen ryöstöön",
+      "title": "Poliisi pyytää todistajia Tampereella perjantaina tapahtuneeseen epäiltyyn ryöstöön",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T08:51:01Z",
+      "urls": [
+        {
+          "sign": "041ff6461677050d424faf71b0592a6f78d944a86d1ab72eebabbd2fd2a67e76",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Plastic Surgery Centerin perustaja Karl Johan Svedjeholm soitti Olivia Oraksen isälle kolme kuoleman jälkeen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-19T09:00:17Z",
+      "urls": [
+        {
+          "sign": "579488a9115b6087a166b7ddb838534dab2124c549c7118471fca5b26c3cf762",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ysiluokkalaisten tekemä video säikäytti alakoululaisia Lahden Tiirismaan koulun joulujuhlassa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-19T08:16:10Z",
+      "urls": [
+        {
+          "sign": "dd351ef7d51b40e94349c35584fe17ae00a0b0e67093a406b43dd29139213ad5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kauppapuutarhaliiton tutkimus: Joulukukkia ostavat kuusi kymmenestä suomalaisesta, kotimainen kasvatus vähenee",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
