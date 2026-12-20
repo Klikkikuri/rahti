@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T06:38:54Z",
+  "updated": "2026-12-20T09:00:00+02:00",
   "entries": [
     {
-      "updated": "2026-12-20T05:09:18Z",
+      "updated": "2026-12-20T06:59:46Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -1724,21 +1724,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-17T08:38:24Z",
-      "urls": [
-        {
-          "sign": "67fedf0d69ac8325f036dab4511ed9d6bfc72ab4043b63890aa2655b76977e71",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Apulaisoikeusasiamies moitti Kela: virheelliset neuvot ja viivästykset toimeentulotukiasioiden käsittelyssä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T09:11:28Z",
       "urls": [
         {
@@ -1805,23 +1790,6 @@
       "urls": [
         {
           "sign": "49d9bbc5f946071a9222348e8dfb090ebec5ddc97b43c7bb8581ae34bef3e368",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T11:00:00+02:00",
-      "urls": [
-        {
-          "sign": "999e7e40c93fc016ec5ed035d5925b80ef9a4d68cea9ab0b517e716bf8bcb689",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
@@ -14575,6 +14543,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T09:00:00+02:00",
+      "urls": [
+        {
+          "sign": "20583bb0d3f3197402b87315dcc5498169943ac9d056516d3ff46f52f3f8354f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T06:47:32Z",
+      "urls": [
+        {
+          "sign": "ac07967b4aa2653875f6d4f6613e90863230c6cd621048f1d06682ff11c941ee",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iran kielsi GTA 6 -pelin julkaisun väkivallan ja alastomuuden vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
