@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T01:39:24Z",
+  "updated": "2026-12-20T04:03:00+02:00",
   "entries": [
     {
       "updated": "2026-12-19T18:34:07Z",
@@ -2014,23 +2014,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T10:15:00+02:00",
-      "urls": [
-        {
-          "sign": "34f685e28c890b24889584cecd0bbd7498bb6b529ef10489c202aa5676871fb2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "WWF: Talvien voimakkaat sateet ja lumensulaminen lisäävät leväkukintojen riskiä – hallitukselta vaaditaan vesilain uudistusta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-17T08:43:02Z",
@@ -14564,6 +14547,21 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T04:03:00+02:00",
+      "urls": [
+        {
+          "sign": "a3df8d8143445832080c9cad7061bd8e6410113cf646b8eab2aa7051b03b4a1a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuuban presidentti: Maanpäällinen helvetti odottaa Yhdysvaltojen hyökkääjiä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
