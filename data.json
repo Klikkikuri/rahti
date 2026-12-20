@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T16:23:32Z",
+  "updated": "2026-12-20T18:45:00+02:00",
   "entries": [
     {
       "updated": "2026-12-20T12:58:44Z",
@@ -20,23 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-11-29T16:43:33Z",
-      "urls": [
-        {
-          "sign": "9f17e22954aec2359227d2ce10574691d581df3fbc9c466fbcca0b9412159246",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mielipide: Kirkko kuuluu kaikille – Ilidio Flores haluaa pitää puoluepolitiikan erossa seurakuntavaaleista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-11-30T04:00:44Z",
@@ -1764,23 +1747,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T12:55:04Z",
-      "urls": [
-        {
-          "sign": "ace6e031120916ce88642631d8d27631b3892bebd60ecfed28254fbc57568237",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomi lähettää upseereita monikansallisen Hormuzinsalmen operaation suunnitteluun",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T13:10:33Z",
       "urls": [
         {
@@ -2195,23 +2161,6 @@
       "title": "Bataattilaatikko kookosmaidolla, chilillä ja limeillä tarjoaa vaihtoehdon perinteisille joululaatikoille",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T17:00:00+02:00",
-      "urls": [
-        {
-          "sign": "a0e85cb222df6453229e883e94f051046a0fd682ce449b460e4c438e9f427f93",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -14552,7 +14501,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-20T16:23:32Z",
+      "updated": "2026-12-20T16:38:33Z",
       "urls": [
         {
           "sign": "70f723759a12806aa3fa1fe012ea5c1c38a96c808c316266780923deee354601",
@@ -14561,7 +14510,7 @@
           ]
         }
       ],
-      "title": "Kuusi SM-liigaseuraa perustaa uuden jääkiekon huippusarjan",
+      "title": "Kuusi SM-liigaseuraa perustaa ensi syksynä uuden jääkiekon huippusarjan",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
@@ -14582,6 +14531,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T16:32:21Z",
+      "urls": [
+        {
+          "sign": "13e5c716c926b3460fd087355acbb9c7256113bf39ae735c34e8fa1cc0e1fc3d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lahden ensimmäiset musiikkiluokkalaiset muistelevat 1960-luvun kokeilua, joka levisi koko Suomeen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T18:45:00+02:00",
+      "urls": [
+        {
+          "sign": "8c690a93d3bc0d48dff6552e74af6a996b50c4ca85912652de8331f550acf501",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kulttuuriperinnön asiantuntijat vaativat museoiden mukaan ottamista valmiussuunnitteluun",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
