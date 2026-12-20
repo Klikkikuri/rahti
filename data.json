@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T04:00:21Z",
+  "updated": "2026-12-20T04:30:19Z",
   "entries": [
     {
       "updated": "2026-12-19T18:34:07Z",
@@ -1614,23 +1614,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-17T05:46:00Z",
-      "urls": [
-        {
-          "sign": "c0eccd97b3f43ffe1cdca393a042daf80e9eea2b30d7c55e10e843b4b72c09d9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kokki Tiina Norkio käyttää porkkanasosetta porkkanakakun taikinaan MTV:n jouluisessa kokkausohjelmassa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T06:22:27Z",
@@ -6884,21 +6867,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-18T12:17:05Z",
-      "urls": [
-        {
-          "sign": "b525656a1476bd270fcfafa488053fb0a555d99957b4d1b8c81a84eb635fc267",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Palokunta pelasti henkilön Helsingin asuntopalosta – IL:n mukaan palo syttyi Andy McCoyn asunnossa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T14:30:00+02:00",
@@ -14562,6 +14530,40 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T04:27:00Z",
+      "urls": [
+        {
+          "sign": "f0f36a45b71c9fc33f27c967b8c37e546bb7c403a287563b7b4c84a39efdc634",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV:n kirjeenvaihtaja Mari Karppinen kuvaa G20-illallista Trumpin Mar-a-Lagossa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T04:30:19Z",
+      "urls": [
+        {
+          "sign": "c75222c2161d0f49c645ae0d6578a98dfd1437cc566dff0881aef9e7ab37a8d1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lidlin vartija kuoli epäillyn ryöstön yhteydessä Tampereella",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
