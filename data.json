@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T18:36:34Z",
+  "updated": "2026-12-20T21:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-20T12:58:44Z",
@@ -2081,23 +2081,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T17:45:00+02:00",
-      "urls": [
-        {
-          "sign": "3db16aafcba1382e07c03201b7c0c879af3e4daa182da0a381af6f62611a7ecf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-17T16:10:00Z",
       "urls": [
         {
@@ -2113,21 +2096,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T17:33:00+02:00",
-      "urls": [
-        {
-          "sign": "a3f67d75a34588241ee6b59dc9cfdcf92a55fb67a53fe7a4d1ee1218af5f8240",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helmetin verkkokirjaston häiriö estää varaamiset – muutostyöt maanantaina, syyksi epäillään palvelunestohyökkäystä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-17T18:00:00+02:00",
@@ -7300,66 +7268,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-19T07:44:38Z",
-      "urls": [
-        {
-          "sign": "83cb294dc1ea840dc012a2a5a5669b1c1a5f5f9a011866c4e303144a211dfe9f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Erika Vikman kommentoi Mikael Strandmanin eroa tehtävästään alatyylisten viestien vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-19T07:40:49Z",
-      "urls": [
-        {
-          "sign": "af4e46955f8e7a30861821b2abbeeaf902cbd8d1917e50b4393b80ef048f2e44",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Eduskunnan puhemiesneuvosto lyhentää kansanedustajien puheenvuoroja ja täysistuntojen kestoa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-19T07:38:20Z",
-      "urls": [
-        {
-          "sign": "9b6453e58f6c5f7b25a804e5568a1bda7071df5983cf99f24540e29e7a25edfe",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jouluherkkutesti: Koe, mikä jouluherkku kuvastaa persoonallisuuttasi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-19T07:57:45Z",
-      "urls": [
-        {
-          "sign": "988cdd90e84ad24903ff0385604697d87593e4f017b0de498807b2b6b68fb9fa",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Olli Jokisen Biel-Bienne hävinnyt kaikki neljä otteluaan ja on Sveitsin NL:n viimeinen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T07:47:15Z",
@@ -14494,7 +14402,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-20T18:24:36Z",
+      "updated": "2026-12-20T18:50:27Z",
       "urls": [
         {
           "sign": "54f19ead3937bff8bfad2fbd6a337be998e014e2be40b5cd70ace638020ef033",
@@ -14503,9 +14411,10 @@
           ]
         }
       ],
-      "title": "Lidlin vartija kuoli Tampereella työvuoron aikana epäillyn ryöstön yhteydessä – vartiointiyhtiö julkaisi surunilmaisun",
+      "title": "Lidlin vartija menehtyi Tampereella työvuoron aikana – vartiointiyhtiö julkaisi surunilmaisun",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
+        "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
@@ -14557,6 +14466,104 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T18:51:44Z",
+      "urls": [
+        {
+          "sign": "cd81753f72329507f88c59e9f620035a31ff2221bf7af692ce213542a5d70992",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jyväskyläläinen Minni Paavola, 25, muuttaa rahamindsettiään ja yrittää säästää 10 000 euroa kymmenessä kuukaudessa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T18:56:20Z",
+      "urls": [
+        {
+          "sign": "b1da0aed855b53450cb79f4e72f0d4b24721d5da0a09910c7e99cfaf4cdfe5b2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjän Etyj-edustaja Dmitri Poljanski arvioi sodan uhkan Euroopassa korkeammaksi kuin kylmän sodan aikana",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T18:57:53Z",
+      "urls": [
+        {
+          "sign": "cc5915908420e42479a71d98ac391379fc1fa6be1999b2b3beac8b175d28e706",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SM-liigan puheenjohtaja Jyrki Seppä pitää kuuden liigaseuran suunnitelmaa uudesta huippusarjasta nykyisen osakassopimuksen vastaisena",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "57a7a0d6157c942cae1e42a79214ed46bb984a67c353573e0e56ca16d20c09f7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "7668918a540ed854a5d0a645f64858ba02232fef4791fd07eba27cf404af492b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T18:52:43Z",
+      "urls": [
+        {
+          "sign": "b30587457304dc29338d700c174cc6346ace6e1a54defdf56505c74dfb231626",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Michelle Obama kertoo podcastissa seksuaalisuudesta ja itsetyydytyksestä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
