@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T10:44:52Z",
+  "updated": "2026-12-20T10:53:15Z",
   "entries": [
     {
       "updated": "2026-12-20T06:59:46Z",
@@ -1824,21 +1824,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-17T11:07:45Z",
-      "urls": [
-        {
-          "sign": "4d9ec9a485bb730a5c766faf5baa5b4e8fcae4d335dc9ca1b79ad5471d915cd5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mynämäen henkirikos: esitutkinta valmistunut, kaksi epäiltyä vangittuna",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T11:30:02Z",
@@ -7283,21 +7268,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-18T18:28:18Z",
-      "urls": [
-        {
-          "sign": "c89b42b45082cb573c8bb79cb44333967489c307f639e3532689b5c456c09935",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pääkirjoitus: Kokoomus ja SDP lupasivat olla leikkaamatta 1,6 miljoonan eläkeläisen nykyisiä eläkkeitä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-18T18:17:25Z",
       "urls": [
         {
@@ -7393,23 +7363,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T18:40:34Z",
-      "urls": [
-        {
-          "sign": "aa2a00a801fafc34819531366f6d0c1b09ec1f2737aaa919bf5ec4432454e4e2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T18:45:07Z",
@@ -14571,6 +14524,51 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T10:53:15Z",
+      "urls": [
+        {
+          "sign": "33418e18cbe39ccc03a39ba487c07c5c37168197a71bb05862aad61b54dff053",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Opetushallitus: Suomen kielen testeissä 19 vilppitapausta, valvonnan resurssit eivät riitä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T10:47:24Z",
+      "urls": [
+        {
+          "sign": "b3e4510e479ec0f8ce29d89500b70503495b5287c00a3700d5fffff6aa5dcc07",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Masked Singer Suomen Faarao-maskin takaa paljastui Isaac Sene – etsivät luulivat aiemmin Alexander Stubbiksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T10:41:35Z",
+      "urls": [
+        {
+          "sign": "e0c1b323d3b9a53a5e3390d0b2df53738973149164e5a1c69393689e078896ba",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Metsästäjät jäljittivät loukkaantuneen villisikalauman Oripään ja Yläneen rajalle – poliisi kehottaa etäisyyden säilyttämistä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
