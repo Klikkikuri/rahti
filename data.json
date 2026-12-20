@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T06:01:32Z",
+  "updated": "2026-12-20T06:38:54Z",
   "entries": [
     {
       "updated": "2026-12-20T05:09:18Z",
@@ -1707,36 +1707,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T08:26:25Z",
-      "urls": [
-        {
-          "sign": "c69a2f625eee6448227aacbe647f801b930dc3bb760ab79f67301aa0de395493",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tanskan poliisi ja tulli takavarikoivat seitsemän poroa asiakirjoitta ja eläinsuojeluongelmien vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T08:30:35Z",
-      "urls": [
-        {
-          "sign": "9e9d41ab31fbfa24e0cf1a1d9a41dfc1fb5a9ab9ca11264e999c29f8379b8bc6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Opetus- ja kulttuuriministeriö ehdottaa yhteistä katsomusainetta ja koulutuksen maksuttomuuden rajoittamista",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-17T08:40:40Z",
@@ -5807,21 +5777,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T14:16:35Z",
-      "urls": [
-        {
-          "sign": "99fdef7ba5db6712c7975b7f83a4bf0f8d58361e24440c48da5b8b34a7651b54",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mies menehtyi työtapaturmassa Parolan yhtenäiskoulun rakennustyömaalla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-18T09:53:14Z",
       "urls": [
         {
@@ -6961,21 +6916,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T14:19:08Z",
-      "urls": [
-        {
-          "sign": "1ec015b2f5ce366f02be865f8afafb03c436da6ca3b7d4b4902105583e17ea4d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mark Warner tutkii Trumpin erikoislähettiläiden ulkomaiset liiketoimet vastavakoiluriskien vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T14:16:07Z",
@@ -14571,6 +14511,69 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T06:32:35Z",
+      "urls": [
+        {
+          "sign": "c6b64cdd7fef31e1bbd26b769da288a508982f3b3ce3cef9046bd78e4127337a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iranin viranomaiset kieltävät Grand Theft Auto 6 -pelin julkaisun ja levityksen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T06:38:54Z",
+      "urls": [
+        {
+          "sign": "d7340c4a9db7cb72f6d214d0015a5e40e804ab7d9fd8abb08c4e42f8a6313a25",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oulun kaupunki myönsi virheellisen rakennusluvan – yrittäjä korjautti hulevesivirheen lähes 30 000 eurolla",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T06:37:50Z",
+      "urls": [
+        {
+          "sign": "041f1a0932159d72e51451c81e8421335bf64359bfc0d2ab1462c8a0905af092",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lenita Airiston muistokirjoitus julkaistu Helsingin Sanomissa – testamenttilahjoitus tukee naisyrittäjyyttä ja tasa-arvoa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T06:30:41Z",
+      "urls": [
+        {
+          "sign": "6de8e73f43fbcd0c862de02c6589dbb15906a9b6c63b6db4e4b96145a96c9986",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Krapulatutkija Andrew Scholey: Rasvainen ruoka voi pahentaa krapulan oireita",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
