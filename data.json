@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T06:00:04Z",
+  "updated": "2026-12-20T06:01:32Z",
   "entries": [
     {
       "updated": "2026-12-20T05:09:18Z",
@@ -6914,38 +6914,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T13:59:14Z",
-      "urls": [
-        {
-          "sign": "e717a921cd1394959e8ea0fc81cce81225002049db24de61def84e3939a2aeaa",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuopiossa 16-vuotias poika roikkui auton katolla yli kilometrin – Pohjois-Savon käräjäoikeus tuomitsi 27-vuotiaan kuljettajan ehdottomaan vankeuteen, koska tämän olisi pitänyt havaita poika",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-18T13:57:04Z",
-      "urls": [
-        {
-          "sign": "7b2f01f8e272cb3a9829d2f13e5575299459966f654495f34b5e08531c48ca43",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Näyttelijä Michael Durrell kuoli 87-vuotiaana",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T13:56:07Z",
@@ -14570,6 +14538,40 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T06:01:32Z",
+      "urls": [
+        {
+          "sign": "1a1ad4768e22742ac30196c8c957a21fce17cf0d6cd9f7155188806fd1742de4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T06:00:51Z",
+      "urls": [
+        {
+          "sign": "e2ffd61cbd35bd186276ec7e45c235a42c6a84442f3b57d52b1b2829a385a64a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Demokraattisenaattori Jon Ossoff johtaa Yhdysvaltojen presidentinvaalien vedonlyöntitilastoja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
