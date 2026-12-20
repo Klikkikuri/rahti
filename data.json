@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T12:12:39Z",
+  "updated": "2026-12-20T12:24:41Z",
   "entries": [
     {
       "updated": "2026-12-20T06:59:46Z",
@@ -5959,24 +5959,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T20:00:06Z",
-      "urls": [
-        {
-          "sign": "51a0d8f59af8ca412a52b04dd427750d238a94b7b9240b12ff79c4f4c937a35b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T13:31:04Z",
@@ -14457,7 +14439,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-20T11:36:13Z",
+      "updated": "2026-12-20T12:22:41Z",
       "urls": [
         {
           "sign": "d00c75b17a8812e2f6121ffeee4cefd9288c3d1805d80c6ed17b09bdc3b66ef6",
@@ -14466,7 +14448,7 @@
           ]
         }
       ],
-      "title": "Poliisi puuttui Sinimustan liikkeen vaalitapahtuman häirintään Itäkeskuksessa",
+      "title": "Poliisi puuttui Sinimustan liikkeen vaaritapahtuman häirintään Itäkeskuksessa",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14566,6 +14548,21 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T12:24:41Z",
+      "urls": [
+        {
+          "sign": "c17e096735f78d1f3c7b6499739e280349c38b02265657e08c2abdcc65f5714d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kiekko-Vantaa järjestää muistotilaisuuden edesmenneelle omistajalle Antti Niemiselle 30.12.",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
