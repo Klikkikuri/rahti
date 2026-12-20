@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T07:23:51Z",
+  "updated": "2026-12-20T07:37:57Z",
   "entries": [
     {
       "updated": "2026-12-20T06:59:46Z",
@@ -1660,21 +1660,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-17T08:43:02Z",
-      "urls": [
-        {
-          "sign": "f7b92639a1ced67e82989b80adacad2b3223f7f22a65ac392db16f3b583604c5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Perustuslakivaliokunta lopettaa Vornasen erottamisasian kuulemiset – mietintö saattaa valmistua perjantaina",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-17T16:48:00+02:00",
@@ -6963,36 +6948,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T14:33:54Z",
-      "urls": [
-        {
-          "sign": "7881b305d1befebae0d53a820862b0c117acfbe3ee31e17f6238dcb8a4e38262",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehden Politiikan puskaradio: Toimittajat ennustavat Timo Vornasen erottamista eduskunnasta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-18T14:31:20Z",
-      "urls": [
-        {
-          "sign": "76beaf14aaa3586864a73f634ee89d188da310189e3638ba6cf12a3043d38150",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomalaispelaaja Olaus Alinen solmi jatkosopimuksen Kentuckyn yliopistojoukkueen kanssa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T16:34:00+02:00",
@@ -14573,6 +14528,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T07:36:19Z",
+      "urls": [
+        {
+          "sign": "7814a6f3e26f9a830e59eb6bc7cd901fad8eb3fa5490300c51800a20a7b555f5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Asiantuntijat: Iranin talous heikkenee pakotteiden myötä, osapuolet saattavat sopia sodan lopettamisesta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T07:31:24Z",
+      "urls": [
+        {
+          "sign": "d48e40e22c6869adb508518ebabbd05518f55a697f8708d645f7e960336397fa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lapsinäyttelijä Riitta Hämäläinen menestyi 1950-luvulla ja kuoli 33-vuotiaana vuonna 1979",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T07:37:57Z",
+      "urls": [
+        {
+          "sign": "f82bac8ad4cd74d42231ffdbe9596532ac3160bdeb238b6afe438a986eda1662",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ikea tiedottaa tietoturvaloukkauksesta: arvostelun antaneiden asiakkaiden tietoja saattanut vuotaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
