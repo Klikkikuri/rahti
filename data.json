@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T13:20:32Z",
+  "updated": "2026-12-20T13:45:07Z",
   "entries": [
     {
       "updated": "2026-12-20T12:58:44Z",
@@ -1734,21 +1734,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T10:41:41Z",
-      "urls": [
-        {
-          "sign": "3d31866b9e9c9e60e61b7db622d90fd5e11b8182fc67fff653f516127154d96a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tekoälyagentit muuttavat ohjelmistokehityksen työnkuvia, Jyväskylässä pilotoidaan uutta koulutusta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T10:33:46Z",
       "urls": [
         {
@@ -1774,21 +1759,6 @@
         }
       ],
       "title": "EU määrää Tiktokille 1,9 miljardin euron sakot käyttäjäsuojan puutteesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T11:25:52Z",
-      "urls": [
-        {
-          "sign": "fa21911c98ccc32366cdb31ffc9fb6c82c246043f8790a76caec506bcb50f0da",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Junakilpailutus voi tarkoittaa matkustajille pakollisia junanvaihtoja ja useampaa lippua",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
@@ -1947,21 +1917,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T12:54:20Z",
-      "urls": [
-        {
-          "sign": "fae0b538e2f70a33d1cde47a6c3a75de77327e73ce293814953bf2a547fcf470",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Britannian hallitus ehdottaa Ylähuoneen lakkauttamista ja sen korvaamista vaaleilla valitulla senaatilla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T12:47:48Z",
@@ -14554,7 +14509,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-20T13:20:32Z",
+      "updated": "2026-12-20T13:32:53Z",
       "urls": [
         {
           "sign": "36652a8290128377bac867144e48d5c387da27e4b16581173cc42a1bceff1731",
@@ -14563,13 +14518,60 @@
           ]
         }
       ],
-      "title": null,
-      "clickbaitiness": null,
+      "title": "Antti Niemen muistoa kunnioitettiin Helsingin SM-liigaottelussa ja NHL-ottelussa Düsseldorfissa",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T13:31:16Z",
+      "urls": [
+        {
+          "sign": "6c933ce6fae96534ae0f538995eccf22a4498c93400ea5b23202ed6d4b0d622a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jäänmurtaja Arktiksen kausi Huippuvuorilla alkoi – Kemin matkailuyhtiö laajentaa toimintaa ja myy omistuksensa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T13:34:29Z",
+      "urls": [
+        {
+          "sign": "178dd522cd448b9455217627a42b4a3055ad8ad0a32b8861b2caf02a8ff92f69",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iskelmälaulaja Matti Esko puhuu avoimesti masennuksestaan ja kehottaa muita hakeutumaan hoitoon",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T13:45:07Z",
+      "urls": [
+        {
+          "sign": "512702c2bed45499b6f4f16ad02013fe8450f6810848bf86c739effbad6cfcb7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oikeistolaiset mielenosoittajat mellakoivat Tel Avivissa Eisenkotin hallitusta vastaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
