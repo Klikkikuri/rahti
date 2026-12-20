@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T10:53:15Z",
+  "updated": "2026-12-20T13:15:00+02:00",
   "entries": [
     {
       "updated": "2026-12-20T06:59:46Z",
@@ -1856,23 +1856,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-17T13:23:00+02:00",
-      "urls": [
-        {
-          "sign": "dd0652c388fb0e29832656ce9dd46c942ead31b479bb36cb8497be7b57181d12",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "McDonald’s avaa Helsingin keskustaan pääkaupunkiseudun suurimman ravintolan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-17T11:30:00Z",
       "urls": [
         {
@@ -1903,21 +1886,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-17T13:35:00+02:00",
-      "urls": [
-        {
-          "sign": "2659c582c80be8467c866c5636235f1a8e8a4a82cd6298c7a7eca63f176329f0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Etelä-Suomessa lumi sulaa ennenaikaisesti lämpimän sään vuoksi, hiihtäjät kohtaavat sohjoa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-17T11:40:09Z",
@@ -7363,21 +7331,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T18:45:07Z",
-      "urls": [
-        {
-          "sign": "82aba6b9efaa19798cd88e54410d71411bb173f0edf87b2c7440ce0f0e2219dd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Justin Timberlake kertoo dokumentissa joutuneensa kolmevuotiaana seksuaalisen hyväksikäytön uhriksi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T21:00:00+02:00",
@@ -12966,7 +12919,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-20T04:50:25Z",
+      "updated": "2026-12-20T11:07:26Z",
       "urls": [
         {
           "sign": "93facc40d96b2982133bc83a1c41b3ba771a735658e4000800a01de4bb7a3d1a",
@@ -12975,9 +12928,11 @@
           ]
         }
       ],
-      "title": "Netanjahua tukevat mielenosoittajat ja poliisi törmäsivät Tel Avivissa, noin 30 poliisia loukkaantui",
+      "title": "Netanjahua tukevat mielenosoittajat törmäsivät poliisiin Tel Avivissa – kymmeniä loukkaantui",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14569,6 +14524,53 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T13:02:00+02:00",
+      "urls": [
+        {
+          "sign": "70f84c1a6920e4b39e334100efc9fa3d550ed0b3f3a2ee72442c399622ee8cf9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Bussikuski jätti pojan pysäkille isoskensa kyytiin päästettyään; liikennöitsijä kävi kuljettajan kanssa ja pahoittelee tapahtunutta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T13:15:00+02:00",
+      "urls": [
+        {
+          "sign": "9baf48ccb170ef74b316c4721be8331931e79bd20a4fe12fa4234fac9875eab3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mielipidekirjoitus: Äiti ja sosionomi Marja Marin vaatii yhteiskunnallista huomiota nuorten äärioikeistolaiselle radikalisoitumiselle",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T11:10:48Z",
+      "urls": [
+        {
+          "sign": "40fbed8d411b03cda3afc3442299a11b4b20100a53e78a689e75f23f8ce42346",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jääkiekkoilija Antti Niemi menehtyi 43-vuotiaana – Stanley Cupin voittaja ja Kiekko-Vantaan omistaja",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
