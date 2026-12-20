@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T20:39:53Z",
+  "updated": "2026-12-20T21:00:06Z",
   "entries": [
     {
       "updated": "2026-12-20T19:28:45Z",
@@ -7465,23 +7465,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-19T10:00:04Z",
-      "urls": [
-        {
-          "sign": "02611abb5c11eee26f124b5133e8df3c5ef57390216eadd0a03a0c16ab68d678",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-19T11:45:00+02:00",
       "urls": [
         {
@@ -14551,6 +14534,21 @@
       ],
       "title": "Entinen Playboy-tähti Karissa Shannon kertoo raskaudestaan, muotostaan Michiganissa ja terveydenparannuksestaan",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T21:00:06Z",
+      "urls": [
+        {
+          "sign": "4135ead89a25ccf03fb0a8d179790a30e89ccca40ad719ecb19a148b37b8f26e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Euroopan maat piilottavat tietoja Yhdysvalloilta Ukrainan iskuista – pelkona vuoto Venäjälle (WSJ)",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
     }
