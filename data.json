@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T17:30:25Z",
+  "updated": "2026-12-20T17:45:25Z",
   "entries": [
     {
       "updated": "2026-12-20T12:58:44Z",
@@ -1760,38 +1760,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-17T13:14:11Z",
-      "urls": [
-        {
-          "sign": "5aae9b0da9f599a46be6d3d89ef7f64af5c23d6f2e4d091a0b10f7f6ada49968",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jyväskylän yliopiston tutkimus osoittaa: Lähes puolet yläkoululaisista tunnistaa vaikeasti disinformaation",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T13:27:59Z",
-      "urls": [
-        {
-          "sign": "a23ce698bcc03acf3b5dbb62195c63d41bf5ef50d82d733faaafc7fc38f5dc45",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomen hallitus käynnistää päätöksenteon Puolustusvoimien osallistumisesta Ruotsin alueellisen koskemattomuuden valvontaan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-17T17:14:00+02:00",
@@ -7361,21 +7329,6 @@
         }
       ],
       "title": "Mies vei joulukuusen pyörällä Oulussa maksamatta – poliisi palautti puun myyjälle",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-19T06:36:37Z",
-      "urls": [
-        {
-          "sign": "eb4feb13a9743985543330b731fb36012c8966da4a9dc54434d43db8222f1c19",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "S-ryhmä sitoo kahvitarjouksen ostorajoituksen S-etukorttiin ja vaatii S-mobiilin tuotetietojen päällekytkemistä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -13787,7 +13740,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-20T14:28:11Z",
+      "updated": "2026-12-20T17:35:30Z",
       "urls": [
         {
           "sign": "c312e9e25b1e96d9e53108e2b40ea4e0816aa6326783ffc2f4bc7761964df55f",
@@ -13796,9 +13749,11 @@
           ]
         }
       ],
-      "title": "Jääkiekkoilija Antti Niemi kuoli kotonaan Vantaalla tapaturmaan",
+      "title": "Jääkiekkoilija Antti Niemi kuoli kotonaan Vantaalla sattuneessa tapaturmassa",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14558,6 +14513,51 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T17:45:25Z",
+      "urls": [
+        {
+          "sign": "200c63284cd9fd3bab661f6e3db5d1cd6040797c39ee969b0a45d1cd6d53a517",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liiga-seuraa perustaa uuden huippuliigan – Kummola kehottaa malttiin ja neuvotteluihin",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T17:31:16Z",
+      "urls": [
+        {
+          "sign": "be15a23a85918933c9a84f25dbd62fda60911ec649ff804a3a16a0a176d6e332",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kollegat muistelevat Helsingin Sanomien ja Ylen entistä päätoimittajaa Riikka Räisästä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T17:30:59Z",
+      "urls": [
+        {
+          "sign": "751829a32d69fb65c0ea9aa8ecb46a988a836265b4f66efe6cdb53a1549f16b3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Avengers: Doomsday rikkoi Pohjois-Amerikan avauspäivän lipputuloennätyksen kriitikoiden huonoista arvioista huolimatta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
