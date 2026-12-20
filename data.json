@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T21:54:30Z",
+  "updated": "2026-12-21T00:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-20T19:28:45Z",
@@ -2160,23 +2160,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T17:12:01Z",
-      "urls": [
-        {
-          "sign": "b29a2cc7025c081f70060caf826095fd4d8dd97f8a125ec88af9f9e3dcf8d4d7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ruotsin pedofiilikartta poistettiin verkosta, kun TV4:n selvitys paljasti virheet syyttömien leimaamisesta seksuaalirikollisiksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T19:27:00+02:00",
@@ -14551,6 +14534,23 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T00:00:00+02:00",
+      "urls": [
+        {
+          "sign": "8ce4eb6d1040eaa2dfa6be4a71c5b689edc10870fb0b91abfad97b3cb6290c36",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Viikkohoroskooppi viikolle 51",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
