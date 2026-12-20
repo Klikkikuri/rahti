@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T09:59:47Z",
+  "updated": "2026-12-20T10:11:04Z",
   "entries": [
     {
       "updated": "2026-12-20T06:59:46Z",
@@ -1888,21 +1888,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T13:03:00+02:00",
-      "urls": [
-        {
-          "sign": "f846dca30ba46715de881e4777775bdfba29f5b9f840d8c690d32678e78f9aaf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Uunipellin kokoinen riisipiirakka jakaa mielipiteitä perinnekokkien ja kotileipureiden kesken",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-17T11:07:45Z",
@@ -7120,21 +7105,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-18T17:12:39Z",
-      "urls": [
-        {
-          "sign": "084913cbc05c3f80203798811c5e3c70b8040a44ef906440cd3d7cf92cdd8e60",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lätkäpodin juontajat kommentoivat Maxime Fortierin siirtoa Kärppiin, Ilveksen tappiota",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-18T18:45:00+02:00",
       "urls": [
         {
@@ -7231,24 +7201,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-18T17:24:12Z",
-      "urls": [
-        {
-          "sign": "2f0c98e1f8bbbf00b9359ded55bf303cad6b0b50b6324b5411ad0ec2b97b2f42",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-18T19:37:00+02:00",
       "urls": [
         {
@@ -7262,23 +7214,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T17:30:55Z",
-      "urls": [
-        {
-          "sign": "fcdbe18ddd323d00c38ced9cdf50cc2499f88fab6993effd35a51de5e37ed134",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Maajussille morsian -pariskunta muutti yhteen: Jasmiina muutti Maaningalle",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T17:31:30Z",
@@ -14571,6 +14506,68 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T10:03:13Z",
+      "urls": [
+        {
+          "sign": "3fa6ec8dc0e602e334a7482d0d64fd4a111aa9613878c01e657f44504b2080c1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T12:01:00+02:00",
+      "urls": [
+        {
+          "sign": "9edac019c6e4587e66b5ea17b92e955ebbf7329646e2a40ab491654c58af2f4a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolueet esittelevät eläkesäästökeinoja vaalien alla, eläkeläiset jakavat näkemyksiään leikkauksista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T10:04:34Z",
+      "urls": [
+        {
+          "sign": "201eb2857bc47f33d3efdbad291990468569629e5f063ea4a754fe0ec5306eb5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "THL: Tuhkarokko leviää New Yorkissa, mutta riski matkustajille on pieni – rokotussuoja kannattaa tarkistaa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T10:11:04Z",
+      "urls": [
+        {
+          "sign": "55faba2a84bb747e3bb00952dc8cb9809f1bbc7da26c7e15c2c1569bcdb900e9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ainoa suomalainen Stanley Cupin voittanut maalivahti Antti Niemi kuoli 43-vuotiaana",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
