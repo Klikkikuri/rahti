@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T23:21:00+02:00",
+  "updated": "2026-12-20T21:54:30Z",
   "entries": [
     {
       "updated": "2026-12-20T19:28:45Z",
@@ -7482,23 +7482,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-19T10:02:06Z",
-      "urls": [
-        {
-          "sign": "d76b503be8ef313ace624d74578a130f4980daefa2748cd5b3214e780be5fe19",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi julkaisi videon Helsingissä punaisia liikennevaloja rikkoneista autoilijoista – neljälle sakot ja kuljettajakortin pisteet",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-19T10:00:27Z",
       "urls": [
         {
@@ -14551,6 +14534,23 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T21:54:30Z",
+      "urls": [
+        {
+          "sign": "a72cecfbf932d847aaef9027354911f03fa70a5f5c1c7a402ea76e19a4495d34",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Espanjan viranomaiset antoivat oranssin säävaroituksen Kanariansaarille Diane-myrskyn vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
