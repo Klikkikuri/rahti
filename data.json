@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T11:30:02Z",
+  "updated": "2026-12-20T11:36:46Z",
   "entries": [
     {
       "updated": "2026-12-20T06:59:46Z",
@@ -1689,23 +1689,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-17T09:42:46Z",
-      "urls": [
-        {
-          "sign": "19b54f905ff681e3700a23bc96ce5a3f2c54afa08939e8833acd29d2c1860870",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusvoimat luopuu M23-taisteluasujärjestelmästä käyttäjäkokemusten perusteella",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T09:55:48Z",
       "urls": [
         {
@@ -1856,23 +1839,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-17T11:30:00Z",
-      "urls": [
-        {
-          "sign": "3c0282c4dbfabef458e2546fb857530bb8fde1705318abac1feffd6262a06b5b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tanssii Tähtien Kanssa -tanssinopettaja Kastanja Rauhala tekee näyttelijädebyyttinsä kauhuelokuvaan Musta joulu",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-17T11:31:14Z",
       "urls": [
         {
@@ -1918,23 +1884,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T11:43:55Z",
-      "urls": [
-        {
-          "sign": "b9d6e85d737e0ccff7cc72d5e2c509ffcf4a550d4739d260723f85b67886d3ad",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Coca-Cola siirtää pullotusoikeutensa Suomessa CCEP:lle vuonna 2029",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T14:00:00+02:00",
@@ -14571,6 +14520,55 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T11:36:46Z",
+      "urls": [
+        {
+          "sign": "978db59002562fc3a526b2121b0df14ddf4c92372daf53231e3e6c1d277b9b92",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mikkelin nuoret suunnittelevat ja pyörittävät itse vanhan sähkölaitoksen kulttuurikeskusta – kaupunki rahoittaa remonttia",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T11:33:00Z",
+      "urls": [
+        {
+          "sign": "2fb08dc6f40b1d8ae25dccebe8d447e8022037eff7da32d680c9b945d057eac0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Väestöliiton psykoterapeutti Mari Kukkamäki neuvoo rauhoittamaan joulustressiä kassajonossa huomioinnin ohjauksella, hyräilyllä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T11:31:11Z",
+      "urls": [
+        {
+          "sign": "6e40e7727f9cc951db50ce3b3a2846e6a92923f6483a119655546246b696b0b7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Laulaja Antti Ketonen paljastui Huomenta Suomen Secret Santaksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
