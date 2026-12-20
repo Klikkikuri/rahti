@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T07:37:57Z",
+  "updated": "2026-12-20T10:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-20T06:59:46Z",
@@ -1694,21 +1694,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-17T08:49:18Z",
-      "urls": [
-        {
-          "sign": "30afa8e82c6b1bc409cb16b7772b8ddcb75396b45f895ff99b0ef76e650c7132",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oulun käräjäoikeus käsittelee 25-vuotiaan vangitsemista – häntä epäillään viidestä murhan yrityksestä ja rasistisesta motiivista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-14T13:56:08Z",
       "urls": [
         {
@@ -1737,23 +1722,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T11:00:00+02:00",
-      "urls": [
-        {
-          "sign": "49d9bbc5f946071a9222348e8dfb090ebec5ddc97b43c7bb8581ae34bef3e368",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-17T09:09:42Z",
@@ -6747,21 +6715,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-18T14:54:29Z",
-      "urls": [
-        {
-          "sign": "676727c8d5577d82a9e02239ffb2cbaffbbc4dcf8f81d5f96337497b85da65fd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Töölön yhteiskoulun lukiolaiset esittivät Helsingissä puurojuhlassa sopimattomia videoita, jotka poistettiin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-18T13:10:27Z",
       "urls": [
         {
@@ -7041,23 +6994,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T15:00:06Z",
-      "urls": [
-        {
-          "sign": "dd738945e7c0414ef3693ab0aa0e9bcea25a11a13554751357d0e13661d36f28",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-18T15:04:25Z",
@@ -14574,6 +14510,70 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T10:00:00+02:00",
+      "urls": [
+        {
+          "sign": "e07057b827146d29416b43068ddbe093d46458aadc22471887ee05cfd6627566",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T07:53:24Z",
+      "urls": [
+        {
+          "sign": "55c4b21681ba28453edbf45dd144d6bdc09914f3238d0f9fcea0ea803e459cbd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vartija kuoli Tampereella epäillyn varkaan jäljityksen yhteydessä, poliisi ei epäile henkirikosta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T07:45:37Z",
+      "urls": [
+        {
+          "sign": "6beb09e274f8bc06989ccd9f04dd94e92a092a74e7657948aae37dc21adb7f6f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "22-vuotias Inka Ulmanen ansaitsee elantonsa OnlyFans-sisällöntuotannolla – yli 500 maksavaa tilaajaa herätti keskustelua",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T07:53:22Z",
+      "urls": [
+        {
+          "sign": "f30aaf81cd75dd5facfde0957b4089b0a67cad7231b933a3cb449f297f4f5e7f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi tutkii väkivallantekoa Turun asunnossa – yksi epäilty otettu kiinni",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
