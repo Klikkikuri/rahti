@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T18:00:21Z",
+  "updated": "2026-12-20T18:13:32Z",
   "entries": [
     {
       "updated": "2026-12-20T12:58:44Z",
@@ -7338,40 +7338,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T07:00:35Z",
-      "urls": [
-        {
-          "sign": "f11051fc7938c44b56509038449653a5891ce5df72ad6c17dbd827d5932bed3e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kirppistelijat Tuovi ja Heini huomaavat kymmenen suosituun keräilytuotteen arvon laskeneen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-19T07:03:41Z",
-      "urls": [
-        {
-          "sign": "58fb8220fc63aac4ee5b3b9eb91ee37714696d58d86ceb4fb674bfd3e7fdceb7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        },
-        {
-          "sign": "a628b60c29b16e52300c5a7ce9497944b497c959c057fd1acf32bcb97e009cf5",
-          "labels": []
-        }
-      ],
-      "title": "Ylen Unohtumattomat -sarjasta tuttu Kalle Kekola on kuollut, siunaustilaisuus tänään",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-19T07:16:42Z",
       "urls": [
         {
@@ -14559,6 +14525,36 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T18:13:32Z",
+      "urls": [
+        {
+          "sign": "a2e16611773d0389b41610468d4bf31212cf6f761ce4fb49d83b5d499aec1341",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "NHL:n komissaari Gary Bettman osoitti osanottonsa Antti Niemen kuoleman johdosta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T18:07:57Z",
+      "urls": [
+        {
+          "sign": "c6204b75fdebb4ece47a2f2bfa0ae3b9460a2f0af05b805a0dd021002921fbf5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen juustonsyönti nousi ennätykseen vuonna 2025, maku ja mielihyvä selittävät kasvua",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
