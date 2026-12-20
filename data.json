@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T16:58:14Z",
+  "updated": "2026-12-20T19:15:00+02:00",
   "entries": [
     {
       "updated": "2026-12-20T12:58:44Z",
@@ -2072,23 +2072,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-17T17:00:00+02:00",
-      "urls": [
-        {
-          "sign": "52a0b0e106eff0651dc482e99395fffa85f99e4c0864ac837b2b49bfcb7b1618",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-17T15:06:33Z",
       "urls": [
         {
@@ -2147,21 +2130,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T17:00:00+02:00",
-      "urls": [
-        {
-          "sign": "cc4da628dd99ecb23d149ad44e5dfe561e8ea403edee1aa96e148d3023172ef2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Bataattilaatikko kookosmaidolla, chilillä ja limeillä tarjoaa vaihtoehdon perinteisille joululaatikoille",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-17T15:28:16Z",
@@ -7364,23 +7332,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T06:02:45Z",
-      "urls": [
-        {
-          "sign": "395f61cb1fe8df3618d646c591e9a3855d638fac3589639ce91c4f51bf56e424",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäjän talouspaineet ja polttoainepula vaikeuttavat uudenvuoden viettoa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T06:02:00Z",
@@ -14277,7 +14228,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-20T16:46:22Z",
+      "updated": "2026-12-20T17:07:17Z",
       "urls": [
         {
           "sign": "540438f26172251f4a495889f1a77aab5fec7390e07ee9dac134699e9fb89b87",
@@ -14286,11 +14237,9 @@
           ]
         }
       ],
-      "title": "IL seuraa: Arsenal johtaa Manchester Unitedia 1–0 – United on Valioliigan viimeinen ennen joulutaukoa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
+      "title": "Arsenal voitti Manchester Unitedin 2–0 – United ei ole pitänyt maaliaan puhtaana 16 Valioliiga-ottelussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -14558,6 +14507,55 @@
         }
       ],
       "title": "Venäläinen pornotähti sai tuomion ehdolliseen vankeuteen ja sakkoihin – osa Putinin arvokampanjaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T19:00:00+02:00",
+      "urls": [
+        {
+          "sign": "6367f5a8671e723349bf79ecb252245f961a1bb37c00224965b482b8e250f277",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T19:15:00+02:00",
+      "urls": [
+        {
+          "sign": "f8d8ab529a7db8ae344f9c16752a78a7251e55f331bc21d4eea209e40e78e659",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sosiaaliturvakomitea ehdottaa sosiaaliturvan ja työn yhteyden vahvistamista",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-20T17:10:11Z",
+      "urls": [
+        {
+          "sign": "095e5a71eb021f9d6bcdc56798bd1d654619b87e22143a9643b00b121d1532fd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehden näppäimistövisaa: Testaa tietosi QWERTY-näppäimistön historiasta ja sijainneista",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
