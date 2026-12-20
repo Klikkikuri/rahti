@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T12:24:41Z",
+  "updated": "2026-12-20T12:38:57Z",
   "entries": [
     {
       "updated": "2026-12-20T06:59:46Z",
@@ -1919,23 +1919,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-17T12:16:03Z",
-      "urls": [
-        {
-          "sign": "48323ba68c602c6022048d54d049c4008ee9b8681d6935f2c48457badbcd1761",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tanskan sotilastiedustelu arvioi: Itämerellä suurin riski Venäjän rajattuun hyökkäykseen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-17T17:08:00+02:00",
       "urls": [
         {
@@ -2026,23 +2009,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-17T14:45:00+02:00",
-      "urls": [
-        {
-          "sign": "55cecf39a93e72624675b9f56f2d20f6cddd459525306e0003e4e794faf6acbf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-17T12:47:48Z",
@@ -14563,6 +14529,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T12:38:57Z",
+      "urls": [
+        {
+          "sign": "a93cd732517fb1e0131db290920a25f052d79c619d847dd3cb3b504b0c1097c8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Chicago Blackhawks suri Antti Niemen kuolemaa lausunnolla",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T14:34:00+02:00",
+      "urls": [
+        {
+          "sign": "fff929f7015e7c58c72bf8ba2386a75f273f7b3ebabb715235ffbac57360e64d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
