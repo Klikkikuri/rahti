@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T16:15:20Z",
+  "updated": "2026-12-20T16:23:32Z",
   "entries": [
     {
       "updated": "2026-12-20T12:58:44Z",
@@ -1764,21 +1764,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T12:53:19Z",
-      "urls": [
-        {
-          "sign": "9f645b598706da95a773d1ef132bdeee7531cd4ca257e1454ef533422cac14af",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "EU:n uudet raja-arvot elintarvikkeiden haitta-aineille astuvat voimaan vuodenvaihteessa – ruotsalainen kuluttajalehti löysi yhdestä juustosta 26-kertaisesti raja-arvon ylittäneen pitoisuuden",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T12:55:04Z",
       "urls": [
         {
@@ -2228,21 +2213,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T15:21:44Z",
-      "urls": [
-        {
-          "sign": "09d2a6fa3e9fb719376da377759d48809a0b02ef874127eb1e01b5a769432bc1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "YK:n pääsihteeri tuomitsee Israelin Syyriassa tekemän erehdyksellä kohdistuneen iskun YK-tukikohtaan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T15:28:16Z",
@@ -7317,21 +7287,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-19T05:01:55Z",
-      "urls": [
-        {
-          "sign": "0d5d423df71fd13a987137741dcc55702c0edde751a83d29626e93ee1456af87",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Autogefühlin Thomas Majchrzak itkivä videonsuoritus paljastui Li Auton maksetuksi mainokseksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T05:03:00Z",
@@ -14580,6 +14535,53 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T16:18:03Z",
+      "urls": [
+        {
+          "sign": "0f312adbd1efa50a3b3842ce7f29042e043dcdedd59120dade7b2d460dcf6c3d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suurseurien lähtö mitätöi SM-liigan ja MTV:n yli sadan miljoonan euron TV-sopimuksen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T16:23:32Z",
+      "urls": [
+        {
+          "sign": "70f723759a12806aa3fa1fe012ea5c1c38a96c808c316266780923deee354601",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liigaseuraa perustaa uuden jääkiekon huippusarjan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T16:22:18Z",
+      "urls": [
+        {
+          "sign": "eeccf7532e3dfe3eac94c1bb17c330fffe43115e8de6eb8e72b0c55566c7ec69",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liigaseuran omistajat ilmoittavat perustavansa uuden jääkiekkosarjan syksylle 2027",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
