@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T19:28:45Z",
+  "updated": "2026-12-20T19:44:16Z",
   "entries": [
     {
       "updated": "2026-12-20T19:28:45Z",
@@ -1762,21 +1762,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-17T13:47:59Z",
-      "urls": [
-        {
-          "sign": "191042d8ff23a289a188a16d8e983a35a8cb42c9fa154a8738adea4a87954a11",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ässien apuvalmentajat Hermanni Vidman, Kari Kalto ja maalivahtivalmentaja Jussi Härkönen jatkavat seurassa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T16:35:48Z",
       "urls": [
         {
@@ -2096,21 +2081,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T16:26:29Z",
-      "urls": [
-        {
-          "sign": "6e803fe8e7014c1e79e1ee9e5da7bad2a17779b8b50c58d4a76ccef08ab58fc0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Erling Haaland joulupukkina yllätti nuoren Manchester Unitedin kannattajan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T16:39:15Z",
@@ -7379,23 +7349,6 @@
       "title": "Krista Mikkonen kertoo Instagramissa saaneensa lapsenlapsen",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-19T08:23:43Z",
-      "urls": [
-        {
-          "sign": "6794b13a7c04a3556356a6c799f3c740b8ed4feafa0a47a49525395c9054d587",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomen maastohiihtäjät eivät ole saavuttaneet palkintopallipaikkoja maailmancupin alkukaudesta 2026–27",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14561,6 +14514,54 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T19:30:17Z",
+      "urls": [
+        {
+          "sign": "73355c10f70979a9b1e43d8ab1a8debceef37a14ed416b108d5ddfcd217819ee",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T19:44:16Z",
+      "urls": [
+        {
+          "sign": "ebbc5bbcebac4b1661a84a6597d27c85962a3eb8f6e893f6052239189cb7232b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liigaseuraa aikoo perustaa uuden jääkiekkosarjan rahoituserimielisyyksien vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-20T19:42:43Z",
+      "urls": [
+        {
+          "sign": "0d731a2e77fe78bd3a25b731df59a55d26c82b40f1cc8673b85786ad4ebe271b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oikeusavustaja Robert Slotte: Tommy Karfin vointi heikentynyt yhdeksän päivän nälkälakon aikana",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
