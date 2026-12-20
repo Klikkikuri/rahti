@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-20T17:00:00+02:00",
+  "updated": "2026-12-20T15:14:54Z",
   "entries": [
     {
       "updated": "2026-12-20T12:58:44Z",
@@ -1762,21 +1762,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-17T12:03:07Z",
-      "urls": [
-        {
-          "sign": "3a136b0600bf47d4c742afd57ee367aaa8dff5fba5e2c1f1d7dc4e93de84c713",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ylen päätoimittaja Riikka Räisänen on kuollut pitkän sairauden jälkeen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-17T14:32:39Z",
@@ -7014,23 +6999,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T22:05:15Z",
-      "urls": [
-        {
-          "sign": "5c7a59a6af825a6857f71afe5dd4e9d2372bb7db9c8aee6c25f3c5e4637f9b9b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ukrainan Britannian-suurlähettiläs Valeri Zalužnyi jätti eronpyyntönsä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T05:55:00Z",
@@ -14574,6 +14542,36 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-20T15:14:54Z",
+      "urls": [
+        {
+          "sign": "2c6d13d56dfff4c65631c3b6e009ab3379244916cd876bbb78e04563daea89ac",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Entinen NHL-maalivahti Antti Niemi kuoli tapaturmaan – jääkiekkopiirit muistivat häntä hiljaisella hetkellä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-20T15:06:18Z",
+      "urls": [
+        {
+          "sign": "0a615a8d99de3f503316413a5d288f4bbb0fd43999ebaf0dd6f8ad5a634f213f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Museoiden digitoimat joulukuvat paljastavat suomalaisten juhlatraditioiden muutosta 1900-luvulla",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
