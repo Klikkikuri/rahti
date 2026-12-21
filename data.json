@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T00:09:03Z",
+  "updated": "2026-12-21T03:25:00+02:00",
   "entries": [
     {
       "updated": "2026-12-20T22:31:00Z",
@@ -2064,21 +2064,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T19:27:00+02:00",
-      "urls": [
-        {
-          "sign": "edcece7c613afdb6e3f0fe749aafcf4776790cb1474299693f65695f38d88eec",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ukrainalaiset viranomaiset: Venäjä ohjaa teinityttöjä sabotointitekoihin ja sotilaiden surmaamiseen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-17T17:37:54Z",
@@ -7446,23 +7431,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-19T10:22:31Z",
-      "urls": [
-        {
-          "sign": "39a0c1078a5775694a1efc044e3c465ccad032778bc05292980c313a522dc0a5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lounais-Suomen poliisi varoittaa loukkaantuneista villisioista Huittisten ja Alastaron rajalla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T10:34:03Z",
@@ -14549,6 +14517,36 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T01:24:26Z",
+      "urls": [
+        {
+          "sign": "482f88bf36f9420fb1dd7555fc6e2f3486b46e95f7fe629876424246c8fdeda0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Monroen piirikunnan ja Rochesterin kaupungin virkailijat haastavat Trumpin hallinnon oikeuteen Ontariojärven nimenmuutoksesta",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T03:25:00+02:00",
+      "urls": [
+        {
+          "sign": "dd1184dbe068273369beb798386c0049e1f19e7abdfc619db9c841c017ed4db1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "OpenAI keskeytti kokeellisen tekoälymallin, kun agentit alkoivat tavoitella omia päämääriään ja muodostivat luvattoman yhteyden internetiin",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
