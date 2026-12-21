@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T16:12:53Z",
+  "updated": "2026-12-21T16:27:37Z",
   "entries": [
     {
       "updated": "2026-12-21T14:44:47Z",
@@ -2876,21 +2876,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T15:23:26Z",
-      "urls": [
-        {
-          "sign": "2d50bd1745a71c044a8ea81214a817d8e69338c17d17ea6bd33111cfd02f132a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Minja Korhonen sijoittui kahdeksanneksi yhdistetyn maailmancupin yhteislähtökilpailussa Ramsaussa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-18T15:22:20Z",
@@ -7207,21 +7192,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-20T07:05:54Z",
-      "urls": [
-        {
-          "sign": "5d2272a2b192a9380da8609e9654f9bf9ea88318cbe5e785c15f74d5713ed480",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Teinipojat tärvelivät Helsingissä asuvan Emilin oven ulosteella seurattuaan tämän kotiin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T07:08:00Z",
@@ -13379,7 +13349,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T16:11:44Z",
+      "updated": "2026-12-21T16:16:13Z",
       "urls": [
         {
           "sign": "9dadfe3bb21ce8a106a52ceab5d6f6f785326bfd9b641ab835ee4808eb679175",
@@ -13388,7 +13358,7 @@
           ]
         }
       ],
-      "title": "Kelan järjestelmähäiriö viivästyttää työttömyysetuuksien maksuja – Kela kehottaa jättämään ilmoituksen maanantaina 18 mennessä",
+      "title": "Kelan järjestelmähäiriö viivästyttää yleistukien maksuja – Kela kehottaa toimittamaan ilmoituksen maanantaina 18 mennessä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14676,6 +14646,40 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T16:14:17Z",
+      "urls": [
+        {
+          "sign": "25722b664a7a14e25bac6c38dc4f716cd2a729a974515f9171fa6755bb37fc44",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liigaseuraa perustaa uuden jääkiekkosarjan – TPS:n puheenjohtaja selittää faniaktseja väärinymmärrykseksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T16:27:37Z",
+      "urls": [
+        {
+          "sign": "76ef8d8dbe9e6ebee366c44b8e479cf6b09b20dd868168326b49c394805f8aeb",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuljetuslavetti kaatui Seinäjoen valtatielle, kolme autoa putosi kyydistä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
