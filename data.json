@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T02:05:11Z",
+  "updated": "2026-12-21T03:01:16Z",
   "entries": [
     {
-      "updated": "2026-12-20T22:31:00Z",
+      "updated": "2026-12-21T03:00:41Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -7448,21 +7448,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-19T10:39:48Z",
-      "urls": [
-        {
-          "sign": "94447e83783cbbf478d088a64c81d517e5443f6a300968b5d1d1d2b505293541",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tarja Halonen: Putin-kuva tulkittiin romanttiseksi tv-haastattelussa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-19T10:54:55Z",
       "urls": [
         {
@@ -14547,6 +14532,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T03:01:16Z",
+      "urls": [
+        {
+          "sign": "3af5e6c60b0d15dde9230a38a2199d72dc646340289519762c4cd487451b8c26",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Musk myöntää Teslan HW3-sirun tiedonsiirtonopeuden jääneen luvatuista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
