@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T09:58:06Z",
+  "updated": "2026-12-21T10:13:17Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -1766,21 +1766,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T18:31:46Z",
-      "urls": [
-        {
-          "sign": "02e3bf74da9f2e78e3bfb31c87cdd64ace14f9ec98d12f870bf5128fc7fa6092",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Päijät-Hämeen hyvinvointialue myy tupakkatuotteita sairaalan kahviossa potilaiden tarpeiden vuoksi – THL kritisoi ratkaisua",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T18:40:39Z",
       "urls": [
         {
@@ -1966,21 +1951,6 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "802fdf5eaacb16d1c0337ff1c84d8e77a1fe503ce9e1143fa9f7161bfbb3674e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukijan mielipide: Talousjohtaja Kärkkäinen: Tekoälyaikana työ on järjestettävä uudelleen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -6926,24 +6896,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T18:05:42Z",
-      "urls": [
-        {
-          "sign": "d73c03fc85c5c0a59f48af3aa0dc469ca7d7459d0a55529503d48138d1d643c1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T17:00:00+02:00",
@@ -14082,7 +14034,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T09:53:44Z",
+      "updated": "2026-12-21T10:13:17Z",
       "urls": [
         {
           "sign": "fddef56ebc41d38d20e9468efa09e6f49a8bee2426c036a68a83fa9e9568bc4a",
@@ -14091,7 +14043,7 @@
           ]
         }
       ],
-      "title": "Kuusi SM-liigan seuraa perustaa uuden kiekkoliigan – Lätkäpodissa keskusteltiin kriisistä ja faneiden pettymyksistä",
+      "title": "Kuusi SM-liigan seuraa ilmoitti perustavansa uuden kiekkoliigan – Lätkäpodi pureutui kriisiin ja faneiden pettymyksiin",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true",
@@ -14595,6 +14547,51 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T12:11:00+02:00",
+      "urls": [
+        {
+          "sign": "650ef381021b0204b7d28c1f8239085492e4063072887a9288d32c2bb68ca6f7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lumikasan vetovoima on lapsuuden yhteinen kokemus: Ylva ja Alma leikkivät Helsingin teurastamon lumikasan kanssa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-21T10:08:31Z",
+      "urls": [
+        {
+          "sign": "0c261eaec4235a31c98a303f672987cc346b9fc44b7afdf984c968eea426a2c5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Emilia Kullak: Vahva vienti ja kääntyvä asuntomarkkina tekevät ajankohdasta suotuisan asunnon hankintaan ja työpaikan vaihtoon",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T10:08:04Z",
+      "urls": [
+        {
+          "sign": "922b06dded225f6b5426f552870bdb367a6dd34bb49df8fdab6d15282e28ddb5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuningas Haakon: Marius Borg Høibyn osallistuminen isoisän hautajaisiin oli luontevaa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
