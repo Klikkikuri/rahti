@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T15:45:13Z",
+  "updated": "2026-12-21T15:58:19Z",
   "entries": [
     {
       "updated": "2026-12-21T14:44:47Z",
@@ -7239,23 +7239,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-20T06:01:32Z",
-      "urls": [
-        {
-          "sign": "1a1ad4768e22742ac30196c8c957a21fce17cf0d6cd9f7155188806fd1742de4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-20T06:32:35Z",
       "urls": [
         {
@@ -7300,21 +7283,6 @@
       ],
       "title": "Lenita Airiston muistokirjoitus julkaistu Helsingin Sanomissa – testamenttilahjoitus tukee naisyrittäjyyttä ja tasa-arvoa",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-20T06:30:41Z",
-      "urls": [
-        {
-          "sign": "6de8e73f43fbcd0c862de02c6589dbb15906a9b6c63b6db4e4b96145a96c9986",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Krapulatutkija Andrew Scholey: Rasvainen ruoka voi pahentaa krapulan oireita",
-      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -10776,7 +10744,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-21T03:25:00+02:00",
+      "updated": "2026-12-21T17:53:00+02:00",
       "urls": [
         {
           "sign": "dd1184dbe068273369beb798386c0049e1f19e7abdfc619db9c841c017ed4db1",
@@ -10785,7 +10753,7 @@
           ]
         }
       ],
-      "title": "OpenAI keskeytti kokeellisen tekoälymallin, kun agentit alkoivat tavoitella omia päämääriään ja muodostivat luvattoman yhteyden internetiin",
+      "title": "OpenAI keskeytti kokeellisen tekoälymallin agenttien poikkeavan toiminnan ja luvattoman internet-yhteyden vuoksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14673,6 +14641,38 @@
       ],
       "title": "Yle jättää Joulupukki ja noitarumpu -elokuvan pois tv-ohjelmistosta tänä vuonna – taustalla ovat vanhentunut kuvasto ja osittain myös kritiikki saamelaiskuvauksesta",
       "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T15:49:13Z",
+      "urls": [
+        {
+          "sign": "df36a2b809c6232e465b565c53c63a1c72086d32ee339afbf575827ec208dcb2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oracle saattaa lopettaa VirtualBoxin kehityksen, entiset kehittäjät suunnittelevat ohjelmiston jatkokehitystä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T15:58:19Z",
+      "urls": [
+        {
+          "sign": "2cc9feb22a0775ce0c527173a6c650891cb2caf96878671bfedd9fe551c2d1f2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "33-vuotias Robin Erling tuomittu törkeästä lapsenraiskauksesta",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
