@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T11:00:00+02:00",
+  "updated": "2026-12-21T09:11:53Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -1747,36 +1747,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-17T17:37:54Z",
-      "urls": [
-        {
-          "sign": "1734e828df89a5f31412a2d7e5ffe45921b0909e9ea2dccf5d4eaeb4865a2ea3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi pidätti Oulussa 25-vuotiaan miehen epäiltynä viidestä rasistisesta puukotuksesta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T17:45:35Z",
-      "urls": [
-        {
-          "sign": "e784545b4209ce94ab950ce59e4d865f8f2f04ed97dab2ca778831183a4bca42",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Irlantilaisen somevaikuttajan valehtelu pizzan hinnasta nosti rovaniemeläisen pitserian myyntiä noin 10 000 eurolla",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-17T18:00:00Z",
@@ -14322,7 +14292,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T08:59:03Z",
+      "updated": "2026-12-21T09:11:53Z",
       "urls": [
         {
           "sign": "fddef56ebc41d38d20e9468efa09e6f49a8bee2426c036a68a83fa9e9568bc4a",
@@ -14331,10 +14301,11 @@
           ]
         }
       ],
-      "title": "Lätkäpodin suora lähetys klo 11: kuusi SM-liigan seuraa perustaa uuden sarjan",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Kuusi SM-liigan seuraa perustaa uuden sarjan – Lätkäpodissa keskustelua liigakriisistä",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     },
@@ -14595,6 +14566,36 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T09:00:35Z",
+      "urls": [
+        {
+          "sign": "e5188dab5ee133505b02be7803782eb44106d51732ef08601c54475ea38a1ecc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Teknologiateollisuuden 100-vuotissäätiö myöntää 16 miljoonaa euroa avaruustutkimukseen ja kvanttitietokoneiden laboratorioon",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T09:11:11Z",
+      "urls": [
+        {
+          "sign": "c44cb9f6014fe56f83748b55086bc31adb2fe282bf9808280cea39d5af2e7436",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsinki Lit -festivaali peruu Salman Rushdien vierailun aikataulusyistä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
