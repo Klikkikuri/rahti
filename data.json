@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T16:27:37Z",
+  "updated": "2026-12-21T16:37:13Z",
   "entries": [
     {
       "updated": "2026-12-21T14:44:47Z",
@@ -1997,21 +1997,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T10:48:40Z",
-      "urls": [
-        {
-          "sign": "2dffd82b962c6a81a7103e332b0070bdcc059ebd653edb68100a7543d9d1fa69",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Länsi-Uudenmaan käräjäoikeus tuomitsi miehen seitsemän vuoden vankeuteen lapsen törkeästä seksuaalisesta hyväksikäytöstä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-18T12:55:00+02:00",
       "urls": [
         {
@@ -2951,21 +2936,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T15:41:40Z",
-      "urls": [
-        {
-          "sign": "63bdd7589d4061d5774f30747ccd40f32144a0345233237caaa56c80bbc83a95",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Olympiavoittaja Robin Dixon kuoli 91-vuotiaana",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-19T09:37:03Z",
@@ -7252,21 +7222,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-20T07:31:24Z",
-      "urls": [
-        {
-          "sign": "d48e40e22c6869adb508518ebabbd05518f55a697f8708d645f7e960336397fa",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lapsinäyttelijä Riitta Hämäläinen menestyi 1950-luvulla ja kuoli 33-vuotiaana vuonna 1979",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T07:37:57Z",
@@ -14361,7 +14316,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T16:12:43Z",
+      "updated": "2026-12-21T16:37:13Z",
       "urls": [
         {
           "sign": "460322368831ffdd967a60e9618ff921bda3b7205b8bdc92faa8929d9a8447eb",
@@ -14678,6 +14633,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T16:35:23Z",
+      "urls": [
+        {
+          "sign": "64b0f73622425afb3d280447add508d7803f16b83fe0748a9eb5a7a32f78ba39",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Entinen ukrainalaiskenraali Valerii Zaluzhnyi erosi suurlähettilään tehtävästä ja palaa Ukrainaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T16:34:53Z",
+      "urls": [
+        {
+          "sign": "3f63453efdbdcb59490fd477d130520b3f90cef32d50e350c171ae578c74721b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kunnat vähentävät opettajien työpaikkoja oppilasmäärien laskun myötä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T16:34:04Z",
+      "urls": [
+        {
+          "sign": "a6f162d3d5ebf2a742878ffc06b75b6557c56afd56403406d7cac208a0451b6a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Maailmanlaajuinen suurtutkimus: Huono ruokavalio on yhteydessä joka seitsemännen aikuisen kuolemaan – kolme ravitsemuksellista tekijää nostavat riskiä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
