@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T19:45:09Z",
+  "updated": "2026-12-21T19:57:09Z",
   "entries": [
     {
       "updated": "2026-12-21T18:37:14Z",
@@ -7113,21 +7113,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-20T10:22:22Z",
-      "urls": [
-        {
-          "sign": "38e1e0fe39be85c6f366dea0a2465cfe2300d39b9176f1d567fae625899065ab",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Volvo EX40:n perusmalli ei ole suositeltava Suomessa – nelivetoisen version hintaero on vain 4 200 euroa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-20T10:23:29Z",
       "urls": [
         {
@@ -13466,7 +13451,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T19:05:26Z",
+      "updated": "2026-12-21T19:53:54Z",
       "urls": [
         {
           "sign": "460322368831ffdd967a60e9618ff921bda3b7205b8bdc92faa8929d9a8447eb",
@@ -14701,6 +14686,21 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-21T19:57:09Z",
+      "urls": [
+        {
+          "sign": "5e0c4403a2389cc437ca3384bb3551a8dd9384951f7457733c0d5d0b6993ca27",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Eläinoikeusjärjestöt vaativat norjalaisen lohikasvatuksen myynnin kieltämistä eläinsuojeluongelmien vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
