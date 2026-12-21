@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T11:30:15Z",
+  "updated": "2026-12-21T11:43:13Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -1764,21 +1764,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T22:55:53Z",
-      "urls": [
-        {
-          "sign": "1ecbfcbe34e9dc7631eb2612ed33952b592d27cea9f424f6167a2de1173ae186",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SpaceX:ää vastaan kanne: Grok-tekoälyä syytetään miehen velkaantumisen ja itsemurhan edistämisestä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-18T01:00:59Z",
@@ -7542,21 +7527,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-19T19:46:30Z",
-      "urls": [
-        {
-          "sign": "c6c109d6683dc42b806810559aca63cf4b04f9db23ff9da50bdc20ec926a36c3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tom Cruisen kengät johdattavat muotivinkkeihin – näin luot illuusion pidemmästä pituudesta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T19:50:39Z",
@@ -14551,7 +14521,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-21T11:30:15Z",
+      "updated": "2026-12-21T11:35:56Z",
       "urls": [
         {
           "sign": "afa315b3b6838fd0710ea8103b7447818835cc89d7db2e589e854aa898e43e71",
@@ -14560,7 +14530,7 @@
           ]
         }
       ],
-      "title": "Kelan sähköinen asiointipalvelu häiriintyi – yleis- ja asumistuen hakemukset osittain poissa käytöstä",
+      "title": "Kelan sähköisen asiointipalvelun häiriö esti osittain yleis- ja asumistuen hakemisen",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14596,7 +14566,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-21T11:25:51Z",
+      "updated": "2026-12-21T11:39:43Z",
       "urls": [
         {
           "sign": "92d46fec3597d9ed93e1a9d55462c2a58d5cdd77eaa860c83869f99044da9b15",
@@ -14605,12 +14575,43 @@
           ]
         }
       ],
-      "title": "Ukrainan iskut Krimin sillalle katkaisivat liikenteen kokonaan",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Ukrainan iskut katkaisivat liikenteen Krimin sillalle kokonaan",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T11:36:24Z",
+      "urls": [
+        {
+          "sign": "abbf5064cb49b73e48c7bf477fa46307c12996881adf6ece8354d77ad11d8d0b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ounasvaarin hissiköysi katkesi ja osui laskettelijaa kypärään",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T11:43:13Z",
+      "urls": [
+        {
+          "sign": "6fb1ec6e1b9454fe132d2be85d5f8eb8fbf23de0e263b2f8d53e4793b7736e37",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "23-vuotias tennispelaaja Nikol Palecek sai 18 vuoden toimintakiellon ottelumanipulaatiosta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
