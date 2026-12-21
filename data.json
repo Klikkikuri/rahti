@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T05:14:44Z",
+  "updated": "2026-12-21T05:29:18Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -1766,21 +1766,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T14:59:27Z",
-      "urls": [
-        {
-          "sign": "c954ec341f427b7ecce35544d38cd154465d070e6971eea67e84edaec63afe0d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Autoilija ajoi opaskoiran päälle Lahdessa – omistaja huolissaan koiran psyykkisestä vammasta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T15:10:31Z",
       "urls": [
         {
@@ -2207,23 +2192,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-17T21:15:33Z",
-      "urls": [
-        {
-          "sign": "8e8259d41eb1147f4182efb5a0c3b47ad7d13e177c95c4995fbf6c3102a12894",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain kongressi kumosi Trumpin veton Epstein-asiakirjalain",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T23:58:00+02:00",
@@ -7509,23 +7477,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-19T13:19:18Z",
-      "urls": [
-        {
-          "sign": "8aae444e6643e7b358ac5116cc240bca99c735b849929068ea3a0fbb902403e6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Näyttelijä Pia Piltz näyttelee Elsa-roolia Helsingin kaupunginteatterin Frozen-musikaalissa ja jatkaa Tampereella",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T15:00:00+02:00",
@@ -14568,6 +14519,54 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T05:25:59Z",
+      "urls": [
+        {
+          "sign": "c4ab0b1d8d17816b17b98ea7be761fdd29d69e6f593d92b74ddb5b2476ead9c0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oura-sormusten mittaukset: päättäjäispäivä ja Black Friday nostivat stressiä, juhlapäivät lyhensivät unia",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T05:23:55Z",
+      "urls": [
+        {
+          "sign": "1877dc0c161e163ae32446f6a23ad396b0250f74c8477735203ad95e7c9d521c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T05:29:18Z",
+      "urls": [
+        {
+          "sign": "f8b022ca298702be9dec1fbabc3bac2628f6cc5836bb5a7f4560918f2ac8256e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukko johtaa SM-liigaa, Ässät ja Ilves kärsivät tappioita",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
