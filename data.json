@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T21:15:18Z",
+  "updated": "2026-12-21T23:41:00+02:00",
   "entries": [
     {
       "updated": "2026-12-21T18:37:14Z",
@@ -1824,23 +1824,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T12:52:00+02:00",
-      "urls": [
-        {
-          "sign": "d517df54823f2e2a04e186b2c8f8933b4fede216b55ab8c82b75ce466969f9b5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Toimittajat Elina Lappalainen ja Alex af Heurlin käsittelevät HS Visio -podcastissa tekoälymarkkinoiden muutosta, suomalaisten teknologiayritysten kasvua, teknologisen kehityksen vauhtia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-18T12:55:00+02:00",
       "urls": [
         {
@@ -2922,24 +2905,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T18:00:00Z",
-      "urls": [
-        {
-          "sign": "62ce044b09ea2c7cd7daa4ac8215411276a75ea7ded79a720698affb9fb25de5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Arkkipiispa Tapio Luoma kiistää puoluepolitiikan ajamisen hallituksen leikkauksia arvosteltuaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-18T18:17:25Z",
@@ -7207,36 +7172,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T11:10:48Z",
-      "urls": [
-        {
-          "sign": "40fbed8d411b03cda3afc3442299a11b4b20100a53e78a689e75f23f8ce42346",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jääkiekkoilija Antti Niemi menehtyi 43-vuotiaana – Stanley Cupin voittaja ja Kiekko-Vantaan omistaja",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-20T11:30:02Z",
-      "urls": [
-        {
-          "sign": "4792b1b2e32eaa8f1509fed3aee0b2e23873f2b09d453276a99722ee234e9495",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Entinen NHL-maalivahti Antti Niemi kuoli 43-vuotiaana, ulkomaanmedia uutisoi tapauksesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T11:36:46Z",
@@ -14708,6 +14643,70 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T23:41:00+02:00",
+      "urls": [
+        {
+          "sign": "e2831cd6a28f48b9698d206ba8b6abfdee3d2628eb3fd97ab7049bacc0c19855",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Spacex sai Super Heavy -kantoraketin kiinni – yhtiö pyrkii historialliseen molempien vaiheiden talteenottoon",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-21T21:30:43Z",
+      "urls": [
+        {
+          "sign": "a618d853d4ae0ca5cba1dff6b1aed0a50842afbea0e55d215d8152c5d3db6ff8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen Canberran-suurlähetystön joulutaukoilmoitus sai jälleen suuren somehuomiota",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T21:40:53Z",
+      "urls": [
+        {
+          "sign": "f306e681f6ba1c9183de5b3933f4d1a5263082046e263b9e975213a37dce6377",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Socis-kysely: Zalužnyi johtaisi Zelenskyitä Ukrainan vaaleissa, jos tulitauko toteutuisi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T21:39:28Z",
+      "urls": [
+        {
+          "sign": "86c4d4232383adfa288d95bc5c18155cad99ba5a6fa9a93394b182be576a8d11",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HS-gallup: 61 prosenttia arvioi Orpon hallitustyön huonoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
