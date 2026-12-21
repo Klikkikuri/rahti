@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T07:29:03Z",
+  "updated": "2026-12-21T07:35:36Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -2354,21 +2354,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T03:39:48Z",
-      "urls": [
-        {
-          "sign": "b8aa87c34f1b8dd29e867e9695ca30d34f39b5eba9d7516a03eb8567ae39166a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Putin käski Venäjän sotilasinfrastruktuurin laajentamista Suomen rajan lähellä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-18T03:30:35Z",
       "urls": [
         {
@@ -2471,23 +2456,6 @@
         }
       ],
       "title": "MTV:n Mikko kokkaa -sarjassa kokki Tiina Norkio ja juontaja Mikko Suursalmi valmistavat joulukuusen muotoisen loheretken",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T04:22:00Z",
-      "urls": [
-        {
-          "sign": "a921685b49385ecb78f49c815acb4669fae116915b5fc1d574c804737645be5d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Australialainen mies vastaa Pattayan oikeudessa syytteeseen 17-vuotiaan thaimaalaisnaisen murhasta – väittää kuoleman syntyneen kamppailussa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14581,6 +14549,40 @@
       "title": "Tulli takasi Helsingin satamissa noin 180 kiloa kiellettyä sianlihaa afrikkalaisen sikaruton torjunnassa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T07:32:08Z",
+      "urls": [
+        {
+          "sign": "3080ad51b27767ad2a76f552a40180256112e8c0b1be0ac449e6a8ddf0573777",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liigaseuraa ilmoitti perustavansa uuden sarjan – Kärpät tutkii tilannetta ennen päätöstä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T07:35:36Z",
+      "urls": [
+        {
+          "sign": "427f0050b1ce370b4583ef252ff6d0a6c4593a252756120b6d362399df05be0a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Viiniasiantuntija Ilkka Sirénin mukaan punaviini ei sovi suomalaiseen joulupöytään makuyhdistelmien vuoksi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     }
   ]
