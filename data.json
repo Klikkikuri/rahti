@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T06:14:22Z",
+  "updated": "2026-12-21T06:16:48Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -2461,23 +2461,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T03:22:00Z",
-      "urls": [
-        {
-          "sign": "a02af537e339c5f5c50bbb7e913b9a859313ccde30b01f1cba37e27cbee177c2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Turkistarhausaloite tyssäsi valiokuntaan ja herätti keskustelua kansalaisaloitteiden toimivuudesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-18T05:30:00+02:00",
@@ -7558,21 +7541,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-19T14:02:42Z",
-      "urls": [
-        {
-          "sign": "25fb8888320f64eb6f6af2e396fb651671e1c860e1d2ed00d52963cbe2ba9a7b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "LVV asetti kauneusklinikka Cityklinikan toimintakieltoon – potilas kertoo HS:lle kovasta kivusta rintaimplanttileikkauksessa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T14:10:32Z",
@@ -14581,6 +14549,36 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
+    },
+    {
+      "updated": "2026-12-21T06:16:48Z",
+      "urls": [
+        {
+          "sign": "3126b5ec03e575cafa14bca4276a4da2f93b6906fa3d270e0c07fd2a423b385e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tomi Björck kertoo perheensä joulumatkasta Lapissa ja kansainvälisestä arjestaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T06:14:53Z",
+      "urls": [
+        {
+          "sign": "1ae2b08dafc51bd362bc241a41137abbcc7f26f58615b5c922fc11618b95a1a6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Faith No Moren laulaja Mike Patton muistelee Antti Niemeä, kertoo viimeisestä tapaamisestaan Suomessa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
