@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T16:15:00+02:00",
+  "updated": "2026-12-21T14:29:52Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -7187,21 +7187,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-20T04:00:15Z",
-      "urls": [
-        {
-          "sign": "04d16e8802d824058676626277a700f3752ca52a1c857ff9d876bcc56f49f328",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Brittitoimittaja Stacey Dooleyn dokumentti kertoo myymälävarkausepidemiasta ja nuorten varkaiden motiiveista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T03:58:00Z",
@@ -14627,6 +14612,55 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T14:21:01Z",
+      "urls": [
+        {
+          "sign": "4d85fddc086c64512afaeea83f7fe42bf145cd271c627f0d5fa771fc682baedb",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jääkiekkomaalivahti Antti Niemi on kuollut 43-vuotiaana",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T14:29:52Z",
+      "urls": [
+        {
+          "sign": "c96d5b768dd5ff95a7ca4e1fd905e5f4c4cf999b0ce499642eab2ec91a9ba16a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pekka Matilainen nimitetään Äänekosken Kehitys Oy:n projektipäälliköksi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-21T14:28:15Z",
+      "urls": [
+        {
+          "sign": "233e3f6f51c911be555cb8fa9d3d8197469d935994be3f433b62010068fe5330",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Meteorologists Forecast Snow Across North and Central Finland, Rain in South on Christmas Eve",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle news"
     }
   ]
 }
