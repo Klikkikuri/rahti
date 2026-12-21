@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T04:28:47Z",
+  "updated": "2026-12-21T04:37:38Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -2239,24 +2239,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T20:37:17Z",
-      "urls": [
-        {
-          "sign": "17840f0e58ae82a19aa408b0e76411655cc2274b53fc8da3d58ac94694d3d80c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SM-liigan kurinpitodelegaatio päättää: Lukon puolustaja Anton Olssonille ei pelikieltoa mailakontaktista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-17T20:38:12Z",
@@ -7452,21 +7434,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T12:29:16Z",
-      "urls": [
-        {
-          "sign": "f53711b18e8a41d639072658cf073714dcc91c3333dc4ac3c1442636bf28f7be",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Netflixin uutuussarja Raising the Cannons esittelee Nick Cannonin polyamorisen suhdekuvion – osa naisista ei haluaisi olla suhteessa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-19T09:15:45Z",
       "urls": [
         {
@@ -7480,21 +7447,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-19T12:29:33Z",
-      "urls": [
-        {
-          "sign": "1e3c81aa700561d862331eca264ab2caf8436ecd2422176a30bcaedbfd056779",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Bosnia-Hertsegovinan alppihiihtäjä Arijana Boras menehtyi sairauteen Italian Bormiossa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-19T12:17:19Z",
@@ -14566,6 +14518,55 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T04:28:00Z",
+      "urls": [
+        {
+          "sign": "3835d3864e50406744bfd88679744e8133069cdc7ff2cdca03c21db452141ebd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Rikostoimittaja Heidi Holmavuo tutkii podcastissaan Kautokeinon historiallisia hyväksikäyttötapauksia ja vaikenemiskulttuuria",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T04:31:27Z",
+      "urls": [
+        {
+          "sign": "a4911e9fc06be1c7c3b254ca2e27f3b20b0af0b53eea93921fd91a908ce0ec9a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Talvipäivänseisaus osuu tänään kello 22.50 – pohjoisen pallonpuoliskon päivät alkavat pidentyä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T04:37:38Z",
+      "urls": [
+        {
+          "sign": "1a2056d1427977e33bfb57b16389f85201d17c2350e79261421d47be3e0ebae2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehden kysely: 53 prosenttia vastustaa uutta jääkiekon huippuliigaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
