@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T18:26:37Z",
+  "updated": "2026-12-21T20:42:00+02:00",
   "entries": [
     {
-      "updated": "2026-12-21T14:44:47Z",
+      "updated": "2026-12-21T18:37:14Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -1824,21 +1824,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T11:53:00+02:00",
-      "urls": [
-        {
-          "sign": "28baffd1c89f47675aebeb7fa34ca9f15e1b788c507ce9f4159ffbfc55113cbd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Nesteen nimitystoimikunta ehdottaa Tommi Uiton ja Nigel Dunnin hallitukseen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-18T21:00:00+02:00",
       "urls": [
         {
@@ -2166,21 +2151,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-18T13:04:42Z",
-      "urls": [
-        {
-          "sign": "99300e3cd7f1897a6c0f3d9481912db39c6577587c0a323b5b5bbdeefc6cb659",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuopion käräjäoikeus tuomitsi humalassa ajaneen miehen vuoden ja viiden kuukauden vankeuteen sähköpotkulautailijan yliajosta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-18T13:21:27Z",
@@ -2901,23 +2871,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T17:24:43Z",
-      "urls": [
-        {
-          "sign": "44d64c54673e40251ea79117f6fe4d0b2ad61392f77dd9feaa4f1f10dc56854c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HPK:n haastot hylkäsivät Patrik Siikasen kaksi maalia SaiPa–HPK-ottelussa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-18T17:27:21Z",
@@ -12936,7 +12889,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T20:12:00+02:00",
+      "updated": "2026-12-21T20:40:00+02:00",
       "urls": [
         {
           "sign": "4d57fd10846d1f7dd73484437f73b03803e38daf489c8c93c076837d55819f99",
@@ -12945,7 +12898,7 @@
           ]
         }
       ],
-      "title": "Espoon kaupunginhallitus päätti: kuukausipysäköinti maksaa tammikuusta alkaen 45 euroa yhdellä alueella ja 70 euroa kahdella",
+      "title": "Espoon kaupunginhallitus päätti kokeilusta, jossa kuukausipysäköinti maksaa tammikuusta alkaen 45 euroa kuussa yhdellä alueella",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -13699,7 +13652,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T18:26:37Z",
+      "updated": "2026-12-21T18:35:05Z",
       "urls": [
         {
           "sign": "460322368831ffdd967a60e9618ff921bda3b7205b8bdc92faa8929d9a8447eb",
@@ -14229,7 +14182,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T17:07:36Z",
+      "updated": "2026-12-21T18:36:11Z",
       "urls": [
         {
           "sign": "ae0b45fc7e9d07ffaf089a32405bf75d3800ba2f57c56566e055ff640ea57c98",
@@ -14238,7 +14191,7 @@
           ]
         }
       ],
-      "title": "Eduard Hallbergin lasku Alta Badian pujottelun maailmancupissa sujui vaisusti",
+      "title": "Eduard Hallberg laski heikosti Alta Badian pujottelun maailmancupin ensimmäisellä kierroksella",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14694,6 +14647,53 @@
       ],
       "title": "Tapparan puolustaja Iivari Räsänen tuomittiin ulosajoon vaarallisesta kampituksesta Vaasan SM-liigaottelussa",
       "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T18:34:01Z",
+      "urls": [
+        {
+          "sign": "a10ab8bc0145de504b0eec884003d26eec8afe46bd708f9f274685b168ae7587",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yle A-studio haastattelee SM-liigan jakoon liittyvän Kiekko-Espoon omistajan ja liigan puheenjohtajan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T20:42:00+02:00",
+      "urls": [
+        {
+          "sign": "d99e0e4d07c03e4f2cc623a7121ac6c99cefbf0850fc2d06c0e006f5415b0e98",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "John McEntee nousi republikaanien mustaksi hevoseksi 2028 vaaleissa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-21T18:33:32Z",
+      "urls": [
+        {
+          "sign": "f6e566ef61037148464df9917ad1c118fd412013392f60c1d2f245ac1564158f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kärpät voitti TPS:n 3–1: Maxime Fortier teki kaksi maalia",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
