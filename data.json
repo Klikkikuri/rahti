@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T11:45:00+02:00",
+  "updated": "2026-12-21T09:58:06Z",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -1749,21 +1749,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-17T18:00:00Z",
-      "urls": [
-        {
-          "sign": "2cccb556f6ebe13bbd7935b287353c7891d44d7e806d68a2f1e53b2910725181",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vantaan kaupunginvaltuusto rahoittaa öisen järjestyksenvalvonnan kokeilun Länsi-Vantaan asemilla",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-18T09:08:00+02:00",
       "urls": [
         {
@@ -1779,21 +1764,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-17T18:03:28Z",
-      "urls": [
-        {
-          "sign": "5ddc479bafc333f7c953f25aff8c30779784182e4aa454f680b81328ffc0607d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Avengers: Doomsdayn ohjaaja puolustaa elokuvaa kriittisten arvostelujen jälkeen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-17T18:31:46Z",
@@ -2563,23 +2533,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-18T08:51:00Z",
-      "urls": [
-        {
-          "sign": "1262674330945f05ce01dcf683ce428391ff22cf62a0ae361351a8e527b6f393",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ruokavaikuttaja Tiina Savolainen esittelee kevyen persimonijälkiruoan reseptin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-18T10:45:00+02:00",
       "urls": [
         {
@@ -2595,21 +2548,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T08:47:29Z",
-      "urls": [
-        {
-          "sign": "19915df79c45d97f5a87d4ae31d0019d4379b4d15adde06bdcaefbef1d827673",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Big Brother Suomi palaa joulukuussa uudella studiotuotannolla – MTV Uutiset esitteli studion",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-18T08:59:24Z",
@@ -2690,23 +2628,6 @@
       "title": "Näin valmistat Bakerikan mässykaakaon: ohje kuumaan suklaajuomaan",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-18T09:04:44Z",
-      "urls": [
-        {
-          "sign": "108afee01012c6f80e44acb02ae4c598a713372280f95400f8a4decaefc4eb3e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Israelin poliisi hajotti mielenosoituksia uutta hallitusta vastaan Jerusalemissa ja Tel Avivissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14161,7 +14082,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T09:31:20Z",
+      "updated": "2026-12-21T09:53:44Z",
       "urls": [
         {
           "sign": "fddef56ebc41d38d20e9468efa09e6f49a8bee2426c036a68a83fa9e9568bc4a",
@@ -14170,10 +14091,11 @@
           ]
         }
       ],
-      "title": "Kuusi SM-liigan seuraa perustaa uuden kiekkoliigan – Lätkäpodissa keskustelua sarjan muutoksesta",
+      "title": "Kuusi SM-liigan seuraa perustaa uuden kiekkoliigan – Lätkäpodissa keskusteltiin kriisistä ja faneiden pettymyksistä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     },
@@ -14592,6 +14514,87 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-21T09:58:06Z",
+      "urls": [
+        {
+          "sign": "195d60edfc08879e43f7068e6aa8bf2aa8a9c96657df0a916a6fa0a16545fd88",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Umicore irtisanoo 41, lomauttaa 13 työntekijää Kokkolassa taloudellisista ja tuotannollisista syistä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T09:45:00Z",
+      "urls": [
+        {
+          "sign": "9ba62b7961f7cb15e77a218f51dc95b3088f3f379d94cd6024b7bf2ca95f89dd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Big Brotherin tuottaja Ville Panhelainen kertoo asukkaiden alkoholijuomista ja uudenvuoden juhlallisuuksista",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T09:12:14Z",
+      "urls": [
+        {
+          "sign": "a05d7e3fd44abf12779a9b436ec71c84b640866eceeaf9cd98c37e71da8d64f1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hyvinkään raideliikenneonnettomuus viivästyttää junia",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T09:45:53Z",
+      "urls": [
+        {
+          "sign": "4c10e99328eb152ee1a062adc6309d7e0619a2f73ce96b13a0a84a2afbbf647e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Liukastumisten ehkäisyyn joululahjaksi: asiantuntija suosittelee hiekoitushiekkaa ja turvavarusteita",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T09:42:54Z",
+      "urls": [
+        {
+          "sign": "6462d5c4fb247486d6733222a6b1969f7b21ecc82611750a66d9a98181b9a7d5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pelicansin omistaja Pasi Nurminen kommentoi kuuden SM-liigaseuran irtautumissuunnitelmia maltillisesti",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
