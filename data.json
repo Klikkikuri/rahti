@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T09:27:07Z",
+  "updated": "2026-12-21T11:45:00+02:00",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -1764,21 +1764,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-17T17:50:56Z",
-      "urls": [
-        {
-          "sign": "62a9e87f4fc48c23f4e3083c77a86d984d4c34afb4ee4b492f0cbf2c57be78c7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain edustajainhuone hyväksyi kiinalaisautojen kiellon vuoteen 2042 asti, lähetti sen Trumpille",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-18T09:08:00+02:00",
       "urls": [
         {
@@ -2026,55 +2011,6 @@
       "title": "Lukijan mielipide: Talousjohtaja Kärkkäinen: Tekoälyaikana työ on järjestettävä uudelleen",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "714027aa839cc666efddc5bd8bc53c77d0c23d2ca265fc5c3334667b9aeb9635",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lasse Virén valittiin vuoden 1976 parhaaksi suomalaisurheilijaksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "f1be234d073d6a44ec038e0c113ef3d27ca8c2019ef231e81e200ca8ec9a5cfa",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "042143a44621edd84882edc23ab4a1ed4db9916efbe3b16abb6619153fd5146b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Aalto-yliopiston tutkija Ari Kankkunen kuoli 68-vuotiaana",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -14225,7 +14161,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T09:16:13Z",
+      "updated": "2026-12-21T09:31:20Z",
       "urls": [
         {
           "sign": "fddef56ebc41d38d20e9468efa09e6f49a8bee2426c036a68a83fa9e9568bc4a",
@@ -14234,11 +14170,10 @@
           ]
         }
       ],
-      "title": "Lätkäpodin suorassa lähetyksessä: kuusi SM-liigan seuraa perustaa uuden sarjan",
+      "title": "Kuusi SM-liigan seuraa perustaa uuden kiekkoliigan – Lätkäpodissa keskustelua sarjan muutoksesta",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
+        "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
     },
@@ -14593,6 +14528,70 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T11:35:00+02:00",
+      "urls": [
+        {
+          "sign": "c6bef31141b4c415161e38a4243509ee3ee49c607f9e5df19d70a931806feb25",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi varoittaa Espoon kauppakeskuksissa kohdanneista lompakkovarkauksista",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-21T11:41:00+02:00",
+      "urls": [
+        {
+          "sign": "2e1dafe859695a2cee33302d8ff6824e6c11c136ecececc9c482df83eab6e007",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Turun satamassa tarkastuksesta paennut mies osui tullimieheen ja on pidätetty murhan yrityksestä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-21T09:41:28Z",
+      "urls": [
+        {
+          "sign": "acf1f97222ea3fd0b9d32616e45e1a7352464d9fe8d714059790c12ca0304897",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kemijärven Suomutunturissa puhjennut vatsatautiepidemia on tartuttanut noin sadan turistin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T11:45:00+02:00",
+      "urls": [
+        {
+          "sign": "9cee1079c138e10cda6bdaf7d1953dc17e8eaf8b1fafcb10e22682e5699223dc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lauri Rantala: Joulun vietot eivät ole kristittyjen yksinoikeus, vaan sen juuret ulottuvat kristinuskoa vanhemmaksi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
