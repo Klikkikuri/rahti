@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-21T10:41:06Z",
+  "updated": "2026-12-21T13:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-21T03:00:41Z",
@@ -1766,21 +1766,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-17T20:38:12Z",
-      "urls": [
-        {
-          "sign": "948d2d7da2ebbf1ffe15d40e3d6d33d7bd8fd683fd7480ab73a127db81330a26",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump: Rubion ja Vancen yhteisellä ehdokaskaksikolla olisi vahvat mahdollisuudet vuoden 2028 vaaleissa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-17T22:54:17Z",
       "urls": [
         {
@@ -1825,21 +1810,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "e68fdbd561a67fc5a9a6f71689fd473f67f053d29ba3181f0c219eb039ce73dd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lasten tiedekysymykset: Asiantuntijat vastaavat kysymyksiin maapallon vinoudesta, ajanmittauksesta ja lämpötilan rajoista",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -2580,23 +2550,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T09:19:18Z",
-      "urls": [
-        {
-          "sign": "5d3f5cb40a8df349d061ee3b6cd458546504720a9d0ae355003c5db4bcfdf2a0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV selvitti: Kansanedustaja Timo Vornanen voi saada sopeutumisrahan, jos menettää eduskuntapaikkansa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-18T09:26:41Z",
@@ -13834,7 +13787,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-21T08:23:08Z",
+      "updated": "2026-12-21T10:56:29Z",
       "urls": [
         {
           "sign": "855aa8058a4f0a5fbb02d8a1cbd7ab4f5e24ede1c8db2a21a5d63302af34ab33",
@@ -13843,7 +13796,7 @@
           ]
         }
       ],
-      "title": "Fintraffic ennustaa joululiikenteen ruuhkahuipun aatonaattona, pääkaupunkiseudun ja Nelostien väylille",
+      "title": "Fintraffic ennustaa joululiikenteen ruuhkahuipun aatonaattona",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14611,6 +14564,53 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-21T10:46:23Z",
+      "urls": [
+        {
+          "sign": "8f90da74f57b3742fed40ea6ff112611fd03a02977a43859c87bbe722768fc0a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Paavi Leo XIV kehottaa katolista kirkkoa tekemään enemmän hyväksikäytön uhrien toipumisen eteen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-21T10:55:41Z",
+      "urls": [
+        {
+          "sign": "7f8ac485e9f5410f5aecd3ef1ee49ca21fd4c877f556779d96ad8d364db18348",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin yliopiston aivotutkija Minna Huotilainen selittää, miksi joululaulut herättävät voimakkaita tunteita",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-21T13:00:00+02:00",
+      "urls": [
+        {
+          "sign": "1e9047d955bdce9f2c3512ffc7b562027bf7d99f5a68561b2b6902a619cd64ec",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Joulupuu-keräyksen vapaaehtoiset lajittelevat tuhansia lahjoja Helsingin Forumin tonttupajassa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
