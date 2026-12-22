@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T06:43:48Z",
+  "updated": "2026-12-22T06:58:16Z",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -2960,23 +2960,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-19T05:33:44Z",
-      "urls": [
-        {
-          "sign": "728269a88e514ad4212dcb4052727eac57bcf1bccdca720e54f84ae9241575a7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV:n kirjeenvaihtaja: Yhdysvaltain hallinto laatii suunnitelmia sotilasoperaatiosta Kuubaa vastaan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-19T05:41:48Z",
@@ -7060,21 +7043,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-20T16:15:20Z",
-      "urls": [
-        {
-          "sign": "11c46cde5466281faf56ad6e415eabd8dfdbfbd4a6b47ba077ff2f2ccea7249c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ahvenanmaan käräjäoikeudessa alkoi oikeudenkäynti, jossa 29-vuotiasta miestä syytetään 19-vuotiaan huumekuolemasta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-20T18:00:00+02:00",
       "urls": [
         {
@@ -7090,21 +7058,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T16:05:52Z",
-      "urls": [
-        {
-          "sign": "c86b1b14ffe7a418d25cf3b63c1f88efce408544889c1566cdb0937cb1cdf77b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuusi SM-liigan seuraa aikoo perustaa oman sarjan ja hylätä vuoden 2027 sarjarakenne",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T16:08:00Z",
@@ -13957,7 +13910,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T06:43:48Z",
+      "updated": "2026-12-22T06:58:16Z",
       "urls": [
         {
           "sign": "ec8ce0c392b2b2c0565127bc6283d6dc953193daae3f3ec38ea214899229ca65",
@@ -13966,7 +13919,7 @@
           ]
         }
       ],
-      "title": "Makwan Amirkhanin käräjät päättyvät tiistaina – Sara Chafak ja Olli Salonen todistajina, tekstiseuranta käynnissä",
+      "title": "Makwan Amirkhanin oikeudenkäynti päättyy tiistaina – Mira Luodin tukijat käräjillä, tekstiseuranta käynnissä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14736,6 +14689,54 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T06:47:30Z",
+      "urls": [
+        {
+          "sign": "df6df995fa2a8d3f5cf71ed3660c3a2ee1f1dd23cccb09dfef9197da431dc47d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Onnettomuustietoinstituutin raportti: Vuoden 2025 liikennekuolemat nousivat 170:een, turvavyö olisi pelastanut noin kaksikymmentä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T06:48:20Z",
+      "urls": [
+        {
+          "sign": "7ca8ffa2a59b57ddf09eb6d24715acb55c87b6186275a44927ab4bed83994999",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "31-vuotias nainen putosi laivasta Iso-Beltin salmeen – etsinnät ovat käynnissä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T06:48:33Z",
+      "urls": [
+        {
+          "sign": "50c19376b544a04a78b06bf79d33e801db55bf45831778ceceb63e0ab626f6e3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "TPS:n omistaja Ilkka Paananen puolustaa kuuden seuran jääkiekkouudistusehdotusta ja kiistää salajuonittelusyytökset",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
