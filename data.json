@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T20:00:02Z",
+  "updated": "2026-12-22T20:10:32Z",
   "entries": [
     {
       "updated": "2026-12-22T16:18:33Z",
@@ -2510,21 +2510,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T21:06:30Z",
-      "urls": [
-        {
-          "sign": "df8e4b23491c16973f4919b5dade714536efba059c7d47222c41e4a53452cc07",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Olli Jokisen Biel-Bienne hävisi Klotenille 3–6 ja jatkaa tappioputkessaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-19T22:21:22Z",
@@ -6619,23 +6604,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T12:24:36Z",
-      "urls": [
-        {
-          "sign": "a74b6ac27ff2b991f303539e2bae9154993344abcb4aea413c66e8305f5ab77e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Republikaanit epäilevät J. D. Vancen 2028 presidenttiehdokkuutta konferenssin buuauksen jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T12:26:06Z",
@@ -14700,7 +14668,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T19:58:53Z",
+      "updated": "2026-12-22T20:06:56Z",
       "urls": [
         {
           "sign": "0a39866d317735d6afdd3bf4a4cafebed7efbe4fe800cecf4f73a156e91a1e22",
@@ -14709,7 +14677,7 @@
           ]
         }
       ],
-      "title": "Sveitsin NLA-jääkiekko: Olli Jokisen Biel-Bienne johtaa Davosta avauserän jälkeen",
+      "title": "Sveitsin NLA-jääkiekko: Olli Jokisen Biel-Bienne käänsi johdon Davosta, Lauri Marjamäen Zug johtaa Berniä",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14808,6 +14776,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T20:01:40Z",
+      "urls": [
+        {
+          "sign": "68c83db52ad90524a062e7171f8959f497581352a4cb52d728056e88ba84882e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Meteorologi Anna Latvala varoittaa vaihtelevista joululiikenteen sääolosuhteista ja tihkusateesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T20:10:32Z",
+      "urls": [
+        {
+          "sign": "9a717c19532201b20a60c91cdac5b19edcd5fdba7db0f3cd8b49a62a963d6a2c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SpaceX onnistui palauttamaan Starshipin ja Super Heavy -kantoraketin samalla lennolla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
