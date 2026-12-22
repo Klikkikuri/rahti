@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T05:37:00Z",
+  "updated": "2026-12-22T05:59:49Z",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -1927,21 +1927,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T14:16:07Z",
-      "urls": [
-        {
-          "sign": "ccad381401376707c23b9c3c1745d21343ece0947dd1f91d9847b7919671ef8d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Keski-Suomen käräjäoikeus vangitsi miehen – Jyväskylän Kuokkalasta löytyi itse rakennettu huumausainelaboratorio",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-18T14:38:03Z",
@@ -7148,21 +7133,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-20T15:14:54Z",
-      "urls": [
-        {
-          "sign": "2c6d13d56dfff4c65631c3b6e009ab3379244916cd876bbb78e04563daea89ac",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Entinen NHL-maalivahti Antti Niemi kuoli tapaturmaan – jääkiekkopiirit muistivat häntä hiljaisella hetkellä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T15:06:18Z",
@@ -14312,7 +14282,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T04:01:15Z",
+      "updated": "2026-12-22T05:55:24Z",
       "urls": [
         {
           "sign": "ec8ce0c392b2b2c0565127bc6283d6dc953193daae3f3ec38ea214899229ca65",
@@ -14321,9 +14291,11 @@
           ]
         }
       ],
-      "title": "Makwan Amirkhanin oikeudenkäynti jatkuu tiistaina uusien todistajien kuulemisella – Iltalehti seuraa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
+      "title": "Makwan Amirkhanin oikeudenkäynti päättyy tiistaina – käräjäoikeus kuulee Sara Chafakin ja Olli Salosen todistajina",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14709,6 +14681,40 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T05:49:10Z",
+      "urls": [
+        {
+          "sign": "4a757e55bb8ab8050d2964c8f1dae1f0fb185eb2ffe4c1a59c3aaf998b42728b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Uusi Harry Potter -sarja HBO Maxilla herättää keskustelua Rowlingin roolista, budjetista, visuaalisuudesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T05:59:49Z",
+      "urls": [
+        {
+          "sign": "7db0736e7ef0596920995dc6c383358b62320875f375e91cf5438744610897b5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Big Brother Suomi palaa 27. joulukuuta, tuottaja kertoo värikkäästä talosta ja ennennäkemättömästä tilasta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
