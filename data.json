@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T11:45:00+02:00",
+  "updated": "2026-12-22T09:56:55Z",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -2854,23 +2854,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T10:03:00Z",
-      "urls": [
-        {
-          "sign": "5272e49a8fffc106bb9c8c9f87573eefdd0c998df9aaaa999bbb77b5922ffe22",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Shirly Karvinen kertoo joulukoristelun kiihtyneen muuttoaan seuraten ja juhlii joulua Thaimaassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-19T10:04:27Z",
@@ -12869,7 +12852,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T09:32:50Z",
+      "updated": "2026-12-22T09:56:55Z",
       "urls": [
         {
           "sign": "ec8ce0c392b2b2c0565127bc6283d6dc953193daae3f3ec38ea214899229ca65",
@@ -12968,7 +12951,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T09:40:52Z",
+      "updated": "2026-12-22T09:51:03Z",
       "urls": [
         {
           "sign": "afd45db8ad4cd2a8d4492eac1980371e67c5ac776419d1bec5934b4a665dfbb5",
@@ -12977,7 +12960,7 @@
           ]
         }
       ],
-      "title": "Sara Chafak todistaa Makwan Amirkhanin oikeudenkäynnissä: ei kokenut häntä uhkaavaksi",
+      "title": "Sara Chafak todistaa Makwan Amirkhanin oikeudenkäynnissä: en kokenut häntä uhkaavaksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
@@ -13620,7 +13603,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T09:30:00+02:00",
+      "updated": "2026-12-22T11:46:00+02:00",
       "urls": [
         {
           "sign": "079fc19a77da7f7c306874b4c6155a7befabfa808555eb71bbdefef971b8ef0f",
@@ -13629,7 +13612,7 @@
           ]
         }
       ],
-      "title": "Makwan Amirkhanin oikeudenkäynti jatkuu Espoossa – Mira Luoti saapui oikeuteen, Sara Chafak todistaa",
+      "title": "Sara Chafak todistaa Amirkhanin oikeudenkäynnissä: \"Amirkhani oli oma itsensä, ei pelottava\"",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14623,7 +14606,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T11:29:00+02:00",
+      "updated": "2026-12-22T11:49:00+02:00",
       "urls": [
         {
           "sign": "3bc7e27fe5219ccdd4d9745da2afbfbec8efb96f5106d5a84bd773db26e1d07a",
@@ -14632,15 +14615,15 @@
           ]
         }
       ],
-      "title": "Tekoälyavusteinen tietomurto paljasti Fimlabin lomakepalvelusta noin 500 asiakkaan henkilötiedot",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Tuntematon taho hyökkäsi Fimlabin lomakepalveluun tekoälyavusteisesti ja laski noin 500 asiakkaan henkilötiedot",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T11:44:00+02:00",
+      "updated": "2026-12-22T11:56:00+02:00",
       "urls": [
         {
           "sign": "98acecb0f857caa8fbea1867531dfffdd12f03afc38bdeccc1ff7aaf5d7b1473",
@@ -14649,8 +14632,8 @@
           ]
         }
       ],
-      "title": "Zelenskyi: Ukraina iski ensimmäistä kertaa omalla ballistisella FP-7-ohjuksellaan Venäjän sotilaskohdetta vastaan",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Zelenskyi: Ukraina iski ensimmäistä kertaa omalla ballistisella FP-7-ohjuksellaan Hersonin alueen venäläistukikohtaa vastaan",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14760,6 +14743,23 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T09:45:22Z",
+      "urls": [
+        {
+          "sign": "c44d7ca0616502ba7b9b831c1fe0b536489d503e0e38bdacf31ae493c46ffba6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Fimlabin lomakepalveluun kohdistui tietomurto, laboratoriotulokset turvassa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
