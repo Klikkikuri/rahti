@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T21:07:43Z",
+  "updated": "2026-12-22T21:29:16Z",
   "entries": [
     {
       "updated": "2026-12-22T16:18:33Z",
@@ -1931,21 +1931,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T14:31:18Z",
-      "urls": [
-        {
-          "sign": "202236f328e5e748105b393fb8180ca9d00e3277b6cd9d3c8dfc3572e366df99",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Eduskunta myöntää rahoitusta ampumaratojen rakentamiseen – Ilmajoki saa 300 000 euroa uuteen rataan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T16:45:00+02:00",
@@ -6604,21 +6589,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T12:56:08Z",
-      "urls": [
-        {
-          "sign": "a1abe99d392dd768273a61084bd6b0966c9c21eb7f3d7b0d637f77e2eaa65633",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Stubb kiistää väitteet Viron poliitikkojen hillitsemisestä",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T14:34:00+02:00",
@@ -14544,7 +14514,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T21:07:43Z",
+      "updated": "2026-12-22T21:28:31Z",
       "urls": [
         {
           "sign": "0a39866d317735d6afdd3bf4a4cafebed7efbe4fe800cecf4f73a156e91a1e22",
@@ -14553,7 +14523,7 @@
           ]
         }
       ],
-      "title": "Sveitsin NLA-jääkiekon live-tulokset: Jokisen Biel hävisi Davosille, Marjamäen Zug nousi kakkoseksi",
+      "title": "Sveitsin NLA-jääkiekkoa: Jokisen Biel hävisi Davosille, Marjamäen Zug nousi kakkoseksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14808,6 +14778,38 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T21:18:51Z",
+      "urls": [
+        {
+          "sign": "87187712d7f5ebece7bc18dd987ba81b97322a6e1b0401376a265706f0755780",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Valkoinen talo nimittää Jarrod Agenin viestintäjohtajakseen",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T21:29:16Z",
+      "urls": [
+        {
+          "sign": "3971b02816481174a9f567f63309f0a68cde0a62756f6a94a74cef22791a4d46",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain senaatti kielsi senaattorien ja avustajien väliset seksisuhteet",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
