@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T14:27:57Z",
+  "updated": "2026-12-22T16:45:00+02:00",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -1818,21 +1818,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "3120df40ae6cc83dbc9ca51713488d2a73251554722c8b822e943cf8b72936dc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin Sanomat 50 vuotta sitten 19.12.1976: Joulumyynti säilyi ennallaan, poliittiset vankit vapautuivat ja Lapuan räjähdyksen syy selvisi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T15:29:00+02:00",
       "urls": [
         {
@@ -1848,21 +1833,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T03:30:35Z",
-      "urls": [
-        {
-          "sign": "730206dab5d169338ebcba783683f01079d1fe1ae556671ff97a7014c1605d34",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Google suunnittelee suurta datakeskusta Vaalaan – Business Finlandin Jouni Salonen esitteli Googlen edustajat kunnalle aluksi nimettöminä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T04:00:15Z",
@@ -1912,36 +1882,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T04:30:35Z",
-      "urls": [
-        {
-          "sign": "2e4b3ae69cbab21d34bf72999d71cc925c423116d9e4ad9c37cd0ae8488484e2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "VR lisää Lapin yöjunavuoroja ulkomaalaisten matkailijoiden ennätysmäärän vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-19T05:00:38Z",
-      "urls": [
-        {
-          "sign": "13415b94a281390616aff8da062551408264d73515ccac0b8e343e6c3dba3497",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ulla Järvi: Valtiovarainministeriön ehdotus nostaa eläkeikä 70 vuoteen sivuuttaa ikääntymisen terveysriskit ja työkyvyn heikkenemisen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T07:13:00+02:00",
@@ -2882,23 +2822,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T16:48:19Z",
-      "urls": [
-        {
-          "sign": "3c9a0f62f0990fc8e3a25ac645fa898274a95eb26d7982d2cda0e0b7b4b62109",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lääkäri varoittaa: Toistuva huono uni, päiväväsymys ovat vakava viesti, johon tulee puuttua",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-19T17:00:28Z",
@@ -6378,23 +6301,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T05:30:58Z",
-      "urls": [
-        {
-          "sign": "aa6ba47d80d18ebbdd68bad0e5fa84490ed1ea6ce4a917b17b6e817a21b94f1b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vantaan kauppias kertoo joulun ruokaostosten trendeistä ja yömyynti kalatiskillä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T05:45:00Z",
@@ -14796,6 +14702,98 @@
         }
       ],
       "title": "Pääkirjoitus: Puolueiden vaalilupauksissa ongelmana epämääräisyys – joulun jälkeen suoraa puhetta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T14:41:02Z",
+      "urls": [
+        {
+          "sign": "17e747b7f55f81ef9dcab5144a8b856ee0e34205326deff3107d248c981319ed",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ranskan viranomaiset takavarikoivat ennätysmäärän kokaiinia, OFAST varoittaa huumemarkkinoiden kasvusta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T14:33:33Z",
+      "urls": [
+        {
+          "sign": "9f82fe4daf9510e44afd76c60cb9cbc088e8d5fd2c3420aba910ada97b722287",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin Tuomaan markkinat keräsi arviolta 700 000 kävijää ja rikkoi ennätyksen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T14:40:52Z",
+      "urls": [
+        {
+          "sign": "6b2fe927d0d4f8a2ba38b7e06eec2692e5f547095806b6bf13060769687ae82f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kirjakauppaliitto: Kirjakaupat kasvattivat myyntiään kolmannella vuosineljänneksellä, ketjut avasivat uusia myymälöitä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T14:42:31Z",
+      "urls": [
+        {
+          "sign": "264aeac3b95f9554efb64fe638fd95b2ea91f1e50ea3e7ab62745a5e42d9882b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kanta-Hämeen poliisi varoittaa väärennettyjen setelien kiertämisestä joulukauppojen aikana",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T16:45:00+02:00",
+      "urls": [
+        {
+          "sign": "189b197fbed8911bba1a4d31c980121fd42afe366740052ec8c244ac44e4bf7f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukijan mielipide: Varautumiskouluttaja kehottaa rakentamaan kotivaraa vähitellen joulun alla",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T14:32:28Z",
+      "urls": [
+        {
+          "sign": "d6579ad2391c638b80e3ec5f7ec3cacdb158bd81aed902e885084be3d4f91dd4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "LUT-yliopiston vararehtori tuomittiin 30 päivän ehdolliseen vankeuteen sisäpiirintiedon väärinkäytöstä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
