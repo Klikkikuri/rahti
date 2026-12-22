@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T05:00:15Z",
+  "updated": "2026-12-22T05:13:31Z",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -1929,36 +1929,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T13:44:06Z",
-      "urls": [
-        {
-          "sign": "9d95cf170d017c4e09945530ad807d9a04da3d6d01e9d214c9126fdb7114fef5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tommy ja Karoliina Karfit haluavat palata Suomeen vapaaehtoisesti ja pyytävät valtiota selvittämään paluun edellytykset",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T13:48:13Z",
-      "urls": [
-        {
-          "sign": "d3dcc901aba9f78d75e3bc3e8be7bfc31a74c36682f4fae8645df8402021290f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hätäkeskuslaitos ei voi palkata uusia päivystäjiä vakituisesti – 21 valmistujaa jää ilman välitöntä työpaikkaa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-18T14:16:07Z",
       "urls": [
         {
@@ -2002,21 +1972,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T16:34:00+02:00",
-      "urls": [
-        {
-          "sign": "7a73656d525f57cfe41b3c4f2e777a65017c3db670e7c1107a499b2bb2ed9a0c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Eduskuntapuolueet haluavat uudistaa hyvinvointialueiden rahoitusmallin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-18T16:46:00+02:00",
@@ -6999,53 +6954,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-20T13:50:42Z",
-      "urls": [
-        {
-          "sign": "94df8a6218495e4e07c120659ecbbb830c5cb9ab17acf6d09af55d7e14a827ba",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Prinssi Andrew menetti viimeisen arvonimensa – uusi Epstein-dokumentti tuo uusia väitteitä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-20T14:00:16Z",
-      "urls": [
-        {
-          "sign": "044ade9cd221aa77ffc505faa431b80b45e554642f8a8c76411127f0266a6a5c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump: Hallintonsa jätti raportin vaalivilpistä ja ulkomaisesta vaalivaikuttamisesta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-20T13:44:46Z",
-      "urls": [
-        {
-          "sign": "d624f2a5e88c15fea45990f46eae3dbdf6a676aa01202c7f2dd09d6df622c7ad",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Wille Rydmanin joulukorttivideo herättää kritiikkiä – Adlercreutz pitää vastakkainasettelua valitettavana",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T15:57:00+02:00",
@@ -14355,7 +14263,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T03:26:44Z",
+      "updated": "2026-12-22T05:13:31Z",
       "urls": [
         {
           "sign": "2458a78cced513ad87d2c4d8bb56cbfe2a36add1f8809dd25669b2c867830872",
@@ -14364,9 +14272,11 @@
           ]
         }
       ],
-      "title": "SpaceX laukaisi Starshipin ja sai kantoraketin takaisin laukaisualustalle",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
+      "title": "SpaceX laukaisi Starshipin, kantoraketti palasi onnistuneesti laukaisualustalle",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14704,6 +14614,103 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T05:00:55Z",
+      "urls": [
+        {
+          "sign": "dcb820b31220cb2d53899546c2498fd9e1cb48f61f775af8b2c891e73e3e9453",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T04:14:43Z",
+      "urls": [
+        {
+          "sign": "4e27dd742317468e132501fb15040dbcab70c1bbe5279fb9abd3683cf2450d2d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liiga-seuraa aikoo perustaa uuden jääkiekkosarjan syksyllä 2027",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T07:00:00+02:00",
+      "urls": [
+        {
+          "sign": "21c863aaa1f64e8be403d73950f7e2332283e277b34a4da956220d42c7ae3484",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T05:03:11Z",
+      "urls": [
+        {
+          "sign": "4f91bc8e01e77d043017dd48dcf1bd5fd51619186233a28203b0caeaf9a52f95",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T05:02:04Z",
+      "urls": [
+        {
+          "sign": "ece9416250ade1d3145de6692d66e4239a42394edc8d5477e78502122a5ba87b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Janni Hussi myi Mufendyn: Jenni Kynnös jatkajana",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T05:00:39Z",
+      "urls": [
+        {
+          "sign": "f0664f3188e7f1c76698bee95e2f1d8ee4786011459246b288d5b21b1a74be3a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Makwan Amirkhanin oikeudenkäynti päättyy tänään Espoon käräjäoikeudessa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
