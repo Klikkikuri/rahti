@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T00:01:40Z",
+  "updated": "2026-12-22T00:43:09Z",
   "entries": [
     {
-      "updated": "2026-12-21T18:37:14Z",
+      "updated": "2026-12-22T00:43:09Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -1961,21 +1961,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-18T13:23:25Z",
-      "urls": [
-        {
-          "sign": "ce69cb582e66761f1fa72259e79b38a4b63ac246e421eab1f2d992d596e8e9ef",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mikkeliläinen viljelijä järjestää myyntiä 30 tonnille ylisuuria kaaleja sään aiheuttaman ylikasvun vuoksi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-18T13:24:43Z",
@@ -14712,6 +14697,21 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T00:21:41Z",
+      "urls": [
+        {
+          "sign": "891ccd24564b4ae1ea42ef5e57021b8711d74ed52d0925e51900f1a3defc731b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HS:n kysely: Enemmistö arvioi pääministeri Orpon suoriutuneen tehtävistään huonosti",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
