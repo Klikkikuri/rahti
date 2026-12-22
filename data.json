@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T03:30:35Z",
+  "updated": "2026-12-22T04:00:25Z",
   "entries": [
     {
       "updated": "2026-12-22T00:43:09Z",
@@ -20,23 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-01T04:00:39Z",
-      "urls": [
-        {
-          "sign": "12bb954287a8ceff856ae449d5e9abddd4cc7d6c8c87117805ddf52c1c925339",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tammenlehvän Äänekosken perinnetoimikunta avaa Pro Patria -taulujen näyttelyn Hoikkasalissa 4. joulukuuta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-01T09:20:09Z",
@@ -7022,21 +7005,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-20T12:24:41Z",
-      "urls": [
-        {
-          "sign": "c17e096735f78d1f3c7b6499739e280349c38b02265657e08c2abdcc65f5714d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kiekko-Vantaa järjestää muistotilaisuuden edesmenneelle omistajalle Antti Niemiselle 30.12.",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T12:38:57Z",
@@ -14708,6 +14676,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T03:59:52Z",
+      "urls": [
+        {
+          "sign": "729c1bc42b6c49a06607239e8a9ff2f6138f86a29410991aa150ba8af598438c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liiga-seuraa ja niiden omistajat aikovat perustaa uuden huippuliigan ensi kaudeksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T04:00:25Z",
+      "urls": [
+        {
+          "sign": "06c341307d7d033ff783a43a17ee0f22bfeffce3a84156d1b7d384c11b7e251b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mikko Nurmi julkaisee Joulumantelin 22. luukun kappaleen \"December Rain\"",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Äks"
     }
   ]
 }
