@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T03:27:27Z",
+  "updated": "2026-12-22T03:30:35Z",
   "entries": [
     {
       "updated": "2026-12-22T00:43:09Z",
@@ -1809,23 +1809,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T16:11:00+02:00",
-      "urls": [
-        {
-          "sign": "bf32d7dcb54cbe684fe648cbb2d2c0ee17ed79c8b9388cae45735576487b2bf4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-18T11:24:48Z",
       "urls": [
         {
@@ -2003,21 +1986,6 @@
         }
       ],
       "title": "Tommy ja Karoliina Karfit haluavat palata Suomeen vapaaehtoisesti ja pyytävät valtiota selvittämään paluun edellytykset",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T13:36:27Z",
-      "urls": [
-        {
-          "sign": "f3427507c1d5a9225820b66b6001372a8242b634e84634fb05d019c70f2e9e74",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Parolan rakennustyömaalla Hattulassa työntekijä kuoli katolta putoamiseen – rakennustyön valvoja huomautti toistuvista turvallisuuspuutteista",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
@@ -2608,23 +2576,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-18T18:03:51Z",
-      "urls": [
-        {
-          "sign": "ab0c2d33db4ac7e35e64d90918424e2439432eda27c1233cc775f07bb68e35b6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jokerit voitti Jukureit 5–1 avaerässä SM-liigassa – ensimmäistä kertaa lähes 30 vuoteen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-18T20:00:00+02:00",
@@ -7007,23 +6958,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T12:22:41Z",
-      "urls": [
-        {
-          "sign": "d00c75b17a8812e2f6121ffeee4cefd9288c3d1805d80c6ed17b09bdc3b66ef6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi puuttui Sinimustan liikkeen vaaritapahtuman häirintään Itäkeskuksessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T11:58:27Z",
@@ -14714,6 +14648,66 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T05:29:00+02:00",
+      "urls": [
+        {
+          "sign": "7710a4322610e5bbe5640ffeef595cdba283f4576fc732b45effb582f5c47062",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Politico: Yhdysvallat asettaa ehdon Ukrainan turvatakuille – vaatii Euroopan ja Venäjän sopivan turvallisuusjärjestelyistä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T03:26:44Z",
+      "urls": [
+        {
+          "sign": "2458a78cced513ad87d2c4d8bb56cbfe2a36add1f8809dd25669b2c867830872",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SpaceX laukaisi Starshipin ja sai kantoraketin takaisin laukaisualustalle",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T03:30:35Z",
+      "urls": [
+        {
+          "sign": "f7c0b1ca429d2179112d78c75e15d1911b10f6b0e87f831f4f567f8431c1e564",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lääkärit aloittavat kolesterolilääkityksen nuorena ennaltaehkäisevästi, ja hoitosuositukset muuttuivat syksyllä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T03:30:34Z",
+      "urls": [
+        {
+          "sign": "25164c34be7db8d3c3255c72b1c946f13431c8c864f938dfadd15d089c456a77",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "NordPass julkaisee selvityksen: Zxcvbn1991 on suomalaisten yleisin salasana",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
