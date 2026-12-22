@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T11:58:32Z",
+  "updated": "2026-12-22T14:15:00+02:00",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -417,7 +417,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-21T12:09:56Z",
+      "updated": "2026-12-22T12:13:46Z",
       "urls": [
         {
           "sign": "9a4ba9210ad1e54f1fa063f90f06d7eb82abcd2fa4c7e864d24c6bfc79836479",
@@ -426,8 +426,8 @@
           ]
         }
       ],
-      "title": "Iltalehti julkaisee päivittäin graafin pörssisähkön varttihinnoista",
-      "clickbaitiness": "Very Clickbaity",
+      "title": "Iltalehden päivittäinen graafi näyttää pörssisähkön halvimmat vartit",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -1803,21 +1803,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T17:14:54Z",
-      "urls": [
-        {
-          "sign": "4f072e62c0b280bc622239a543f3199222eeb7a06c7fcb5fd744c5031a5021a2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Etelä-Suomessa iltapäivä alkaa pidentyä perjantaista, vaikka talvipäivänseisaus on vasta 21. joulukuuta",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-18T17:27:21Z",
       "urls": [
         {
@@ -2072,23 +2057,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "db6466e2dca084d12ee069f6615f6f393d9ade0bed4e288618a83a334f8c73df",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
     },
@@ -2967,24 +2935,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-19T14:37:00Z",
-      "urls": [
-        {
-          "sign": "eed34f065c3c85b632c9a429f1e8ac9320c8283b8211fd446df99f8ff31ac765",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-19T16:45:00+02:00",
       "urls": [
         {
@@ -2998,23 +2948,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T14:37:51Z",
-      "urls": [
-        {
-          "sign": "4d11afb3989a2c282fe24e88a3d55ede379714e430e23d362a176460085e7f7b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jesse Joensuu kritisoi erotuomaria, joka kysyi maalivahdilta joulutoiveita SM-liigaottelun aikana",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-19T14:47:27Z",
@@ -6544,23 +6477,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T03:01:16Z",
-      "urls": [
-        {
-          "sign": "3af5e6c60b0d15dde9230a38a2199d72dc646340289519762c4cd487451b8c26",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Musk myöntää Teslan HW3-sirun tiedonsiirtonopeuden jääneen luvatuista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-21T03:34:48Z",
       "urls": [
         {
@@ -6574,21 +6490,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T03:30:43Z",
-      "urls": [
-        {
-          "sign": "ca508a16229c93270907e5a3928839af15d12d17a8ed011513ce01ef8ef21240",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "*Peltsin toinen luonto* -ohjelman uusi jakso esitetään TV1:llä tänään: kuvaaja varoilee ohutta jäätä Päijänteellä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T03:30:35Z",
@@ -12202,7 +12103,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T11:43:15Z",
+      "updated": "2026-12-22T12:01:47Z",
       "urls": [
         {
           "sign": "ec8ce0c392b2b2c0565127bc6283d6dc953193daae3f3ec38ea214899229ca65",
@@ -12301,7 +12202,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T11:40:46Z",
+      "updated": "2026-12-22T12:03:25Z",
       "urls": [
         {
           "sign": "afd45db8ad4cd2a8d4492eac1980371e67c5ac776419d1bec5934b4a665dfbb5",
@@ -12310,7 +12211,7 @@
           ]
         }
       ],
-      "title": "Sara Chafak ja ohjaaja Olli Salonen todistavat Makwan Amirkhanin oikeudenkäynnissä",
+      "title": "Makwan Amirkhanin oikeudenkäynnissä käytiin loppulausunnot – puolustus kyseenalaistaa Luodin kertomuksen",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
@@ -12953,7 +12854,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T13:48:00+02:00",
+      "updated": "2026-12-22T14:15:00+02:00",
       "urls": [
         {
           "sign": "079fc19a77da7f7c306874b4c6155a7befabfa808555eb71bbdefef971b8ef0f",
@@ -12962,8 +12863,8 @@
           ]
         }
       ],
-      "title": "Sara Chafak todisti Makwan Amirkhanin oikeudenkäynnissä: Amirkhani oli oma itsensä, ei pelottava",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Amirkhanin oikeudenkäynti jatkuu: osapuolet esittivät loppulausuntonsa",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -13269,7 +13170,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T11:45:55Z",
+      "updated": "2026-12-22T12:02:52Z",
       "urls": [
         {
           "sign": "4489855cff488ba86df9b8786344aa56f68c923e63c96209c81e062ac8250c7a",
@@ -13278,8 +13179,8 @@
           ]
         }
       ],
-      "title": "Kela maksaa järjestelmähäiriön vuoksi viivästyneet tuet 2 500 työttömälle ennen joulua pikamaksatuksella",
-      "clickbaitiness": "Very Clickbaity",
+      "title": "Kela maksaa pikamaksatuksella häiriön vuoksi viivästyneet työttömyysetuudet ennen joulua",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14787,6 +14688,105 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T12:05:22Z",
+      "urls": [
+        {
+          "sign": "ff389fec77e07c25eb46300d3e0b2cf1f01d2faeac06f451f7a52391d501fb5b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T12:05:59Z",
+      "urls": [
+        {
+          "sign": "4d1827061cc789e8d90ff2da6bacf2ff648bde98196d471e1fbef59464151fe4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Saksan poliisi pidätti kaksi miestä epäiltynä sabotaasi-iskun valmistelusta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T12:05:43Z",
+      "urls": [
+        {
+          "sign": "a1b650aa79cf60a6fc919e2d74ec1508efb9646eefedc8d26b8a9bf5b08a9394",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vaasan Sportin kannattajat protestoivat SM-liigan uudistussuunnitelmaa heittämällä seteleitä Tapparan ottelussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T12:07:31Z",
+      "urls": [
+        {
+          "sign": "cce1e6d0b7dbb5cfbc1c7c911f938a46cfcb04bb20e526c8ef3514f03240f1d7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Japani julisti kyberhätätilan tekoälyhyökkäysten vuoksi – asiantuntija: suomen kieli ei enää suojaa hyökkäyksiltä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T14:00:00+02:00",
+      "urls": [
+        {
+          "sign": "3adfe8278856b02a5413dbf5ce247a19bbb02996ba0eac60739fafbd1268d4f2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T12:10:43Z",
+      "urls": [
+        {
+          "sign": "6744d4d1903bcbcf2d7585220d3c809f9aa9af0ab4d24a54b4af621b26646c6a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Espanjan joululotto arvottu – liki 3 miljardia euroa jaossa, päävoitto 400 000 euroa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
