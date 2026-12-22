@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T05:13:31Z",
+  "updated": "2026-12-22T05:29:57Z",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -1974,21 +1974,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-18T16:46:00+02:00",
-      "urls": [
-        {
-          "sign": "6995deb17cb5e9e0fc7d3187b59c51efd0bff01e702993f4e701346477df6732",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Serbian räjähdetehdas tuhoutui – Venäjän sabotaasia koskevat spekulaatiot herättivät serbialaisissa vastustusta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-18T14:48:11Z",
       "urls": [
         {
@@ -2563,23 +2548,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-18T13:54:13Z",
-      "urls": [
-        {
-          "sign": "8101eb8ffbe300bac8b000d82a7124cd0916decca9c84b20f5fe786f81e13f8a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi: Suden metsästys Lounais-Suomessa sujunut hyvin, yksi häirintäepäily tutkitaan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-18T21:02:00+02:00",
@@ -7078,23 +7046,6 @@
       ],
       "title": "Jääkiekkoilija Antti Niemi kuoli kotonaan Vantaalla sattuneessa tapaturmassa",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-20T14:34:51Z",
-      "urls": [
-        {
-          "sign": "3ca4ac061520da32fd8e7524f2c7c44ad370d33fde5621b27407ec0958b043f1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kymmenet mielenosoittajat vaativat Vaalimaan rajanylityspaikan avaamista",
-      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14711,6 +14662,51 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T05:29:57Z",
+      "urls": [
+        {
+          "sign": "a180c89e570036f955211b8dae53b5babe753e1c1a706fbfaf82651f5942aa6e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Toronto Maple Leafs penkitti William Nylanderin kiekonmenetyksen jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T05:29:29Z",
+      "urls": [
+        {
+          "sign": "fb48b86b205a2fe26fe3fa583d594ae914896238153c7e04c1406daafb600628",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Huutokauppa Helander myi viisi Tove Janssonin piirtämää Muumi-tulitikkuaskia Helsingissä, kappalehinta nousi yli tuhanteen euroon",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T07:21:00+02:00",
+      "urls": [
+        {
+          "sign": "7d64a2d2f5f4429028fb238562332c0ec1f467e01bbeb9696ca93766c84505cd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain kongressi hyväksyi lakipaketin, joka tiukentaa kehittyneiden tekoälysirujen vientiä Kiinaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
