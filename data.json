@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T18:25:30Z",
+  "updated": "2026-12-22T18:40:19Z",
   "entries": [
     {
       "updated": "2026-12-22T16:18:33Z",
@@ -718,7 +718,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-22T18:18:34Z",
+      "updated": "2026-12-22T18:33:18Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -728,7 +728,7 @@
         }
       ],
       "title": "Iltalehti seuraa Iranin sotaa ja Lähi-idän tilannetta",
-      "clickbaitiness": "Very Clickbaity",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -1852,23 +1852,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-19T12:00:00+02:00",
-      "urls": [
-        {
-          "sign": "679b0642c3939bbdc9074c75a200999a295a947eed4951e3f2f7bf00e07131f7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-19T13:05:00+02:00",
       "urls": [
         {
@@ -1912,21 +1895,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T12:17:19Z",
-      "urls": [
-        {
-          "sign": "2e28d2c9160b8fd932650b58021ecdfb0cdca832f516cc4a495b36a400fa8427",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "37-vuotias mies sai elinkautisen murhasta Sastamalassa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T20:56:00+02:00",
@@ -2572,21 +2540,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T19:29:11Z",
-      "urls": [
-        {
-          "sign": "c1854f9eaffc824ed918f66ed5ab0b8c20c3adbfce6f652b949de0206516d911",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sofia Mattila saavutti uransa parhaan maailmancup-sijoituksen Engelbergissä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-20T20:33:00+02:00",
@@ -6408,21 +6361,6 @@
       ],
       "title": "Viiniasiantuntijat suosittelevat Chablis-viiniä joulupöydän ainoaksi valinnaksi",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-21T10:20:45Z",
-      "urls": [
-        {
-          "sign": "490296d30973842ccd60e539b206013c0eaad4caafcaca40527e102f91d3e130",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Näyttelijä Lance Henriksen kuollut 86-vuotiaana",
-      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14805,6 +14743,68 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T18:40:19Z",
+      "urls": [
+        {
+          "sign": "cd29f452e9a5e5d5f98ba332880b789bd6725d797903854c810dbe91c6661beb",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jalkapalloilija Markus Arsalo muutti autotalliin tukemaan äitiään",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T18:36:04Z",
+      "urls": [
+        {
+          "sign": "5a3a189f821118156c9861655aad669abb93c5b811f539c1a6811d358380e77d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pirkanmaan hyvinvointialue poistaa kahvi-, tee- ja maitotarjoilut sekä lounasedun työntekijöiden kyselyn perusteella",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T18:32:07Z",
+      "urls": [
+        {
+          "sign": "fa9c2fb8a7c06d12da3417f18dd8189d947260a96991eeeb45ab0922dcb0177d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomutunturin hiihtokeskuksen vatsatautiepidemia on vähenemässä – matkailijat suhtautuvat tilanteeseen rauhallisesti",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T20:35:00+02:00",
+      "urls": [
+        {
+          "sign": "69cf452e3143698988732d522d029059f66c10d4060558c889fb2a3a478295c9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sveitsin Baselissa viranomaiset määräävät karanteenin tuhkarokkotapausten vuoksi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
