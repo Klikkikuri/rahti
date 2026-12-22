@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T00:43:09Z",
+  "updated": "2026-12-22T00:58:46Z",
   "entries": [
     {
       "updated": "2026-12-22T00:43:09Z",
@@ -7035,21 +7035,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T11:55:22Z",
-      "urls": [
-        {
-          "sign": "3be96f5bdb811a3e5f22dc52c5399093e1ef2fb21da0125592b2e52d58c8bf0d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuningas Charles piti joulupuheensa ensimmäistä kertaa yksityiskodissaan Highgrove Housessa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-20T14:00:00+02:00",
@@ -14712,6 +14697,23 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T00:58:46Z",
+      "urls": [
+        {
+          "sign": "c9f6600e7b7ee176f66891396f57de227c8d8d621b78a46d3934cd7a1c59d114",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen uskontotieteilijä Lera Furman varoittaa: Venäjän kirkot toimivat Kremlin tiedustelun peiteorganisaatioina",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
