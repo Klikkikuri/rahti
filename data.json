@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T14:10:27Z",
+  "updated": "2026-12-22T14:27:57Z",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -1833,23 +1833,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "4c39f0c50d191990cd068d6361639f6177e830477fc9c9bf2d58d3c07a491213",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T15:29:00+02:00",
       "urls": [
         {
@@ -1865,51 +1848,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T01:31:42Z",
-      "urls": [
-        {
-          "sign": "183a44f4b69412029c10ec56541aaf43ffe24c729daa7b4d082b1a066564cd7a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain presidentti Trump kertoo aikovansa tavata Pohjois-Korean johtajan Kim Jong-unin ensi vuonna",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-19T02:07:32Z",
-      "urls": [
-        {
-          "sign": "8cdd39ebe2d55a3efbc61deef2851eae8ef02eae6d12e1996fa9570b6e64f666",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain hallinto suunnittelee sotilasoperaatiota Kuubaa vastaan, Trump ennustaa hallinnon kaatumista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-19T02:58:38Z",
-      "urls": [
-        {
-          "sign": "84286cefd7a619872bda1c0664acc668764530541dc2930a76d26ab974aa0ec0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trumpin hallinto hyväksyi 7 miljardin dollarin asekaupan Israelille",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T03:30:35Z",
@@ -6377,21 +6315,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T05:14:44Z",
-      "urls": [
-        {
-          "sign": "4ce2d22b2d10d1652037a69aeb182ae5e35476c6ca1a522b5dfdba883cc9f904",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Maajussille morsian -Aki tapasi Facebookista uuden kumppanin Marjon",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-21T07:00:00+02:00",
       "urls": [
         {
@@ -6440,21 +6363,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T05:29:18Z",
-      "urls": [
-        {
-          "sign": "f8b022ca298702be9dec1fbabc3bac2628f6cc5836bb5a7f4560918f2ac8256e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukko johtaa SM-liigaa, Ässät ja Ilves kärsivät tappioita",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T05:26:54Z",
@@ -14792,6 +14700,102 @@
         }
       ],
       "title": "Helsingin käräjäoikeus tuomitsi JP Kukkosen ja Netta Nicolin ehdollisiin vankeuksiin useista rikoksista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T14:23:27Z",
+      "urls": [
+        {
+          "sign": "63ccef7fef85473d7fea53b31d49058b1e9dfbf1d00d1bd60ce084cb11ee899a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Brasilian poliisi ratsasi Flávio Bolsonaron toimiston rahanpesututkinnan yhteydessä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T14:17:15Z",
+      "urls": [
+        {
+          "sign": "bc04d1fee729b86e6c93fc15ac8c453aa806b8bc10d3fc925bd70cc28c47de1b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin hovioikeus vahvisti lääkärin tuomion potilaan seksuaalisesta hyväksikäytöstä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T14:27:57Z",
+      "urls": [
+        {
+          "sign": "de4a02f25b8322a0158928212d5a117c5cdae804ec6ce109ec41f833ae898adf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Työtapaturmatutkinta paljastaa Säkylän kanalan kuolemaan johtaneen onnettomuuden syyt: suojukset poistettu ja riskienhallinta puutteellista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T16:25:00+02:00",
+      "urls": [
+        {
+          "sign": "b789da8b055bef04c9bafbc83cb9b77706564ae8b9c9224d81429a69aa4b0d14",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi tutkii Suomen ensimmäistä holokaustin kieltämistä koskevaa rikosepäilyä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T14:21:17Z",
+      "urls": [
+        {
+          "sign": "ac44b6c286b3f94c2946e9ca4a2eb7e3de47394db771e3c071328cc0a1dd14e8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Varsinais-Suomen käräjäoikeus vangitsi 17-vuotiaan kahdesta tapon yrityksestä Turun Kivikartiontiellä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T14:24:43Z",
+      "urls": [
+        {
+          "sign": "0d2104e00ac6630ecab037fd66be211dec49c07c9bfbb9e2af1f99d9dff9ead5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pääkirjoitus: Puolueiden vaalilupauksissa ongelmana epämääräisyys – joulun jälkeen suoraa puhetta",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
