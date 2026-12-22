@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T15:00:00+02:00",
+  "updated": "2026-12-22T13:04:02Z",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -1786,21 +1786,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-18T18:17:25Z",
-      "urls": [
-        {
-          "sign": "d6fe4035dce08985832d9c6008e047188e085409e1f611e29c756b9676dc754b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puoliperävaunurekka ajautui ojaan Vantaalla, nostotyöt pitävät Hämeenlinnanväylän ja Kehä III:n ramppien liikenteen pitkään poikki",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-18T18:26:10Z",
       "urls": [
         {
@@ -2974,23 +2959,6 @@
       ],
       "title": "Ranskan viranomaiset jalkauttavat 70 000 poliisia joulua edeltävien mielenosoitusten varalta",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-19T15:48:43Z",
-      "urls": [
-        {
-          "sign": "17acaa34eb7bf5e38421986f2404139e55e883bc383f34e236275afe8681e9e7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Niinistö onnitteli Rauman Lukkoa 90-vuotisjuhlaan",
-      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14785,6 +14753,38 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T12:58:41Z",
+      "urls": [
+        {
+          "sign": "8abb3136badc9d123d8c12f761eef01c4fb20fb28920f97aa6454f73e4b84812",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi vangitsi Joensuussa miehen yli 60 myymälävarkauden epäiltyjenä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-22T13:04:02Z",
+      "urls": [
+        {
+          "sign": "075f1eff9dbbb013b20b5ae55dc57e6930539eb263a9e2d1135f61e50e917014",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Laitaoikeisto leikkaa järjestöjen rahoitusta Euroopassa poliittisen kontrollin välineenä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
