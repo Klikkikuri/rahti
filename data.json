@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T21:54:21Z",
+  "updated": "2026-12-22T22:12:18Z",
   "entries": [
     {
       "updated": "2026-12-22T16:18:33Z",
@@ -1879,23 +1879,6 @@
       "title": "Tekoälyagentti suoritti verkkoyliopiston tutkinnon – OECD:n raportti kertoo tekoälyvilpin kasvusta",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T15:00:00+02:00",
-      "urls": [
-        {
-          "sign": "2b69b122effd9b6049e467c1d75f2a52f653a0979cf0f99f753477f213d0ffff",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -6945,27 +6928,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T13:36:40Z",
-      "urls": [
-        {
-          "sign": "4b82484215e8759c5e17b8c0244d2913e7d3980a32dbabd47be372552ea7caed",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        },
-        {
-          "sign": "ba13e7c7fe8300af099a4377902afa0c2ba1aa7c0735b537e5dced6f4e8f3f59",
-          "labels": []
-        }
-      ],
-      "title": "Kuusi SM-liigaseuraa suunnittelee uutta sarjaa, kriitikot pitävät hanketta maksavia asiakkaita huijaamisena",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T13:39:51Z",
@@ -14812,6 +14774,38 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T22:12:18Z",
+      "urls": [
+        {
+          "sign": "830a7d344c82bd020830d64d87d7243af4207d7b8b1184a5cbe50636d05d9ace",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Länsimaiset viranomaiset: Venäjän sotilastiedustelun epäillään suorittaneen drooni-iskun Serbian ammustehtaaseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T00:03:00+02:00",
+      "urls": [
+        {
+          "sign": "332844316bc6ea0c19ec3d0063247d471e26e9aef05c6fb7a6101e073c180918",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "NYT: Venäjän drooni-iskua epäillään Serbian räjähdetehtaan räjähdysten takana",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
