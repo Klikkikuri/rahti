@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T20:27:26Z",
+  "updated": "2026-12-22T20:44:14Z",
   "entries": [
     {
       "updated": "2026-12-22T16:18:33Z",
@@ -1931,21 +1931,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T14:14:37Z",
-      "urls": [
-        {
-          "sign": "f3eec836d26132d38ae9c2f45164ead2a51cc9666005a9cf8319da05e31b7116",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilkka Herola sijoittui viidenneksi yhdistetyn maailmancupissa, Sofia Mattila saavutti uransa parhaan maailmancup-sijoituksen mäkihypyssä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T14:31:18Z",
@@ -6589,21 +6574,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-21T12:33:38Z",
-      "urls": [
-        {
-          "sign": "e1ac41f82f7b81bf0a7e104de0aa2e23641e6728583aad47ddb938a56e7084f3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SM-liiga käynnistää juridisen selvityksen kuuden seuran irtiotosta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-21T12:24:01Z",
       "urls": [
         {
@@ -6649,21 +6619,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T12:35:42Z",
-      "urls": [
-        {
-          "sign": "f91e924b50d94e419cb91db1ab1e4b8208e85c993d9cf88cf162042153eafa43",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusministeri Häkkänen kritisoi vasemmistoliittoa vasemmistoliittolaisen vankilavaatimuksen jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T14:34:00+02:00",
@@ -14621,7 +14576,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T20:23:57Z",
+      "updated": "2026-12-22T20:44:14Z",
       "urls": [
         {
           "sign": "0a39866d317735d6afdd3bf4a4cafebed7efbe4fe800cecf4f73a156e91a1e22",
@@ -14630,8 +14585,8 @@
           ]
         }
       ],
-      "title": "Sveitsin NLA-jääkiekkoa: Jokisen Biel johtaa Davosta, Marjamäen Zug voittaa Berniä",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Sveitsin NLA-jääkiekon live-tulokset: Jokisen Biel tasoitti Davosta vastaan, Marjamäen Zug johtaa Berniä",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14804,6 +14759,53 @@
       ],
       "title": "Ukrainan hallinto pelkää Trumpin toimien kannustavan Venäjää jatkamaan sotaa",
       "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T20:04:41Z",
+      "urls": [
+        {
+          "sign": "ba6bacd14d10753b158282890b84d7d4155380bb4cc2c9448f45830e2669d1e0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SpaceX onnistui ensi kertaa kiinnittämään kantoraketin ja Starship-aluksen Maahan",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T20:38:03Z",
+      "urls": [
+        {
+          "sign": "871e2edb853fa5cf08ef5e7a952cb8bb7e15a684934defdbcc58e18a1f7029bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tennistähde Jannik Sinnerin väitetään seurustelleen mallin kanssa – isä: \"Tyttärelläni on poikaystävä\"",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T20:42:25Z",
+      "urls": [
+        {
+          "sign": "94d4cc2d073244510e711adafc2402987a03c3456721d7891b37e2d335501942",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Intialainen somevaikuttaja Ranveer Allahbadia kihlautui Lapissa – kosintakuvat julki Instagramissa",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
