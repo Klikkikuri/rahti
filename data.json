@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T15:44:45Z",
+  "updated": "2026-12-22T17:57:00+02:00",
   "entries": [
     {
       "updated": "2026-12-22T04:53:50Z",
@@ -2809,21 +2809,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T17:54:46Z",
-      "urls": [
-        {
-          "sign": "fae5662f6d4d189ad926988a0a46a7b65f7af8efb411f8bd28407f7f5acc6af7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "41-vuotias Juhamatti Aaltonen pelasi yhden II-divisioonan ottelun ensimmäisessä junioriseurassaan – Haukiputaan Ahmat voitti Et-Po 72:n 3–2",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-19T20:00:00+02:00",
@@ -6286,21 +6271,6 @@
         "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
       ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-21T07:22:42Z",
-      "urls": [
-        {
-          "sign": "6f4436ea3d247de470639a53c7d90ad3e2fab2cde7497fd6fc94e2ceabc0a33e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vas-ehdokas vaatii puolustusministeri Häkkäsen vangitsemista Israelin asekaupan vuoksi – Kokoomus tuomitsee väitteen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -11748,7 +11718,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T15:59:00+02:00",
+      "updated": "2026-12-22T17:57:00+02:00",
       "urls": [
         {
           "sign": "079fc19a77da7f7c306874b4c6155a7befabfa808555eb71bbdefef971b8ef0f",
@@ -11757,7 +11727,7 @@
           ]
         }
       ],
-      "title": "Amirkhanin oikeudenkäynnissä Sara Chafak totesi ettei pelännyt häntä; syyttäjä vaatii rangaistusta",
+      "title": "Amirkhanin käräjillä Sara Chafak todisti ettei pelännyt häntä; Luodin asianajaja totesi kuvauksissa vallinneen pelon ilmapiirin",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14761,7 +14731,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T15:43:39Z",
+      "updated": "2026-12-22T15:47:10Z",
       "urls": [
         {
           "sign": "013e0a9e5f2a3d2068b0b28cdf37948915179d86e7a33d8e8a58111116d1d4f7",
@@ -14770,8 +14740,8 @@
           ]
         }
       ],
-      "title": "Melania Trump kiisti Thomas Massien Epstein-yhteyksiä koskevat väitteet ja vaati anteeksipyyntöä",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Melania Trump tyrmäsi Epstein-vihjailut – Thomas Massie kieltäytyy anteeksipyydästä",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14789,6 +14759,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T15:54:09Z",
+      "urls": [
+        {
+          "sign": "d64298999b0c658ae3b7ceef6526362b88893416f743ffb8f5d59bae157380d5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Forssalainen kaupunginvaltuutettu Mikko Suomi kertoo miehen pahoinpidelleen häntä kadulla ja uhkailleen tappamisella poliittisen suuntauksensa vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T15:54:22Z",
+      "urls": [
+        {
+          "sign": "475d9fda93b589d5e34b9e38048334cefdecfb799a8d909c626b3a52ff9a2f19",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Työntekijä kuoli Säkylän kananmunantuotantolaitoksessa – tutkinta paljasti vaaralliset työtavat ja poistetut suojaukset",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
