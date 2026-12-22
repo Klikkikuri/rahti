@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T18:14:10Z",
+  "updated": "2026-12-22T18:25:30Z",
   "entries": [
     {
       "updated": "2026-12-22T16:18:33Z",
@@ -718,7 +718,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-22T18:12:21Z",
+      "updated": "2026-12-22T18:18:34Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -727,8 +727,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa Iranin sotaa ja sen seurauksia",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Iltalehti seuraa Iranin sotaa ja Lähi-idän tilannetta",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -1897,23 +1897,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T11:46:59Z",
-      "urls": [
-        {
-          "sign": "2d69f90fa5d192e6767938ab9c2a2f4ad433b4878ede7a42056eff129b14d01c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Työsuojeluviranomainen tarkastaa Parolan työmaan kuolemantapaturman jälkeen – työt jatkuvat siihen asti",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T19:06:00+02:00",
@@ -5985,24 +5968,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T10:13:17Z",
-      "urls": [
-        {
-          "sign": "fddef56ebc41d38d20e9468efa09e6f49a8bee2426c036a68a83fa9e9568bc4a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuusi SM-liigan seuraa ilmoitti perustavansa uuden kiekkoliigan – Lätkäpodi pureutui kriisiin ja faneiden pettymyksiin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-21T10:56:29Z",
       "urls": [
         {
@@ -6242,23 +6207,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T09:27:07Z",
-      "urls": [
-        {
-          "sign": "9e0e71ab5c255ff20c94f8fef3754c2a9840935cfcc19428e13837a297636d16",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Rocklaulaja Mike Patton muisteli kuollutta jääkiekkoilija Antti Niemeä suomeksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-21T11:35:00+02:00",
       "urls": [
         {
@@ -6417,21 +6365,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T10:08:31Z",
-      "urls": [
-        {
-          "sign": "0c261eaec4235a31c98a303f672987cc346b9fc44b7afdf984c968eea426a2c5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Emilia Kullak: Vahva vienti ja kääntyvä asuntomarkkina tekevät ajankohdasta suotuisan asunnon hankintaan ja työpaikan vaihtoon",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T10:08:04Z",
@@ -11249,7 +11182,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T13:22:00+02:00",
+      "updated": "2026-12-22T20:20:00+02:00",
       "urls": [
         {
           "sign": "cf7dd3598ade4b2657e1009515bb876c76b67da4029e2db539e1d1af620ec8b2",
@@ -14808,6 +14741,70 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T18:25:30Z",
+      "urls": [
+        {
+          "sign": "ece2d4b7d700923f26bfb20110e7cdfda585a38c913a879a7169f2d0c4219b7c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Usean suomalaisyrityksen tietovuodot mahdollistavat räätälöityjen huijausviestien tehtailun",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-22T18:17:02Z",
+      "urls": [
+        {
+          "sign": "69cabb7c699667f3cc381322070d1381c3a5918f3515967a1f3766577af1ab3b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jalkapallovalmentaja Erkka V. Lehtola asettuu ehdolle eduskuntaan SDP:n listalla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T18:19:04Z",
+      "urls": [
+        {
+          "sign": "df77ea4bec4a5b190ed8965273a306d2a90a354aa7a07638f0a2741dcf3e27bd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yle Areenasta poistui maanantaina joulusarja Aikuisen naisen joulukalenteri – Ylen tuottaja pahoittelee sopimusaikataulun unohtumista",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T18:18:29Z",
+      "urls": [
+        {
+          "sign": "2e1d051fb2ad2990ecb7cab4cea4846ee7e5e2ec0e926a49834ec69d09871875",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lounais-Suomen poliisi ei aloita esitutkintaa Citymarketin kukkavarkaudessa – teko luokiteltiin ilmeisen vähäiseksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
