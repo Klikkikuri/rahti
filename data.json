@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T06:26:12Z",
+  "updated": "2026-12-23T06:42:03Z",
   "entries": [
     {
       "updated": "2026-12-23T05:51:38Z",
@@ -1925,21 +1925,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T18:38:44Z",
-      "urls": [
-        {
-          "sign": "e5133123465ee9b4bcdfa8bbc88b40bcc9c76af4bda01ddba820b0fbcd5afd09",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jäätyminen on pudottanut Suomen tuulivoimatuotantoa noin 850 megawattia",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T21:00:00+02:00",
@@ -7233,21 +7218,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T17:04:27Z",
-      "urls": [
-        {
-          "sign": "5f5d7010d833063f08289a82aa8a99a029efaa4f6983d6610bf1d3b051b7f2d6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yle: Vatsatauti on tartuttanut arviolta sata ihmistä Lapin Arctic Circle -hotellissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T17:25:19Z",
@@ -14253,7 +14223,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T03:48:10Z",
+      "updated": "2026-12-23T06:42:03Z",
       "urls": [
         {
           "sign": "911e9a57fc9855bb731dc16cae2b5a581bbd1d3a5d1c451fb043fa8b3990894e",
@@ -14262,9 +14232,11 @@
           ]
         }
       ],
-      "title": "Trump tapasi Israelin uuden pääministerin Eisenkotin – asialistalla Iran ja mielenosoitukset",
+      "title": "Trump tapasi Israelin uuden pääministerin Eisenkotin – keskustelussa Iran, aseapu ja hallinnon hauraus",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14283,7 +14255,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-23T05:17:39Z",
+      "updated": "2026-12-23T06:36:40Z",
       "urls": [
         {
           "sign": "f65d3b472b83ccf3828b0c9ccd8163f332d4e02f545d9d986b5ecab8a50ef774",
@@ -14293,7 +14265,7 @@
         }
       ],
       "title": "Yhdysvaltalainen näyttelijä-ohjaaja Clint Eastwood kuoli 96-vuotiaana",
-      "clickbaitiness": "Not Clickbait at all",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14613,7 +14585,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T05:03:29Z",
+      "updated": "2026-12-23T06:34:22Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -14622,8 +14594,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa keskiviikon joululiikenteen ruuhkia livepäivityksin",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Iltalehti seuraa keskiviikon joululiikennettä livepäivityksin",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14818,7 +14790,7 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-23T06:16:01Z",
+      "updated": "2026-12-23T06:41:38Z",
       "urls": [
         {
           "sign": "90927853d7edf64023811900bcf9c394ae7fd3b3a5fd32ebd6a0e0deefb5e716",
@@ -14827,8 +14799,8 @@
           ]
         }
       ],
-      "title": "Argentiinan jalkapalloilija Enzo Fernández julkaisi Rovaniemeltä otetut kuvat Instagramissa ja keräsi niille yli 825 000 tykkäystä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Argentiinalainen jalkapalloilija Enzo Fernández julkaisi Rovaniemeltä otetut kuvat Instagramissa ja keräsi niille yli 825 000 tykkäystä",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14846,6 +14818,36 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
+    },
+    {
+      "updated": "2026-12-23T06:33:09Z",
+      "urls": [
+        {
+          "sign": "9f4190a6dd4fecf2ab64f5798bcc7564376903bad86f6bdda22ad52ff26ed2ce",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hallitus rahoittaa Nurmekseen uuden junaseisakkeen Bomban matkailualueelle",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T06:34:29Z",
+      "urls": [
+        {
+          "sign": "90b9a5844b12ce509ae807c6666b7d6b72170f44f6055a64f1d70feae87d0420",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "IPhone-sovellus Warmly muuttaa puhelimen kämmenenlämmittimeksi, kehittäjä varoittaa laitevaurioista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
