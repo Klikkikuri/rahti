@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T18:14:39Z",
+  "updated": "2026-12-23T18:29:45Z",
   "entries": [
     {
       "updated": "2026-12-23T15:19:14Z",
@@ -2498,21 +2498,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T04:15:35Z",
-      "urls": [
-        {
-          "sign": "f58233c0a80bb38e95fdd57bcce02b4292293b3034285bfbb2cb5b702acef456",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Talvipäivänseisaus on tänään – päivä on lyhyimmillään Suomessa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T04:28:00Z",
@@ -12914,7 +12899,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T20:08:00+02:00",
+      "updated": "2026-12-23T20:28:00+02:00",
       "urls": [
         {
           "sign": "6235d4f993303ca854fb35cccb8b4ee6ec549242ac38733502cc90c4047fed86",
@@ -12923,7 +12908,7 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui alas epäillyn droonin Pohjois-Pohjanmaalla",
+      "title": "Ilmavoimat ampui alas epäillyn droonin tai ohjuksen Pohjois-Pohjanmaalla",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14765,7 +14750,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T17:52:56Z",
+      "updated": "2026-12-23T18:29:45Z",
       "urls": [
         {
           "sign": "2903404592efdb53c47e3627b1a244d40094bdd0df3861a744112ddbfdebd959",
@@ -14774,9 +14759,10 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui alas todennäköisen droonin Pyhäjärvellä – asiantuntija arvioi tapausta",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Ilmavoimat ampui alas miehittämättömän ilma-aluksen Pyhäjärvellä – tutkija Hanna Smith vastaa kysymyksiin Iltalehden suorassa lähetyksessä",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
+        "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
@@ -14878,6 +14864,21 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T18:28:44Z",
+      "urls": [
+        {
+          "sign": "a1ed27bc4f35e81e3af7592079d4a894eeba060bd1b81c00c5adbd8d517df857",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "THL: Influenssaepidemian huippu saattaa olla käsillä – potilaille ohjeita oireiden hoitoon",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
