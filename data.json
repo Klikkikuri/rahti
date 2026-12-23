@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T23:22:02Z",
+  "updated": "2026-12-23T23:44:16Z",
   "entries": [
     {
       "updated": "2026-12-23T20:40:49Z",
@@ -7354,21 +7354,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T14:10:27Z",
-      "urls": [
-        {
-          "sign": "ff51d731299314ca87f9acd605ece7b4e6522e87d4ab6c23c2eb413aa9f2c9c4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi tutkii henkirikosta Seinäjoella, vangitsi 42-vuotiaan epäiltynä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T14:53:00+02:00",
@@ -14871,6 +14856,21 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T23:44:16Z",
+      "urls": [
+        {
+          "sign": "fcf0e1b6ef770ccbff03e9cf32628fc8544a2e170952905360e22342bda92656",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tutkija Elisabeth Braw: Suomen vinkki saattoi estää kaapelirikon Suomenlahdella",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
