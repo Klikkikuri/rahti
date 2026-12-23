@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T04:37:00+02:00",
+  "updated": "2026-12-23T03:00:04Z",
   "entries": [
     {
       "updated": "2026-12-23T00:06:50Z",
@@ -6813,21 +6813,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T14:14:26Z",
-      "urls": [
-        {
-          "sign": "b405877137a0161631f37ae8b1df17cad0e6b05775e47ad572d7dc522a5c2e1d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Malmi seurakunnan pastori Kai Sadinmaa arvostelee videollaan Suomen talouspolitiikkaa – video on herättänyt poliittista keskustelua",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T14:05:24Z",
@@ -14772,7 +14757,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T04:37:00+02:00",
+      "updated": "2026-12-23T04:55:00+02:00",
       "urls": [
         {
           "sign": "92e5187b38a4b48f9b848abdc39265377872447b1e2130b136a32604615b19bf",
@@ -14781,7 +14766,7 @@
           ]
         }
       ],
-      "title": "Yhdysvaltalainen näyttelijä ja ohjaaja Clint Eastwood on kuollut 96-vuotiaana",
+      "title": "Yhdysvaltalainen näyttelijä-ohjaaja Clint Eastwood on kuollut 96-vuotiaana",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14800,6 +14785,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T03:00:04Z",
+      "urls": [
+        {
+          "sign": "a1d2db440b53e16c4d8c47f2db2b6c05bc2763ff87625e4a0271180bafae07e7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Traficom sallii AdBlue-lisäaineet, autovalmistajat varoittavat takuun menettämisestä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
