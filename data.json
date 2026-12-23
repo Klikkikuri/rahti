@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T01:45:24Z",
+  "updated": "2026-12-23T04:08:00+02:00",
   "entries": [
     {
       "updated": "2026-12-23T00:06:50Z",
@@ -2055,23 +2055,6 @@
       "urls": [
         {
           "sign": "1ba6674d28a7bf7fc3ce9e395f59906d3b36e93cce490f012f6dc60b95db84fc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T20:00:00+02:00",
-      "urls": [
-        {
-          "sign": "ed58591b0ab4f59ae466a3147e108b9b9bcb6096182025516a2acd4e60a70b86",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
@@ -14802,6 +14785,21 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T04:08:00+02:00",
+      "urls": [
+        {
+          "sign": "92e5187b38a4b48f9b848abdc39265377872447b1e2130b136a32604615b19bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltalainen näyttelijä ja ohjaaja Clint Eastwood on kuollut 96-vuotiaana",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
