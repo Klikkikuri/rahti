@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T21:32:46Z",
+  "updated": "2026-12-23T22:12:21Z",
   "entries": [
     {
       "updated": "2026-12-23T20:40:49Z",
@@ -7621,21 +7621,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T14:09:01Z",
-      "urls": [
-        {
-          "sign": "abe2742b56468220bc7937963f0a18b80fd2ea7dce82af8512c5bbcf6c17ff5d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin käräjäoikeus tuomitsi JP Kukkosen ja Netta Nicolin ehdollisiin vankeuksiin useista rikoksista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T14:23:27Z",
       "urls": [
         {
@@ -10510,7 +10495,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T15:00:16Z",
+      "updated": "2026-12-23T22:12:21Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -12335,7 +12320,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T21:46:00+02:00",
+      "updated": "2026-12-24T00:10:00+02:00",
       "urls": [
         {
           "sign": "6235d4f993303ca854fb35cccb8b4ee6ec549242ac38733502cc90c4047fed86",
@@ -12345,7 +12330,7 @@
         }
       ],
       "title": "Ilmavoimat ampui alas epäillyn droonin Pohjois-Pohjanmaalla; viranomaislähteen mukaan kohde oli ukrainalainen",
-      "clickbaitiness": "Moderately Clickbaity",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14870,6 +14855,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T22:00:51Z",
+      "urls": [
+        {
+          "sign": "aad0e0bd556aa2b286069bb4cc39a8fffa7da1645cc63d8cd701cf085c34ea33",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä iski Kiovaan ja Punaisen Ristin pääkonttoriin ennen joulutulitaukoa – iskut osuivat myös Naton aluevesille",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
