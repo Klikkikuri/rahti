@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T06:08:17Z",
+  "updated": "2026-12-23T06:26:12Z",
   "entries": [
     {
       "updated": "2026-12-23T05:51:38Z",
@@ -7039,21 +7039,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T16:57:02Z",
-      "urls": [
-        {
-          "sign": "4209ea611095d4284f98bf77e7958a5dcba0021b60728335a41c8b034c4912e8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Avengers: Doomsday keräsi yli 105 000 katsojaa Suomessa — kriitikot antoivat vain kaksi tähteä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T17:33:08Z",
@@ -14114,7 +14099,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T07:45:00+02:00",
+      "updated": "2026-12-23T08:24:00+02:00",
       "urls": [
         {
           "sign": "92e5187b38a4b48f9b848abdc39265377872447b1e2130b136a32604615b19bf",
@@ -14123,7 +14108,7 @@
           ]
         }
       ],
-      "title": "Yhdysvaltalainen näyttelijä ja ohjaaja Clint Eastwood on kuollut 96-vuotiaana",
+      "title": "Yhdysvaltalainen näyttelijä-ohjaaja Clint Eastwood on kuollut 96-vuotiaana",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14174,7 +14159,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T03:30:38Z",
+      "updated": "2026-12-23T06:18:04Z",
       "urls": [
         {
           "sign": "a69546ac6d6283492a6843aa174770e1e6768d941b967cdbf212e790c6f31b08",
@@ -14183,9 +14168,11 @@
           ]
         }
       ],
-      "title": "Venäjän iskut Ukrainassa surmasivat ainakin seitsemän ihmistä",
+      "title": "Venäjä iski Ukrainaan – ainakin seitsemän kuoli",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14828,6 +14815,36 @@
       "labels": [
         "com.github.klikkikuri/processing-failure=headline-language"
       ],
+      "outlet": "Yle news"
+    },
+    {
+      "updated": "2026-12-23T06:16:01Z",
+      "urls": [
+        {
+          "sign": "90927853d7edf64023811900bcf9c394ae7fd3b3a5fd32ebd6a0e0deefb5e716",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Argentiinan jalkapalloilija Enzo Fernández julkaisi Rovaniemeltä otetut kuvat Instagramissa ja keräsi niille yli 825 000 tykkäystä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T06:26:12Z",
+      "urls": [
+        {
+          "sign": "97df925b4e7f2e7ef52de77ed8c41c860d8ee9572404d4ee08c810e63110a6d6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Finland Weather Forecast Predicts Normal Conditions for Christmas Eve Travel, Eastern Snow Follows Later",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
       "outlet": "Yle news"
     }
   ]
