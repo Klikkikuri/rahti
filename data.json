@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T15:14:43Z",
+  "updated": "2026-12-23T15:25:48Z",
   "entries": [
     {
-      "updated": "2026-12-23T08:43:35Z",
+      "updated": "2026-12-23T15:19:14Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -7006,23 +7006,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T07:53:05Z",
-      "urls": [
-        {
-          "sign": "591fd7598dc7547fabce558db76d56f2e189c1fae4086469e1094c400e08ad74",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuluttajajärjestö Foodwatch julkaisi norjalaisen lohikasvattamon kuvamateriaalia, jossa lohilla on vaurioita ja täitä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T07:50:00Z",
       "urls": [
         {
@@ -9861,7 +9844,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T12:46:00Z",
+      "updated": "2026-12-23T15:17:13Z",
       "urls": [
         {
           "sign": "988f945746c809216b2cd2d5e82eca387e39d445c4aae8bea702e56fc08414a1",
@@ -9870,8 +9853,8 @@
           ]
         }
       ],
-      "title": "MTV seuraa: Joulun menoliikenne vilkastuu keskiviikkona – poliisi varoittaa huijauksista ja kehottaa lapsiperheitä päihteettömään jouluun",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "MTV seuraa: Joulun menoliikenne vilkastuu – yksi kuollut Lahdessa, poliisi varoittaa huijauksista",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14874,6 +14857,23 @@
       "title": "Yle lisää viisi uutta tonttua Joulupukin kuumaan linjaan",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T15:25:48Z",
+      "urls": [
+        {
+          "sign": "de33d3dc0fb2ec1febf53b78d9a0211f235742b09c7a029bacdcdf9883158a97",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
