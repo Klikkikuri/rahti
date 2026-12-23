@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T09:26:36Z",
+  "updated": "2026-12-23T09:42:47Z",
   "entries": [
     {
       "updated": "2026-12-23T08:43:35Z",
@@ -1992,38 +1992,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "4ecaeea0d02858c1857bdbb7174bba4229a4c64f4b9c6be34c9f23f0dbb1a789",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tutkijat vaativat tehoelektroniikan tutkimuksen rahoitusta Suomen sähköistymisen turvaamiseksi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "5254d504876242fbeb62d2cff81f44f3413d1ea60779aa4ffb927db93b1413c8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Bobby Hull pelasi loukkaantuneena jääkiekon Izvestija-turnauksessa Moskovassa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -6992,23 +6960,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-21T20:25:03Z",
-      "urls": [
-        {
-          "sign": "7ea055513194c3e3c0813b6912918b3be044c808028ea5c9d3fbeced1c2081af",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kärppiin siirtynyt Maxime Fortier ei tiennyt Jokerien ja Kärppien mahdollisesta erosta eri sarjoihin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-21T20:15:42Z",
       "urls": [
         {
@@ -7024,21 +6975,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T20:26:59Z",
-      "urls": [
-        {
-          "sign": "f6f1f0d1fd032b96f6a28e7f0e6e556ecbd0332c4d5c684ff799210a6f6bb863",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jaakko Parkkali kertoo TTK-pudotuksen jälkeisestä itkusta ja angiinasta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T20:51:13Z",
@@ -14557,7 +14493,7 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-23T11:15:00+02:00",
+      "updated": "2026-12-23T11:35:00+02:00",
       "urls": [
         {
           "sign": "2826858cf964d23d0df79763b5883e5160dc787066c6f50a3c3047ceef7cde13",
@@ -14567,7 +14503,7 @@
         }
       ],
       "title": "Käräjäoikeus tuomitsi Vantaan vankilan vartijat ja apulaisjohtajan sakkoihin virkarikoksista",
-      "clickbaitiness": "Moderately Clickbaity",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14899,6 +14835,68 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T11:34:00+02:00",
+      "urls": [
+        {
+          "sign": "34470c094ed9fbba31180c81c9780be8a23e4af3e3dc50737dccf21a25701678",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tietomurto Baswareen aiheutti häiriöitä laskujärjestelmissä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-23T09:34:31Z",
+      "urls": [
+        {
+          "sign": "1da6088ffe11caecd5678a66972c38dbe9e4ba9c8377b5e42a45de3d8d7a740f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Clint Eastwoodin salainen tytär Laurie paljastui julkisuuteen vuonna 2018",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T09:42:47Z",
+      "urls": [
+        {
+          "sign": "ef35b2bf549a0d91dd25e717e6af41f6bbdb918efb621570e5b2b011089ca729",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "11 SM-liigan seuraa hylkää uuden sarjahankkeen ja pysyy nykyliigassa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T11:36:00+02:00",
+      "urls": [
+        {
+          "sign": "c120051eb32aad6c61923b0f2f95f2cd477e968bce39dc64db5eb9105ef1101c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Limingalaiset naiset tekivät 17 talkoilla rakennettua jouluikkunaa vastineeksi Stockmannin muuttuneelle joulutunnelmalle",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
