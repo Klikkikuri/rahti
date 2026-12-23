@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T09:00:50Z",
+  "updated": "2026-12-23T11:15:00+02:00",
   "entries": [
     {
       "updated": "2026-12-23T08:43:35Z",
@@ -2153,21 +2153,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T07:03:40Z",
-      "urls": [
-        {
-          "sign": "d2f22da44540b6a678391d1045ac87a2e4aaffe3e4fd00df7f51b781983f2e8a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ylen kysely: Nuoret työttömät arvostelevat työllisyyspalveluiden ohjausta ja kokevat ne valvontakoneistoksi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-20T07:36:19Z",
@@ -14634,7 +14619,7 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-23T10:29:00+02:00",
+      "updated": "2026-12-23T11:15:00+02:00",
       "urls": [
         {
           "sign": "2826858cf964d23d0df79763b5883e5160dc787066c6f50a3c3047ceef7cde13",
@@ -14643,11 +14628,9 @@
           ]
         }
       ],
-      "title": "Vantaan vankilan vartijat ja apulaisjohtaja tuomittu sakkoihin virkarikoksista vangin kuolemaan johtaneessa tapauksessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
+      "title": "Käräjäoikeus tuomitsi Vantaan vankilan vartijat ja apulaisjohtajan sakkoihin virkarikoksista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -14899,6 +14882,23 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-23T09:06:42Z",
+      "urls": [
+        {
+          "sign": "4992199150b98aa5b9c45b60fad2f730dd31b3d1af9f4a8ee1b2ce4440c56c0d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Norovirus aiheutti vatsatautiepidemian Suomun Arctic Circle Hotellissa, sata matkailijaa sairastunut",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
