@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T19:42:05Z",
+  "updated": "2026-12-23T19:58:22Z",
   "entries": [
     {
       "updated": "2026-12-23T19:42:05Z",
@@ -7422,23 +7422,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T12:10:43Z",
-      "urls": [
-        {
-          "sign": "6744d4d1903bcbcf2d7585220d3c809f9aa9af0ab4d24a54b4af621b26646c6a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Espanjan joululotto arvottu – liki 3 miljardia euroa jaossa, päävoitto 400 000 euroa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T12:29:38Z",
       "urls": [
         {
@@ -7486,21 +7469,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T12:24:44Z",
-      "urls": [
-        {
-          "sign": "554165ba41212dd9b8761a0058667dad4bbc696d3333fddd2c2938fa1cefbcf3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poutala yllättyy kuuden seuran suunnitelmasta erota SM-liigasta — toivoo yhtenäistä sarjaa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T12:35:18Z",
@@ -12656,7 +12624,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T21:42:00+02:00",
+      "updated": "2026-12-23T21:46:00+02:00",
       "urls": [
         {
           "sign": "6235d4f993303ca854fb35cccb8b4ee6ec549242ac38733502cc90c4047fed86",
@@ -12666,7 +12634,7 @@
         }
       ],
       "title": "Ilmavoimat ampui alas epäillyn droonin Pohjois-Pohjanmaalla; viranomaislähteen mukaan kohde oli ukrainalainen",
-      "clickbaitiness": "Slightly Clickbaity",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14507,7 +14475,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T18:47:46Z",
+      "updated": "2026-12-23T19:50:09Z",
       "urls": [
         {
           "sign": "2903404592efdb53c47e3627b1a244d40094bdd0df3861a744112ddbfdebd959",
@@ -14516,8 +14484,8 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui alas Pyhäjärvelle tulleen epäillyn ilma-aluksen – Iltalehti haastattelee tutkija Hanna Smithiä suorassa lähetyksessä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Ilmavoimat ampui alas epäillyn ilma-aluksen Pyhäjärvelle – tutkija: Venäjä vastaa rajan yli tulevista uhista",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14872,6 +14840,36 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-23T19:51:03Z",
+      "urls": [
+        {
+          "sign": "3b3a6490601ee664ee98e3a58c21f0ab7d576e3aa3a2b7064019bc5c0e17c954",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Käräjäoikeus tuomitsi 18-vuotiaan äidin Vantaalla heitteillepanosta, kun tämä jätti vauvan yksin 18 tunniksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T19:58:22Z",
+      "urls": [
+        {
+          "sign": "3f880f9c22cf70bb1aeb6e3281dc82557013edbdcdb7825184360ac39013cfdb",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin hovioikeus hylkäsi Goodrockin valituksen, järjestäjä joutuu maksamaan Maustetyttöjen keikoista noin 20 000 euron korvaukset",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
