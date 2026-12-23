@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T17:30:11Z",
+  "updated": "2026-12-23T19:42:00+02:00",
   "entries": [
     {
       "updated": "2026-12-23T15:19:14Z",
@@ -1852,23 +1852,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-20T12:33:00+02:00",
-      "urls": [
-        {
-          "sign": "e07057b827146d29416b43068ddbe093d46458aadc22471887ee05cfd6627566",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-20T08:41:08Z",
       "urls": [
         {
@@ -2225,21 +2208,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T19:25:48Z",
-      "urls": [
-        {
-          "sign": "eb98a523bd684f5549fa1c15b92817ffd611a85a6785a0a09b7092bf53bb205f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Libanonin hallinto ampui Hizbollahin mielenosoittajia Beirutissa aseistariisuntakiistojen kiristyessä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-20T19:30:17Z",
@@ -7153,21 +7121,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T10:06:17Z",
-      "urls": [
-        {
-          "sign": "9ceac9794202b42c09af79ad89f2474a84f2c11d65654c8d4c5f49f9ddee7ad7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Europarlamentaarikko Mika Aaltola arvioi Ukrainan sodan ratkeavan Krimillä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T10:29:17Z",
@@ -14281,7 +14234,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T18:28:00+02:00",
+      "updated": "2026-12-23T19:31:00+02:00",
       "urls": [
         {
           "sign": "482c2b3c976f5d8c5594ced48e39ad1a07a0ae61a540fefce4ca611f7b117154",
@@ -14877,6 +14830,51 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T17:34:48Z",
+      "urls": [
+        {
+          "sign": "ff97f54bca6bfdf1497cf9fef3a18c2e2a4fce6e69178317c4eabaf9d53e9e15",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi: Entisen NHL-maalivahdin Antti Niemen kuolema oli tapaturma, rikosepäilyjä ei ole",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T17:36:00Z",
+      "urls": [
+        {
+          "sign": "78a5f009a23293fce55c4356b7634b1ad3e7fdc96c26597aeda788e8e907c4f8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuningas Charles ja Idris Elba mainostavat King's Trust -hyväntekeväisyysjärjestön dokumenttielokuvaa somevideolla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-23T19:42:00+02:00",
+      "urls": [
+        {
+          "sign": "75f604471a4ee1cd7071eba1a275694bc00050d70d8ed6824d7495a4bca8677e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jälleennäkemiset Helsinki-Vantaalla: halaukset kestivät minuutteja, kun ihmiset tulivat jouluksi kotiin",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
