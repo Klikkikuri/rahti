@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T12:30:04Z",
+  "updated": "2026-12-23T14:43:00+02:00",
   "entries": [
     {
       "updated": "2026-12-23T08:43:35Z",
@@ -6982,23 +6982,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T05:03:11Z",
-      "urls": [
-        {
-          "sign": "4f91bc8e01e77d043017dd48dcf1bd5fd51619186233a28203b0caeaf9a52f95",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T05:00:39Z",
       "urls": [
         {
@@ -7012,21 +6995,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T05:29:57Z",
-      "urls": [
-        {
-          "sign": "a180c89e570036f955211b8dae53b5babe753e1c1a706fbfaf82651f5942aa6e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Toronto Maple Leafs penkitti William Nylanderin kiekonmenetyksen jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T05:29:29Z",
@@ -10693,7 +10661,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T10:55:19Z",
+      "updated": "2026-12-23T12:28:38Z",
       "urls": [
         {
           "sign": "988f945746c809216b2cd2d5e82eca387e39d445c4aae8bea702e56fc08414a1",
@@ -10702,8 +10670,8 @@
           ]
         }
       ],
-      "title": "MTV seuraa: Joulun menoliikenne vilkastuu keskiviikkona – Fintraffic varoittaa jäisistä teistä, poliisi kehottaa päihteettömään jouluun",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Fintraffic ennustaa vilkasta joulun menoliikennettä keskiviikkona – poliisi kehottaa päihteettömään jouluun ja sääviranomaiset varoittavat jäisistä teistä",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14362,7 +14330,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T12:05:41Z",
+      "updated": "2026-12-23T12:41:57Z",
       "urls": [
         {
           "sign": "9c754e4759ac9e5bb0b0539af0699c0b8d4edd08981a6a5b9b0fe23691a0ff8b",
@@ -14372,7 +14340,7 @@
         }
       ],
       "title": "Ilmavoimat ampui keskiviikkona alas todennäköisesti miehittämättömän ilma-aluksen Pihtiputaan lähellä",
-      "clickbaitiness": "Very Clickbaity",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14608,7 +14576,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T14:21:00+02:00",
+      "updated": "2026-12-23T14:43:00+02:00",
       "urls": [
         {
           "sign": "6235d4f993303ca854fb35cccb8b4ee6ec549242ac38733502cc90c4047fed86",
@@ -14618,7 +14586,7 @@
         }
       ],
       "title": "Ilmavoimat ampui keskiviikkona alas epäillyn droonin Pohjois-Pohjanmaalla",
-      "clickbaitiness": "Not Clickbait at all",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
@@ -14893,6 +14861,36 @@
         "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T12:35:38Z",
+      "urls": [
+        {
+          "sign": "5295db9050b0a075aa43122f6dfaa7fa2832cf3ec0744e7d77234d13e2741687",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ikääntyneillä listeriatapauksia marras-joulukuussa – Ruokavirasto selvittää tartunnanlähdettä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T12:34:07Z",
+      "urls": [
+        {
+          "sign": "88f1c7ef5ab98522914903eb1447636bfc06d5ae742bd5519fd75db6d5679bd1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui dronen Pohjanmaalla – entinen komentaja Lindberg arvioi tapahtuman poikkeukselliseksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
