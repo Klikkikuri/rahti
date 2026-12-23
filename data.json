@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T01:43:02Z",
+  "updated": "2026-12-23T01:45:24Z",
   "entries": [
     {
       "updated": "2026-12-23T00:06:50Z",
@@ -6892,23 +6892,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T14:07:26Z",
-      "urls": [
-        {
-          "sign": "92c6c94fa94e2c7a196ef94e9ef3565edbfacbc65c176f15dd54bc8d1c689b6a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T14:21:01Z",
@@ -14802,6 +14785,21 @@
       ],
       "title": "HS-gallup: Sdp nousi Uudenmaan kärkipuolueeksi, Kokoomus menetti kannatusta",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T01:45:24Z",
+      "urls": [
+        {
+          "sign": "22e00fa8c5c874c344212a7c647fccccc941f8e92f88440581b9d55019ee9d83",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Clint Eastwood kuoli 96-vuotiaana",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
