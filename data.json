@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T05:09:22Z",
+  "updated": "2026-12-23T05:30:11Z",
   "entries": [
     {
       "updated": "2026-12-23T00:06:50Z",
@@ -1927,21 +1927,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T18:05:02Z",
-      "urls": [
-        {
-          "sign": "adc5d7358c86848198f05475232ec165e76d207065cf2fe2bf64dd69754ef1dc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pispalan ja Tahmelan asukkaat rakentavat Tampereelle yhteisöllisen ikkunajoulukalenterin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-19T18:38:44Z",
       "urls": [
         {
@@ -2429,23 +2414,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-20T05:34:00Z",
-      "urls": [
-        {
-          "sign": "917bbdf0b79f86db0042f42430d5c4a73061d98774866c8d8f60223fd881dcd3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Porvoon joulusaunoissa paikalliset opettavat ulkomaalaisvieraille suomalaisia saunaperinteitä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-20T05:48:46Z",
@@ -6927,38 +6895,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T15:49:13Z",
-      "urls": [
-        {
-          "sign": "df36a2b809c6232e465b565c53c63a1c72086d32ee339afbf575827ec208dcb2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oracle saattaa lopettaa VirtualBoxin kehityksen, entiset kehittäjät suunnittelevat ohjelmiston jatkokehitystä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-21T15:58:19Z",
-      "urls": [
-        {
-          "sign": "2cc9feb22a0775ce0c527173a6c650891cb2caf96878671bfedd9fe551c2d1f2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "33-vuotias Robin Erling tuomittu törkeästä lapsenraiskauksesta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T17:20:37Z",
@@ -14457,7 +14393,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-23T04:33:41Z",
+      "updated": "2026-12-23T05:17:39Z",
       "urls": [
         {
           "sign": "f65d3b472b83ccf3828b0c9ccd8163f332d4e02f545d9d986b5ecab8a50ef774",
@@ -14466,8 +14402,8 @@
           ]
         }
       ],
-      "title": "Yhdysvaltalainen näyttelijä-ohjaaja Clint Eastwood kuoli 96-vuotiaana Kaliforniassa",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Yhdysvaltalainen näyttelijä-ohjaaja Clint Eastwood kuoli 96-vuotiaana",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14816,6 +14752,66 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T05:30:11Z",
+      "urls": [
+        {
+          "sign": "eeb7751858bca8e099febb28cf35751ec0ce083b7561c83bb0bec94e48e4ec9b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ulkomaalaiset etsivät Suomesta edullisia kiinteistöjä asuntohintojen laskun ja kotimaiden kalliiden markkinoiden vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T05:19:37Z",
+      "urls": [
+        {
+          "sign": "b893712dbe7f172af81bbdbc6a07160e8084a45324da2dcb8267d44ea5ed04cd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Somalian lentoyhtiö Somali Airlines aloitti lennot 35 vuoden tauon jälkeen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T05:25:26Z",
+      "urls": [
+        {
+          "sign": "62b3c821a5fdd73dd536ed9689c8799bdcde7e4c504498cd34b9343815ef139c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Dallasin Mikko Rantanen ja Jason Robertson joutuvat sivuun loukkaantumisten vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-23T05:16:44Z",
+      "urls": [
+        {
+          "sign": "fe509cfe3fa8258410b805ac2df240515d868265da0684a1c6f7aff9db579355",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Dallas Stars muisti Antti Niemen NHL-ottelussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
