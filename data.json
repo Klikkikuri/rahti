@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T04:30:28Z",
+  "updated": "2026-12-23T04:38:51Z",
   "entries": [
     {
       "updated": "2026-12-23T00:06:50Z",
@@ -1927,21 +1927,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T17:10:45Z",
-      "urls": [
-        {
-          "sign": "184b172433429c20f537e263615cd8981674badd5ec5ce58a4bd4a3cc4555da0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Viron sähköverkkoyhtiö hylkäsi ensimmäisen datakeskuksen liittymishakemuksen kapasiteetin täytyttyä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-19T17:15:03Z",
       "urls": [
         {
@@ -2489,23 +2474,6 @@
       ],
       "title": "Porvoon joulusaunoissa paikalliset opettavat ulkomaalaisvieraille suomalaisia saunaperinteitä",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-20T05:30:00Z",
-      "urls": [
-        {
-          "sign": "6f10a71271110f0b322569bc606a8305b92a5b37d69b773f3e0128aa8b1e163e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV:n dokumentti kertoo Olivia Oraksen viimeisistä kuukausista: Ystävät muistelevat hänen elämäänsä ennen kuolemaa",
-      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -6780,23 +6748,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T15:02:27Z",
-      "urls": [
-        {
-          "sign": "6e4da899cad425780e816570033dade17a8f34775b072d2e269eba628aa51794",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-21T18:12:00+02:00",
       "urls": [
         {
@@ -6893,24 +6844,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T15:28:09Z",
-      "urls": [
-        {
-          "sign": "379f495473d62f7904fc746faa1e4c673129537a3597df6e6b0e626e14b80169",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Veikkaus: Kuuden SM-liigaseuran hanke uudesta jääkiekkosarjasta ei tullut yllätyksenä, tilanne avoin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T20:43:33Z",
@@ -14618,7 +14551,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-23T04:25:08Z",
+      "updated": "2026-12-23T04:33:41Z",
       "urls": [
         {
           "sign": "f65d3b472b83ccf3828b0c9ccd8163f332d4e02f545d9d986b5ecab8a50ef774",
@@ -14627,8 +14560,8 @@
           ]
         }
       ],
-      "title": "Näyttelijä-ohjaaja Clint Eastwood on kuollut 96-vuotiaana",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvaltalainen näyttelijä-ohjaaja Clint Eastwood kuoli 96-vuotiaana Kaliforniassa",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14822,6 +14755,70 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T04:38:25Z",
+      "urls": [
+        {
+          "sign": "d09bc9dfcbdc0fdfabdaff7a2defbac362b8b8f6c2b6b7cdebb8ffa43ec3c1dc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Los Angeles Kings voitti Minnesota Wildin 9–3 NHL-ottelussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-23T04:38:51Z",
+      "urls": [
+        {
+          "sign": "4b7bb37a9c121a77c6d346728933cb2ef1a0513b3566206ca1e3c5ba427f62c4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Los Angeles Kings voitti Minnesota Wildin 9–3 NHL:ssä – Adrian Kempe teki hattutempun, suomalaispelaajat keräsivät tehopisteet",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T04:30:35Z",
+      "urls": [
+        {
+          "sign": "3dbf7c0c783909c621780d88403e53e2a5d80016e87376683c5e47d829f774b5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä vahvistaa Kaliningradin sotilasasemaa tuhansilla lisäsotilailla ja ohjuksilla",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T04:30:50Z",
+      "urls": [
+        {
+          "sign": "587eceaee36eb19e727fd68f09bb043470f7606f2df2671bc83daf9fa6bdc08d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lätkäpodin U20-ennakkospecialissä käydään läpi Nuorten Leijonien heikkouskohta ja nuori lupaava pelaaja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
