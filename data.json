@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T17:15:07Z",
+  "updated": "2026-12-23T17:30:11Z",
   "entries": [
     {
       "updated": "2026-12-23T15:19:14Z",
@@ -2227,21 +2227,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-20T19:04:59Z",
-      "urls": [
-        {
-          "sign": "e49e17fca98abc50eb4573335ee8647082bc47666cf33a07c0e5d98b5f1338fc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuusi SM-liigan seuraa irtautuu liigasta ja perustaa uuden jääkiekkosarjan ensi syksynä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-20T19:25:48Z",
       "urls": [
         {
@@ -2433,21 +2418,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T02:05:11Z",
-      "urls": [
-        {
-          "sign": "094c67496285715caf6d6cfd9672f00518cefff673732cae689c7a2fcf9adf0a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Etelä-Korea kiistää neuvottelevansa Yhdysvaltain joukkojen vähentämisestä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T03:34:48Z",
@@ -7200,21 +7170,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T10:01:56Z",
-      "urls": [
-        {
-          "sign": "6caddb4d63f1593706459f5ac61af42250985e533dcacbf05432f036ba2a722f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Olli Jokisen Biel hävinnyt kaikki viisi otteluaan Sveitsin liigassa — maaliero 10–23",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T10:29:17Z",
       "urls": [
         {
@@ -7273,21 +7228,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T10:04:04Z",
-      "urls": [
-        {
-          "sign": "711fe5b46c0ce3edc4b72c974cf4e3ad44e1e58010d13d0391f0f176f902de17",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "THL: Influenssa-aktiivisuus on korkeaa ympäri Suomen, tartuntojen määrä on noussut",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T10:32:22Z",
@@ -9261,7 +9201,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T15:17:13Z",
+      "updated": "2026-12-23T17:19:00Z",
       "urls": [
         {
           "sign": "988f945746c809216b2cd2d5e82eca387e39d445c4aae8bea702e56fc08414a1",
@@ -9270,8 +9210,8 @@
           ]
         }
       ],
-      "title": "MTV seuraa: Joulun menoliikenne vilkastuu – yksi kuollut Lahdessa, poliisi varoittaa huijauksista",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "MTV seuraa: Joulun menoliikenne vilkastuu – useita onnettomuuksia, poliisi varoittaa huijauksista",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14873,6 +14813,70 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-23T17:22:42Z",
+      "urls": [
+        {
+          "sign": "6de0b19188d45b363da1439dc1bca8797a93013371066f7ed940a8e803f61bf5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi: Antti Niemen kuolemaa tutkitaan, rikosepäilyjä ei ole",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-23T17:30:11Z",
+      "urls": [
+        {
+          "sign": "cbd91a5d5a7e498c0647ef68622756beec1bee9238da7192bb090874245adcc2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä on iskenyt kauppa-aluksiin Naton aluevesillä – professori Tynkkynen: Venäjä käyttää pelkoa strategianaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T17:18:39Z",
+      "urls": [
+        {
+          "sign": "edb137140198d484c63044c46c312f81b1452a7ece3119c033ff4ec9a6ee8ff2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Norjalaisen lohen laatuongelmista keskustellaan joulun alla – Hakaniemen myyjä kertoo kysynnän pysyneen normaalina",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T17:28:12Z",
+      "urls": [
+        {
+          "sign": "68cdb8510d0116a406421681afbca19c2496b757134878e8f3a4ebc1e158fbf2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SDP:n puheenjohtaja Lindtman: Wille Rydmanin joulukorttivideo ei ole arvokasta käytöstä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
