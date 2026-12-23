@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T04:38:51Z",
+  "updated": "2026-12-23T07:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-23T00:06:50Z",
@@ -1769,21 +1769,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-19T20:49:00+02:00",
-      "urls": [
-        {
-          "sign": "28061a9730355fef46865e2e65170f673563fe71c625cdbea4b679284615a2a6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain tuomioistuin tuomitsi Luigi Mangionen yli 35 vuodeksi vankeuteen United Healthcare -toimitusjohtajan ampumisesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T15:29:00+02:00",
@@ -6974,38 +6959,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T15:34:30Z",
-      "urls": [
-        {
-          "sign": "723df81bb607fe5fc355c79239ff0cca13870bd3700cb524647a77d05c5d1f4d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Taloyhtiöt saavat kieltää tupakoinnin tiloistaan 1.1.2027 alkaen uuden lakimuutoksen myötä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-21T15:31:27Z",
-      "urls": [
-        {
-          "sign": "41bf1e150ff7100b02bb3a8d555b8ac9e5246bf01e54c2f9d4d16652e6b3f9f5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehden pääkirjoitus: Kuusi SM-liigan seuraa ilmoitti lähtevänsä ja perustavansa oman liigan",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T15:35:24Z",
@@ -14179,7 +14132,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T02:17:00+02:00",
+      "updated": "2026-12-23T06:57:00+02:00",
       "urls": [
         {
           "sign": "6f844499e92ca3eba9203e55dd7de9242aeff4b3cae4990f9933ce00affcb048",
@@ -14818,6 +14771,51 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T04:48:49Z",
+      "urls": [
+        {
+          "sign": "9a942ddd99b8a03f7af9290a5ac080de50edf56be137eae48631876faf71cc4a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump jakoi muistopostauksen Clint Eastwoodista ja viittasi Eastwoodin kritiikkiin Obamalle",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T07:00:00+02:00",
+      "urls": [
+        {
+          "sign": "3af5edd4131fde7ca9fb653a8677959f40bc5aeec12fa06f4d11ed04c8005c1a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hyvinkääläisyrittäjät Laura ja Pekka Mäkinen käyttivät 15 000 euroa työntekijöidensä Mallorcan-matkaan",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-23T04:54:21Z",
+      "urls": [
+        {
+          "sign": "205d16fb3739fd00893c506c55038f7343c0705fa19fcec28dcf1cdd937e7ce5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Dallas Starsin Mikko Rantanen sivussa loukkaantumisen vuoksi vähintään neljä viikkoa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
