@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T11:29:58Z",
+  "updated": "2026-12-23T11:44:19Z",
   "entries": [
     {
       "updated": "2026-12-23T08:43:35Z",
@@ -1912,23 +1912,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-20T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "d7b94ecb533fd19fd3cda9ce1932ca57ff2d0c7086d5a7dd79b67158f16bed99",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-20T02:24:00+02:00",
       "urls": [
         {
@@ -2275,21 +2258,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T11:36:46Z",
-      "urls": [
-        {
-          "sign": "978db59002562fc3a526b2121b0df14ddf4c92372daf53231e3e6c1d277b9b92",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mikkelin nuoret suunnittelevat ja pyörittävät itse vanhan sähkölaitoksen kulttuurikeskusta – kaupunki rahoittaa remonttia",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-20T14:00:00+02:00",
@@ -7073,24 +7041,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T04:26:33Z",
-      "urls": [
-        {
-          "sign": "9598bd0033604381a6593a7dcf3d2a099d277ecfb761c107f35df0d0f3db0474",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Florida Panthersin kapteeni Aleksander Barkov venytti pisteputkensa kahdeksan ottelun mittaiseksi, Panthers hävisi St. Louis Bluesille 5–7",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T04:28:44Z",
@@ -13121,7 +13071,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T10:50:11Z",
+      "updated": "2026-12-23T11:34:24Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -14698,7 +14648,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T11:29:52Z",
+      "updated": "2026-12-23T11:35:17Z",
       "urls": [
         {
           "sign": "9c754e4759ac9e5bb0b0539af0699c0b8d4edd08981a6a5b9b0fe23691a0ff8b",
@@ -14707,11 +14657,9 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui alas todennäköisesti miehittämättömän ilma-aluksen Suomen ilmatilassa",
+      "title": "Ilmavoimat ampui keskiviikkona alas todennäköisesti miehittämättömän ilma-aluksen Suomen ilmatilassa",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
+      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -14912,6 +14860,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-23T11:44:19Z",
+      "urls": [
+        {
+          "sign": "f39ca6a22316d7bee362634153050127b5e219978e2bd30c9625d576b8bf2b53",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Googlen tytäryhtiö keskeyttää metsätyöt Haminassa luonnonsuojelujärjestön huolestuttua liito-oravista – LVV tutkii mahdollisia lakirikkomuksia",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T11:37:19Z",
+      "urls": [
+        {
+          "sign": "f490c112edcd9f7470dc3796f5a67c29e001d98b8fbcd1c4beddde42318107d9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Muusikko Sami Pitkämö kuoli äkilliseen sairauskohtaukseen Helsingissä – jätti Tanssii tähtien kanssa -ohjelman keväällä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T13:19:00+02:00",
+      "urls": [
+        {
+          "sign": "6235d4f993303ca854fb35cccb8b4ee6ec549242ac38733502cc90c4047fed86",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui alas droonin Pohjois-Pohjanmaalla keskiviikkona",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
