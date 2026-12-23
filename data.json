@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T07:00:00+02:00",
+  "updated": "2026-12-23T05:09:22Z",
   "entries": [
     {
       "updated": "2026-12-23T00:06:50Z",
@@ -1910,23 +1910,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-19T17:15:03Z",
-      "urls": [
-        {
-          "sign": "d5a26d813715c1d542b7d96445b49299b566e9993131f8e182769f67cd4bcd1e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ice Cage myy loppuun Helsingin areenan, kasvaa Suomen johtavaksi kamppailutapahtumaksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T22:32:00+02:00",
@@ -6928,21 +6911,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-21T15:36:28Z",
-      "urls": [
-        {
-          "sign": "f6bb625bdd14151facaff5d3d6bfc1fbfd700a5876922b4e993c99a4abac61f8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi etsii Helsingin Itäkeskuksessa kadonnutta 75-vuotiasta naista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-21T19:01:42Z",
       "urls": [
         {
@@ -6959,21 +6927,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T15:35:24Z",
-      "urls": [
-        {
-          "sign": "7271fe4f4fe84213303696917a3b9d8a212b3f4c29ff5bfdc2e388f36dddfc2e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yle jättää Joulupukki ja noitarumpu -elokuvan pois tv-ohjelmistosta tänä vuonna – taustalla ovat vanhentunut kuvasto ja osittain myös kritiikki saamelaiskuvauksesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T15:49:13Z",
@@ -14132,7 +14085,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T06:57:00+02:00",
+      "updated": "2026-12-23T07:01:00+02:00",
       "urls": [
         {
           "sign": "6f844499e92ca3eba9203e55dd7de9242aeff4b3cae4990f9933ce00affcb048",
@@ -14816,6 +14769,53 @@
       "title": "Dallas Starsin Mikko Rantanen sivussa loukkaantumisen vuoksi vähintään neljä viikkoa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T05:06:08Z",
+      "urls": [
+        {
+          "sign": "ac3658218b3e591eccbd7c9192a51e2ee006d7ade06f118f65a1916e5d571cca",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Eduskunnan kansanedustajat jakavat joulun alla kiertävää lahjapakettia, vaihtavat puoluerajojen yli kulkeneita kiitoksia",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T05:03:29Z",
+      "urls": [
+        {
+          "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehti seuraa keskiviikon joululiikenteen ruuhkia livepäivityksin",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T05:09:22Z",
+      "urls": [
+        {
+          "sign": "77721f23fcecc805adabd8598e6b18ddebd97ea9561752707847472e5a6e41da",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
