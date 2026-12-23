@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T18:28:00+02:00",
+  "updated": "2026-12-23T16:36:32Z",
   "entries": [
     {
       "updated": "2026-12-23T15:19:14Z",
@@ -688,7 +688,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-23T15:14:43Z",
+      "updated": "2026-12-23T16:36:32Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -698,7 +698,7 @@
         }
       ],
       "title": "Iltalehti seuraa Iranin sotaa ja Lähi-idän tilannetta",
-      "clickbaitiness": "Extremely Clickbaity",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -1837,21 +1837,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-20T11:11:00+02:00",
-      "urls": [
-        {
-          "sign": "ce339b83a2906321a9dfac20ca7703c9cda97c7966d445c44e37e1c51c7bc8ca",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tampereen kaupan vartija menehtyi takaa-ajon yhteydessä – poliisi ei epäile henkirikosta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-20T20:33:00+02:00",
       "urls": [
         {
@@ -2319,21 +2304,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-20T19:20:52Z",
-      "urls": [
-        {
-          "sign": "f0ae5e8cfae98ebc493cbd159521a5de4e7ae4bf0af1c08d0c42e8c3d5a68b31",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuusi SM-liigaseuraa ilmoitti uudesta jääkiekkosarjasta – SM-liigan puheenjohtaja pettyynyt",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-20T19:25:48Z",
@@ -7166,23 +7136,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T09:18:02Z",
-      "urls": [
-        {
-          "sign": "e8c31ea3fc12f6301819c79ec988683eb230691657bf0917909a59ebabf1ca73",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Norjan hovi julkaisi joulukuvan – Mette-Marit puuttuu kuvasta keuhkonsiirnon jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T09:20:13Z",
@@ -14873,6 +14826,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T16:35:20Z",
+      "urls": [
+        {
+          "sign": "a0cb7eae8ed89b1ad7c8d3fa897a66e3b86bfae01bb5673e81cf1de5652d323d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Norjan kruununprinssi Haakon kertoo Mette-Maritin keuhkonsiirrosta ja pelosta menettää puoliso",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T18:30:00+02:00",
+      "urls": [
+        {
+          "sign": "38d0ed08ba6f2f61f772d7b77c49b3f787b3c4eb418370cc7d97ddaf39f9773a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-23T16:30:10Z",
+      "urls": [
+        {
+          "sign": "e392dc7e77b4c754a2b2367cfd27a9f77ffc820246df46c09f23db6be5fa34c8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pelastusarmeija ja seurakunnat jakavat jouluruokalahjakortteja pienituloisille kasvavan avuntarpeen edessä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
