@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T07:46:01Z",
+  "updated": "2026-12-23T07:57:23Z",
   "entries": [
     {
       "updated": "2026-12-23T05:51:38Z",
@@ -2463,21 +2463,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T08:20:36Z",
-      "urls": [
-        {
-          "sign": "9cf7af6c75e69198706dad7a582b702817ffdd0870a587cd94877485af1f5d2e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Myymälävarasta seurannut vartija kuoli Tampereella – poliisi tutkii tapausta ryöstönä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-20T08:29:43Z",
@@ -7209,40 +7194,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T18:16:40Z",
-      "urls": [
-        {
-          "sign": "5d297cf7738f4cb51b1d52aa8849318cd942c53814475c8a1af9da5b38382760",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-21T18:18:21Z",
-      "urls": [
-        {
-          "sign": "bfcc12f78137512fd4d60d0c4c8626e434c861eb26275f3473b3acbc26053689",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuusi SM-liigaseuraa perustaa uuden sarjan – Kärpät jätettiin hankkeesta ulos",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T18:25:01Z",
@@ -12192,7 +12143,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T06:03:29Z",
+      "updated": "2026-12-23T07:45:55Z",
       "urls": [
         {
           "sign": "988f945746c809216b2cd2d5e82eca387e39d445c4aae8bea702e56fc08414a1",
@@ -12201,8 +12152,8 @@
           ]
         }
       ],
-      "title": "Fintraffic: Keskiviikko on joulun vilkkain menopäivä – liikenne vilkastuu puoliltapäivin",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Joulun menoliikenne vilkastuu keskiviikkona – Fintraffic varoittaa jäisistä teistä, poliisi valvoo liikennettä",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14862,6 +14813,53 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T07:57:23Z",
+      "urls": [
+        {
+          "sign": "860e09b49a2b1f03b2ad80868fb8572f17b51e7b3b2442bb832dd253987171c9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Alko vaatii kuittia viallisten tuotteiden palautuksesta 1.1.2027 alkaen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T07:48:38Z",
+      "urls": [
+        {
+          "sign": "41f12d9e55b1d299637e8a38f90f79f344ce1050b7a9a73fde3fa8a11f87b23c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hollannin pikaluisteluliitto yritti lahjoa puolalaista olympiamitalistia pois Torinon olympialaisista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-23T07:54:10Z",
+      "urls": [
+        {
+          "sign": "63eadd23fc00cb15ff631334a02e7a28e9ef0a2eb7c670991e9c78833588b82f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Itä-Uudenmaan käräjäoikeus antaa tänään tuomionsa Vantaan vankilan henkilökunnan vastuista matkasellimurhassa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
