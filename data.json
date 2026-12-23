@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T03:40:04Z",
+  "updated": "2026-12-23T06:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-23T00:06:50Z",
@@ -1989,23 +1989,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T20:00:00+02:00",
-      "urls": [
-        {
-          "sign": "1ba6674d28a7bf7fc3ce9e395f59906d3b36e93cce490f012f6dc60b95db84fc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-19T18:05:02Z",
       "urls": [
         {
@@ -2416,21 +2399,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T04:33:19Z",
-      "urls": [
-        {
-          "sign": "0e0027830e958d49c3eba0d1ac56702dde77333d58ad40593f63493444c5fafc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmatieteen laitos: Sää pysyy laajalti sateisena, lämpötilat etelässä 0–5 astetta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-20T11:07:26Z",
@@ -14794,6 +14762,38 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T06:00:00+02:00",
+      "urls": [
+        {
+          "sign": "d81e3cc8f3c977d2d357c4305e3dee52b9c56e1a75cc52ac9c0f489b59b85487",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-23T03:48:10Z",
+      "urls": [
+        {
+          "sign": "911e9a57fc9855bb731dc16cae2b5a581bbd1d3a5d1c451fb043fa8b3990894e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump tapasi Israelin uuden pääministerin Eisenkotin – asialistalla Iran ja mielenosoitukset",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
