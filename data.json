@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-22T22:12:18Z",
+  "updated": "2026-12-22T23:58:02Z",
   "entries": [
     {
       "updated": "2026-12-22T16:18:33Z",
@@ -1993,21 +1993,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-19T15:36:31Z",
-      "urls": [
-        {
-          "sign": "9834291c9499e80695e8580c0158c0fa1343bc30b778e7142ae5e158efa60665",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "THL: Influenssa A:n tartuntamäärät nousevat Suomessa – epidemiakynnys ylitetty",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-19T18:00:00+02:00",
@@ -6928,21 +6913,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T13:39:51Z",
-      "urls": [
-        {
-          "sign": "3d2901c37723a6d3f78f68eb6ce55c1649db18fd56637e646071d6d131341060",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Teemu Suninen ajaa ensi kaudella Rally1-luokassa Škoda-tallissa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-21T13:28:53Z",
@@ -14806,6 +14776,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-22T23:58:02Z",
+      "urls": [
+        {
+          "sign": "c5efc599b9023bf19849909a693338b45de17ea1ae14c921bf8cf2b72585f9b3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin piilottaa sotilastukikohtia valemetsillä Yandex-kartoissa sabotaasin pelossa",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-22T23:55:28Z",
+      "urls": [
+        {
+          "sign": "ad68ddc1a0934c0b03469f3a457d13e2938404edb0ff9fbf8dfa75a2873f515d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump ja Israelin pääministeri Eisenkot tapasivat Floridassa – Trump: ei välitöntä suunnitelmaa Iranin sotatoimista",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
