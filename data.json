@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-23T07:11:11Z",
+  "updated": "2026-12-23T07:28:43Z",
   "entries": [
     {
       "updated": "2026-12-23T05:51:38Z",
@@ -1912,23 +1912,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-19T21:00:00+02:00",
-      "urls": [
-        {
-          "sign": "a270a86a433a1db91a1e19a2e62ed34cfc29cef84cad25b96cb61875f470acf1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-19T21:05:00+02:00",
       "urls": [
         {
@@ -2202,21 +2185,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-20T03:32:35Z",
-      "urls": [
-        {
-          "sign": "d638bd402f30427872022acdf396a22ae6a84603a90c56dcebeae7954022d052",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yle vertaili K- ja S-ryhmän kauppahintoja: Prisma on edullisin, pienet kaupat kalliimpia",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-20T03:58:03Z",
       "urls": [
         {
@@ -2480,21 +2448,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-20T08:13:28Z",
-      "urls": [
-        {
-          "sign": "2faed2c1058d0a7fea8e42cfedb876a6b75475e6da1a5bbb12dc2e9c8ce280e2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Entinen NHL-maalivahti Antti Niemi on kuollut 43-vuotiaana",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-20T10:28:00+02:00",
@@ -13879,7 +13832,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T09:02:00+02:00",
+      "updated": "2026-12-23T09:25:00+02:00",
       "urls": [
         {
           "sign": "92e5187b38a4b48f9b848abdc39265377872447b1e2130b136a32604615b19bf",
@@ -14849,6 +14802,68 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T07:27:33Z",
+      "urls": [
+        {
+          "sign": "3b6598f0e082560ab988580f57b9cf42a4df497d6afdc27899351b00d5b6d998",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Statistics Finland Reports Housing Prices Drop 2.8% Year-on-Year in November",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle news"
+    },
+    {
+      "updated": "2026-12-23T07:28:43Z",
+      "urls": [
+        {
+          "sign": "56a46927b2d468c1804717ea8ca249c913ce83fa426510558c16d55a8fcef6d3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump hakee ulospääsyä Iranin sodasta, Eisenkot pyrkii parantamaan Israelin suhdetta Yhdysvaltoihin",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-23T07:26:48Z",
+      "urls": [
+        {
+          "sign": "55067fa95d9acd8fcbee4348eb13edf0a41b6b9b6ea0168e12d966c14abd796b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tapaninpäivänä Suomeen saapuu vesisade ja lämpötilat nousevat plussalle",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-23T09:28:00+02:00",
+      "urls": [
+        {
+          "sign": "6a5271d29bd2f7f318248415d1664e230da9dff3474a216705944f48cba5d39c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin Tuomaan markkinat keräsi ennätykselliset 717 000 kävijää",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
