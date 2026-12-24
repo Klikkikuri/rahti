@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T15:14:11Z",
+  "updated": "2026-12-24T15:30:21Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1910,21 +1910,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T08:57:05Z",
-      "urls": [
-        {
-          "sign": "1b754cc76410fa8ba7a1775682828c416b648b72455f3aa682e2a49c26e49832",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "LVV: Parolan työtapaturmassa pudonneen työntekijän turvaköysi ei ollut kiinnitettynä valjaisiin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T08:54:52Z",
@@ -9665,7 +9650,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-24T11:26:30Z",
+      "updated": "2026-12-24T15:25:38Z",
       "urls": [
         {
           "sign": "9c754e4759ac9e5bb0b0539af0699c0b8d4edd08981a6a5b9b0fe23691a0ff8b",
@@ -9674,8 +9659,8 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui keskiviikkona alas todennäköisen miehittämättömän kohteen Suomen ilmatilaan",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Ilmavoimat ampui keskiviikkona alas todennäköisesti miehittämättömän kohteen Suomen ilmatilaan",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14041,7 +14026,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-24T10:59:24Z",
+      "updated": "2026-12-24T15:30:21Z",
       "urls": [
         {
           "sign": "0a34d3539e1de0ecd1e32eacca954441f8d6380e19bfa4645c140ed56827f78d",
@@ -14050,9 +14035,11 @@
           ]
         }
       ],
-      "title": "Hurstin joulujuhlaan Helsingissä kertyi kortteleiden mittainen jono, yleisöä 2 124 henkeä",
+      "title": "Hurstin joulujuhla Helsingissä keräsi 2 124 kävijää",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14927,6 +14914,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T15:21:58Z",
+      "urls": [
+        {
+          "sign": "35d98d7a20ff77c6aaee6f7f5b483ef15567fb4929bf0a0d7d979b2828778cfc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hurstin joulujuhlaan mahtui tänä vuonna 2 600 vieraata – Heikki Hursti arvosteli hallituksen leikkauksia ja kysyi, miksi Suomessa on niin paljon vähävaraisia",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
