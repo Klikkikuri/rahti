@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T15:30:21Z",
+  "updated": "2026-12-24T17:32:00+02:00",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1955,21 +1955,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T11:35:00+02:00",
-      "urls": [
-        {
-          "sign": "c6bef31141b4c415161e38a4243509ee3ee49c607f9e5df19d70a931806feb25",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi varoittaa Espoon kauppakeskuksissa kohdanneista lompakkovarkauksista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T11:41:00+02:00",
@@ -14929,6 +14914,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T17:32:00+02:00",
+      "urls": [
+        {
+          "sign": "52be7e0484544a5305017b11c9700363a0aa0434922e082f491d0e38fffeb227",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
