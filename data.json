@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T07:45:23Z",
+  "updated": "2026-12-24T08:00:15Z",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -2251,23 +2251,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T08:14:05Z",
-      "urls": [
-        {
-          "sign": "24922b35f935768ea46cbd79dc2b8edb3ad924b84fd6de9a7e196c695d9231d8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Turun satamassa pakeneva auto osui tullimieheen — poliisi pidätti epäillyn murhan yrityksestä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T10:56:29Z",
@@ -7809,23 +7792,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T17:48:27Z",
-      "urls": [
-        {
-          "sign": "d8e6ef53285555ebe524e1bb53b461e5bbcbd7e834196e72da00ce8adfd71d93",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jokerien johto julkaisi videon uudesta jääkiekkosarjasta: \"Enemmän kysymyksiä kuin vastauksia\"",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T19:47:00+02:00",
       "urls": [
         {
@@ -7856,21 +7822,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T17:57:32Z",
-      "urls": [
-        {
-          "sign": "59f5be5347a5d8d4ea1d57859dd9ef0a1a9df8c8860193adea6d6badc771d23f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Armenian turvallisuusneuvoston johtaja kysyi Venäjältä suoraan, aikoiko maa hyökätä Armeniaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T17:47:13Z",
@@ -14350,7 +14301,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T09:42:00+02:00",
+      "updated": "2026-12-24T09:47:00+02:00",
       "urls": [
         {
           "sign": "562a6b73a6a397df7b58914b98d27044948bccb847ba750b160dabed36275b77",
@@ -14359,8 +14310,8 @@
           ]
         }
       ],
-      "title": "Suomalaiset viranomaiset ovat löytäneet alas ammutun kohteen osia Pyhäjärvellä – Rajavartiolaitos aloitti esitutkinnan",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Ilmavoimat ampui alas kohteen Pyhäjärvellä – osia löydetty ja Rajavartiolaitos aloitti esitutkinnan",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14909,6 +14860,53 @@
       ],
       "title": "Ylen joulupukin lähetys: Tontun nuorisoslangi hämmensi Joulupukkia",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T07:45:00Z",
+      "urls": [
+        {
+          "sign": "e3357d91e3b8d0a0b8977b152a23fc9778b8303612104b2f6e5b7489c62d9fdd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jouluähky voi pahentaa sydänsairauksia ja aiheuttaa ummetusta – gastroenterologi Samuli Nissinen kertoo",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T08:00:15Z",
+      "urls": [
+        {
+          "sign": "6d5523fae08eaf85aecd2c1b5ca892bfcc2c4d002cd18bf2f75d9f3cc270b94d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Autoliikkeen myyntipäällikkö tuomittiin yli 213 000 euron törkeästä kavalluksesta ja petoksesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T07:47:33Z",
+      "urls": [
+        {
+          "sign": "ac7cba57b112c389c0690affddbe4c66eebe77826b5422bb7e5ec39a6c43ec05",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Joulu on monelle raskas aika – kriisipalvelut ovat auki Stea-leikkauksista huolimatta",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
