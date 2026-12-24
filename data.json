@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T09:38:23Z",
+  "updated": "2026-12-24T09:59:20Z",
   "entries": [
     {
       "updated": "2026-12-24T09:24:31Z",
@@ -7893,23 +7893,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-22T19:25:04Z",
-      "urls": [
-        {
-          "sign": "68c35af45541ea776a8137ca55ae755bdc1ae817e9f227aaa011e6f1694000e6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kim Sainio kommentoi Makwan Amirkhanin oikeudessa esitettyä vanhaa radiohaastattelua",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T21:31:18Z",
       "urls": [
         {
@@ -9070,7 +9053,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T08:45:55Z",
+      "updated": "2026-12-24T09:55:38Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -9079,11 +9062,10 @@
           ]
         }
       ],
-      "title": null,
-      "clickbaitiness": null,
+      "title": "Iltalehti aloittaa joulunvieton liveseurannan – liikenne, tapahtumat ja lukijavinkit",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
+        "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
     },
@@ -14698,7 +14680,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-24T09:02:52Z",
+      "updated": "2026-12-24T09:52:13Z",
       "urls": [
         {
           "sign": "a3e60eeceefab69a472ad9335b82b6541fe7b25e94af619b194e1c9b72b3a5c1",
@@ -14707,8 +14689,8 @@
           ]
         }
       ],
-      "title": "Ukrainan presidentti Zelenskyi ehdottaa Venäjän kanssa solmitun aselevon pidentämistä kahdeksi viikoksi",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Ukrainan presidentti ehdottaa aselevon pidentämistä kahdeksi viikoksi, Venäjä syyttää Ukrainaa tulitauon rikkomisesta",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14911,6 +14893,38 @@
       "title": "Kotus kertoo joulupukin nimen alkuperästä ja historiallisesta perinteestä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T09:46:47Z",
+      "urls": [
+        {
+          "sign": "06747834e86280b0d6d50c87defe7b390d1f30dcd718cf31bb57ead24ed325f1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Finnish Border Guard investigates object shot down by Air Force",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle news"
+    },
+    {
+      "updated": "2026-12-24T09:59:20Z",
+      "urls": [
+        {
+          "sign": "24bd6a0e319acab91e7e20eb093ad02f00d9f09a5411541bba41324a6f62e088",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Havukkamäen operaatio joulun alla synnytti sosiaalisessa mediassa Joulupukki-vitsejä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
