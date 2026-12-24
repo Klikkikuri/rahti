@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T19:36:03Z",
+  "updated": "2026-12-24T20:00:11Z",
   "entries": [
     {
       "updated": "2026-12-24T16:47:16Z",
@@ -8178,23 +8178,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-23T08:01:47Z",
-      "urls": [
-        {
-          "sign": "564b2cbd9b2c8aee948c8cdd5dd56716d353c0866a4b4343e7071184b2c40f6e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T08:08:06Z",
       "urls": [
         {
@@ -14921,6 +14904,21 @@
       ],
       "title": "Oulun käräjäoikeus tuomitsi pyhäjärveläismiehen vahingonteosta luvattomasta ojankaivuusta, joka vaurioitti yksityistietä",
       "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T20:00:11Z",
+      "urls": [
+        {
+          "sign": "24537bb1556ea2d71fff13194b51e8e9c913da76d8b1eaa340eff9067e86a4f4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmatieteen laitos: Joulun sää jakautuu etelän sateeseen ja pohjoisen pakkaseen",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
