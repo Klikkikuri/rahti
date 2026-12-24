@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T13:11:34Z",
+  "updated": "2026-12-24T13:29:33Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1929,23 +1929,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-21T09:00:00+02:00",
-      "urls": [
-        {
-          "sign": "e3216c56930b96f9b1cdff572b62be7a971857f1d2bce91c30f8bf2afb8e9864",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T10:00:00+02:00",
       "urls": [
         {
@@ -2752,23 +2735,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T13:01:00Z",
-      "urls": [
-        {
-          "sign": "a70623783ee05f140293cb78b2d5ed4486de7d141182c0881860a8baa14e052e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Niko Saarinen kävi tutustumassa uuteen Big Brother -taloon ennen kauden alkua 27. joulukuuta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T13:04:31Z",
@@ -7785,21 +7751,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T00:00:28Z",
-      "urls": [
-        {
-          "sign": "3f66b7868d8a6076a6ba28106e1e762767abdfa5551a6794dc0a803c8300248d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehden horoskooppi tarjoaa pohdittavaa ja elämäntilannevinkkejä kaikille Eläinradan merkeille",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T02:00:00+02:00",
       "urls": [
         {
@@ -7926,21 +7877,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T01:43:02Z",
-      "urls": [
-        {
-          "sign": "dac7d4ef9212c49b3dfeafd2823473d8e6eb0bc96d74045bc8ced2b14ee3e3e3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HS-gallup: Sdp nousi Uudenmaan kärkipuolueeksi, Kokoomus menetti kannatusta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T01:45:24Z",
@@ -14927,6 +14863,70 @@
       "title": "Kansanedustaja Jarno Limnell: 'Kyllä tässä on jouluna rakkautta ilmassa' – uusi kumppani esiteltiin Instagramissa",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T13:27:02Z",
+      "urls": [
+        {
+          "sign": "fd9dcfd4f9d6d926f5cf4673c18b3ebc30605df6b0ee47b5e94de8853960f2b2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui alas tunkeutuneen kohteen; Mikko Hyppönen arvioi toimintahäiriön aiheuttaneen poikkeaman",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T13:29:33Z",
+      "urls": [
+        {
+          "sign": "cfe7a667fcb78d63b2db4a7de0886271fe0d867c7ba52e5240cd2af962bd1a12",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Viisi faktaa joulun suosikkielokuvasta The Holiday",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T15:23:00+02:00",
+      "urls": [
+        {
+          "sign": "a1c2b7c237d290283a4daa3850092b3ecf8d54383f8d75aa61a9034e9939c7c1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T13:20:19Z",
+      "urls": [
+        {
+          "sign": "712fa95a192e0ec264a78346f9f7582a344f227889c155b38c04c88448011086",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iida Vainio aloitti kilpajuoksun Helsingin Kilpa-Veikoissa, vähensi julkisuutta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
