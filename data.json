@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T13:29:33Z",
+  "updated": "2026-12-24T13:38:37Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1852,23 +1852,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-21T09:17:00+02:00",
-      "urls": [
-        {
-          "sign": "fff929f7015e7c58c72bf8ba2386a75f273f7b3ebabb715235ffbac57360e64d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T17:53:00+02:00",
       "urls": [
         {
@@ -1961,23 +1944,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T08:45:14Z",
-      "urls": [
-        {
-          "sign": "b98a56f207bf13eaf2f179786eb358aa355c9238011ae68ceb2fb7061645ee09",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Turun satamassa tarkastuksesta paennut mies osui autolla tullimieheen – poliisi tutkii murhan yrityksenä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T11:00:00+02:00",
@@ -7877,21 +7843,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T01:45:24Z",
-      "urls": [
-        {
-          "sign": "22e00fa8c5c874c344212a7c647fccccc941f8e92f88440581b9d55019ee9d83",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Clint Eastwood kuoli 96-vuotiaana",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T09:25:00+02:00",
@@ -14928,6 +14879,53 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T13:33:33Z",
+      "urls": [
+        {
+          "sign": "bc05ba5a9326309313a6134b2dd5253bec6a6c2794060c0e227b7242f45242f7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Presidentti Alexander Stubb vieraili Heikki Hurstin järjestämässä joulujuhlassa Helsingissä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T15:32:00+02:00",
+      "urls": [
+        {
+          "sign": "9d9605670ae8022feb430dedc192191121e182d05c8940740e0328f7e4f221fb",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Zelensky armahti Ukrainassa vangitun Roope Mustosen; vapautuminen odotetaan jouluaattona",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T13:38:37Z",
+      "urls": [
+        {
+          "sign": "86d849835a979ed039fbb4d6b18483472cdc45e1f002a9a706114b8377c77d78",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "BBC listasi seitsemän tämän vuoden tieteellistä löytöä ja läpimurtoa: pienistä hiukkasista uusiin lajeihin",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
