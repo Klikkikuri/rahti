@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T14:11:23Z",
+  "updated": "2026-12-24T14:28:06Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1927,21 +1927,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-21T10:53:00+02:00",
-      "urls": [
-        {
-          "sign": "bc56c01c19bc7085969ec385b5c2211265e44cd0b6848a9f4903482a5b0fae27",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäjä vahvistaa Ukrainan käyttäneen ballistista ohjusta Moskovan iskussa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T08:57:05Z",
       "urls": [
         {
@@ -2772,21 +2757,6 @@
       ],
       "title": "Kela tiedottaa häiriöstä yleisen tuen ja asumistuen hakemuksissa – määräaika joulutukeen 21.12 kello 18",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T13:16:10Z",
-      "urls": [
-        {
-          "sign": "e1ceb9c91da2c65eef48cc397c1fde8dde555cec69eeb6d819b87688b8732dff",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi epäilee 17-vuotiasta tapon yrityksestä ja pahoinpitelystä Turussa",
-      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -7976,23 +7946,6 @@
       "title": "Helsingin kaupungin tutkimus: Pääkaupunkiseudun yhdeksällä asuinalueella yli puolet ulkomaalaistaustaisia",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T04:01:44Z",
-      "urls": [
-        {
-          "sign": "51e425ed1e19aa16c202fbbd417163289e59ec0b21bb0df5e394dea49253e615",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14916,6 +14869,55 @@
       "urls": [
         {
           "sign": "9cc45276b56bf526bbdc2aec1917ccdf7075f3eceb77364e55f07d2b821c08d7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T14:28:06Z",
+      "urls": [
+        {
+          "sign": "4f24a7c3d4384dfd1ddc4b701125b88f906aa56e2ed4666273cdfeba2f3a3a6e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HS: Ukrainan presidentti Zelensky armahti suomalaisavustajan, joka vapautuu todennäköisesti torstaina",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T14:15:00Z",
+      "urls": [
+        {
+          "sign": "6d1120f5d890d9d623baeb0ec504fbffec0a1435aa655c6afad6d5235e278589",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "K-Raudan kauppias neuvoo laimentamaan oluen ja tuoksut löylyveteen ennen kiukaalle kaatamista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T16:24:00+02:00",
+      "urls": [
+        {
+          "sign": "bada590d3a04c1242c1b2494a0a41cd869e3b81859dbc12134e87f75fe3c8d3f",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
