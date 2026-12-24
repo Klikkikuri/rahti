@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T14:00:00Z",
+  "updated": "2026-12-24T14:11:23Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1912,40 +1912,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-21T10:00:00+02:00",
-      "urls": [
-        {
-          "sign": "0e20ace961a61cb3d46b177a9407364e2431bc3a8ded972ad1a25910c57ee7b0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T10:15:00+02:00",
-      "urls": [
-        {
-          "sign": "962f69847fba09de620ef31619e7fcdb3d0fe28cf7060c75000f79c40b865517",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukijan mielipide: ICT-asiantuntija toivoo Yotpon-tietovuodon herättävän keskustelua henkilötietojen käsittelystä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T11:00:00+02:00",
       "urls": [
         {
@@ -2731,24 +2697,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T13:13:35Z",
-      "urls": [
-        {
-          "sign": "90374791307423e8857f1be5e89be3a81a9c8c54c86db67f6da6fac73619cf00",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T13:03:28Z",
@@ -7905,21 +7853,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T03:30:53Z",
-      "urls": [
-        {
-          "sign": "4a4f8277b18207377da45285093168ed562ee6e2011e5c223884021801e9b5e3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehti kokoaa joulun tv-ohjelmiston 2026: elokuvat, sarjat, urheilu, perinteet koko viikolle",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T03:36:45Z",
@@ -14928,6 +14861,72 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T14:06:00Z",
+      "urls": [
+        {
+          "sign": "44c55647728f0452a7a455418921c7eb2c0e2a8bf17d3469e0df0691077ce0d4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oopperalaulaja Waltteri Torikka valmistaa itse rosépippurikraavilohen ja pitää taukoa kiireisen joulukiertueen jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T14:11:23Z",
+      "urls": [
+        {
+          "sign": "4a4071ef42dff10b5f8e5c1f1bd19290a46cb682ace26e16063753768dec5bd8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HSY jakaa ohjeet joulujätteen lajitteluun: Lahjapaperit sekajätteeseen, sähkölaitteet romukeräykseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T16:00:00+02:00",
+      "urls": [
+        {
+          "sign": "3379b4766b00e7768348155fa3a3a7308bb48eef4fa14efdae83330023bebfd6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T16:06:00+02:00",
+      "urls": [
+        {
+          "sign": "9cc45276b56bf526bbdc2aec1917ccdf7075f3eceb77364e55f07d2b821c08d7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
