@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T03:00:05Z",
+  "updated": "2026-12-24T03:29:07Z",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -2127,21 +2127,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T05:25:59Z",
-      "urls": [
-        {
-          "sign": "c4ab0b1d8d17816b17b98ea7be761fdd29d69e6f593d92b74ddb5b2476ead9c0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oura-sormusten mittaukset: päättäjäispäivä ja Black Friday nostivat stressiä, juhlapäivät lyhensivät unia",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T05:23:55Z",
@@ -14887,6 +14872,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-24T03:29:07Z",
+      "urls": [
+        {
+          "sign": "9388df081e720fd99ab9d4c3d27e13d8e7728ba88fafdf2633c94334fff9f836",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi: Raahessa näpistys muuttui ryöstöksi – epäilty yritti purra kauppiaan",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
