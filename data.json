@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T07:00:26Z",
+  "updated": "2026-12-24T07:15:18Z",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -7775,21 +7775,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T16:45:28Z",
-      "urls": [
-        {
-          "sign": "fb738b363d91660ea42dbc40ace8757d7dd153771589bf7323587974c86350e4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Joulukeräyksissä lahjojen arvo pienentynyt: järjestäjille aiheutui lisätyötä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T17:02:17Z",
       "urls": [
         {
@@ -7835,21 +7820,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T17:01:47Z",
-      "urls": [
-        {
-          "sign": "8205e0cf66a146da9bd93686e0c71602804e3e111f12c032d4b287a619a68cb6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sveitsiläinen toimittaja Klaus Zaugg arvostelee Olli Jokisen valmennustyötä ja kyseenalaistaa tämän motivaation Biel-Biennen viiden tappion jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T19:25:00+02:00",
@@ -13883,7 +13853,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T20:35:09Z",
+      "updated": "2026-12-24T07:08:41Z",
       "urls": [
         {
           "sign": "3726032595c3f6424a21cee33317ad3767e9ccec53df0c3310880030043793b7",
@@ -13892,7 +13862,7 @@
           ]
         }
       ],
-      "title": "Kiekko-Vantaa järjestää muistotilaisuuden Antti Niemelle 28. joulukuuta",
+      "title": "Kiekko-Vantaa järjestää Antti Niemelle muistotilaisuuden 30. joulukuuta",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
@@ -14897,6 +14867,39 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T07:10:21Z",
+      "urls": [
+        {
+          "sign": "afb91dac214f9bb94e86abb764bae3f4a20b4dcb07d17e473ced8698fd5a1235",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ruokavaikuttaja Anni Paakkunainen jakaa vinkkejä edulliseen joulupöydän kattamiseen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T07:15:18Z",
+      "urls": [
+        {
+          "sign": "fb0ef022b626076fec1e1ef90624f82333f59d03ccc1846b0e98997eaf1a5435",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lätkäpodi: Yhdysvaltain alle 20-vuotiaiden jääkiekkomaajoukkue ennakkosuosikki MM-kisoissa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
