@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T08:24:53Z",
+  "updated": "2026-12-24T10:42:00+02:00",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -2296,23 +2296,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T08:42:09Z",
-      "urls": [
-        {
-          "sign": "1ded611aa61110ae823406d581b5e299dc5761cda606eb84f3a3c2e3c9d6c2f6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Huomenta Suomi järjestää äänestyksen joulupöydän inhokkiruoista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T09:00:35Z",
@@ -7850,21 +7833,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T18:19:04Z",
-      "urls": [
-        {
-          "sign": "df77ea4bec4a5b190ed8965273a306d2a90a354aa7a07638f0a2741dcf3e27bd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yle Areenasta poistui maanantaina joulusarja Aikuisen naisen joulukalenteri – Ylen tuottaja pahoittelee sopimusaikataulun unohtumista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T20:20:45Z",
       "urls": [
         {
@@ -10921,7 +10889,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T19:27:50Z",
+      "updated": "2026-12-24T08:39:06Z",
       "urls": [
         {
           "sign": "9c754e4759ac9e5bb0b0539af0699c0b8d4edd08981a6a5b9b0fe23691a0ff8b",
@@ -10930,7 +10898,7 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui alas todennäköisen droonin Suomen ilmatilaan Pihtiputaan lähellä",
+      "title": "Ilmavoimat ampui alas todennäköisen miehittämättömän ilma-aluksen Suomen ilmatilaan",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -12268,7 +12236,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T15:25:48Z",
+      "updated": "2026-12-24T08:30:57Z",
       "urls": [
         {
           "sign": "de33d3dc0fb2ec1febf53b78d9a0211f235742b09c7a029bacdcdf9883158a97",
@@ -14156,7 +14124,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T09:47:00+02:00",
+      "updated": "2026-12-24T10:42:00+02:00",
       "urls": [
         {
           "sign": "562a6b73a6a397df7b58914b98d27044948bccb847ba750b160dabed36275b77",
@@ -14166,7 +14134,7 @@
         }
       ],
       "title": "Ilmavoimat ampui alas kohteen Pyhäjärvellä – osia löydetty ja Rajavartiolaitos aloitti esitutkinnan",
-      "clickbaitiness": "Not Clickbait at all",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14922,6 +14890,36 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T08:38:22Z",
+      "urls": [
+        {
+          "sign": "da36d27e5d12c23a40d09a9999808fae43e396b24719b162f12304aa6e8d36ec",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Turkin ensimmäinen naispäävalmentaja miesten jalkapallossa Zeynep Mestan vastaa kritiikkiin: ”Kritiikki johtuu sukupuolestani”",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T08:41:21Z",
+      "urls": [
+        {
+          "sign": "aab0af302d54acdd58ac14601fcb4af707f8a628cb06ec7987d368bd79c8225f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Miss Suomi Matilda Wirtavuori kihlautui kreikkalaisen Apostolosin kanssa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
