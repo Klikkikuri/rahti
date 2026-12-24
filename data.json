@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T17:32:00+02:00",
+  "updated": "2026-12-24T15:59:23Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1927,21 +1927,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-21T09:00:35Z",
-      "urls": [
-        {
-          "sign": "e5188dab5ee133505b02be7803782eb44106d51732ef08601c54475ea38a1ecc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Teknologiateollisuuden 100-vuotissäätiö myöntää 16 miljoonaa euroa avaruustutkimukseen ja kvanttitietokoneiden laboratorioon",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-21T09:11:11Z",
       "urls": [
         {
@@ -1955,23 +1940,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T11:41:00+02:00",
-      "urls": [
-        {
-          "sign": "2e1dafe859695a2cee33302d8ff6824e6c11c136ecececc9c482df83eab6e007",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Turun satamassa tarkastuksesta paennut mies osui tullimieheen ja on pidätetty murhan yrityksestä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T09:41:28Z",
@@ -1989,21 +1957,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T11:45:00+02:00",
-      "urls": [
-        {
-          "sign": "9cee1079c138e10cda6bdaf7d1953dc17e8eaf8b1fafcb10e22682e5699223dc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lauri Rantala: Joulun vietot eivät ole kristittyjen yksinoikeus, vaan sen juuret ulottuvat kristinuskoa vanhemmaksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T09:58:06Z",
@@ -7997,21 +7950,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T04:48:49Z",
-      "urls": [
-        {
-          "sign": "9a942ddd99b8a03f7af9290a5ac080de50edf56be137eae48631876faf71cc4a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump jakoi muistopostauksen Clint Eastwoodista ja viittasi Eastwoodin kritiikkiin Obamalle",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T07:00:00+02:00",
@@ -14920,6 +14858,68 @@
       "urls": [
         {
           "sign": "52be7e0484544a5305017b11c9700363a0aa0434922e082f491d0e38fffeb227",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T15:59:09Z",
+      "urls": [
+        {
+          "sign": "58fd8f5f90883d4bd7e1e7dd69d499ad1c1103fc58aa76e095bfc21dd58879ae",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui alas tunnistamattoman kohteen Pohjois-Pohjanmaalla – todennäköisesti drooni tai ohjus",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T15:59:23Z",
+      "urls": [
+        {
+          "sign": "bd745cb6c754d0778187270c6f26cd43dc146f3afc506e16d5947f8a237d6b4e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Isäni on Turbomies -elokuvan tähti Phil Hartman murhattiin – muut näyttelijät kokivat vastoinkäymisiä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T17:58:00+02:00",
+      "urls": [
+        {
+          "sign": "7c5630bf72bc6d977372a933723d201dd830626fa26a1c26c101a38e0ecdaa60",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin poliisi otti kiinni vasaraa heiluttaneen miehen raitiovaunusta Jätkäsaaressa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T17:44:00+02:00",
+      "urls": [
+        {
+          "sign": "41be125c02cbec0ed9eb696666d3ffb819d1be3c61423ae514f2144cab962f2d",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
