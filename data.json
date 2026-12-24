@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T14:28:06Z",
+  "updated": "2026-12-24T16:45:00+02:00",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1912,21 +1912,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-21T11:00:00+02:00",
-      "urls": [
-        {
-          "sign": "84b57b08b865a3ce68d5696467294ce4fbed239f333b78741c0bfeb98e261478",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tanskan pääministeri Mette Frederiksen kiristää maahanmuuttolinjaa, jakaa Euroopan sosialidemokraatteja",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T08:57:05Z",
       "urls": [
         {
@@ -1940,23 +1925,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T11:00:00+02:00",
-      "urls": [
-        {
-          "sign": "dc2beb9e1a0622b5e2cea5de17c5fc7f106c4b4ad0c4879477b3cf5731e1d2c3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T08:54:52Z",
@@ -7932,21 +7900,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-23T04:02:05Z",
-      "urls": [
-        {
-          "sign": "df0cb4a96c23e29fc7580b7223994b0e8a8d90eee0d25dc2ab1e5250739cc979",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin kaupungin tutkimus: Pääkaupunkiseudun yhdeksällä asuinalueella yli puolet ulkomaalaistaustaisia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T04:04:00Z",
@@ -14929,6 +14882,53 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T16:45:00+02:00",
+      "urls": [
+        {
+          "sign": "417ee755adf66948cc476a3bddd0974c2cc08515001c0c9240acefa89c51bd94",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Eversti evp. Kai Tolkki: Maanpuolustus nojaa yhteiskunnan henkiseen pohjaan ja kansalaisten luottamukseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T16:34:00+02:00",
+      "urls": [
+        {
+          "sign": "77edd8eb3487eae8cb1ddc000cd4b82e04690c945b03bb176c8fe026b0affd9f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HUS määrää synnyttäjät käyttämään autoa tai taksia Naistenklinikan ja perhehotellin välillä potilasturvallisuuden vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T14:42:05Z",
+      "urls": [
+        {
+          "sign": "289de72a66948e0a8b0e91aa99618228d13afa7bf9a9a022649bd0c843c6c40d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Joensuun varhaiskasvatuksen työntekijät kritisoivat joululahjaksi saamiaan pyykinpesuainelahjakortteja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
