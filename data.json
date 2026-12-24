@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T12:10:36Z",
+  "updated": "2026-12-24T12:16:49Z",
   "entries": [
     {
       "updated": "2026-12-24T09:24:31Z",
@@ -1929,23 +1929,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-21T08:46:00+02:00",
-      "urls": [
-        {
-          "sign": "a0e85cb222df6453229e883e94f051046a0fd682ce449b460e4c438e9f427f93",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T09:00:00+02:00",
       "urls": [
         {
@@ -1960,21 +1943,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T08:50:00+02:00",
-      "urls": [
-        {
-          "sign": "554d1aaa3f8d67493c83e604de1db2fe01e95c32e1a3881e880a3fdd00d7f4f8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suuri kansainvälinen tutkimus osoittaa: Parisuhde lisää elämäntyytyväisyyttä vain, jos se on hyvä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -7595,21 +7563,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T21:31:18Z",
-      "urls": [
-        {
-          "sign": "0a39866d317735d6afdd3bf4a4cafebed7efbe4fe800cecf4f73a156e91a1e22",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Olli Jokisen Biel-Bienne hävisi Davosille – Lauri Marjamäen Zug nousi Sveitsin NLA:n kakkoseksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T19:39:24Z",
@@ -14931,6 +14884,51 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T14:16:00+02:00",
+      "urls": [
+        {
+          "sign": "c5ed7539c0c931135d35eab11b08c2b5b752cc7dd132164d20e7600d63852317",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ukraina ja Venäjä syyttävät toisiaan joulutulitauon rikkomisesta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T14:15:00+02:00",
+      "urls": [
+        {
+          "sign": "be099076fac8a2922c1123409fadeac7202be996f2a33a514f527255f15e53f0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin jouluaatto: Kotiharjun saunan jono ja Hurstinavun juhla vetivät puoleensa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T12:16:49Z",
+      "urls": [
+        {
+          "sign": "553876fddf3b52ee2efed96dee61b9006d490e5c563070acb2eb3c2cc12c370b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yle dubbasi Disney-klassikot joululähetyksiin, mikä jakaa katsojien mielipiteet",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
