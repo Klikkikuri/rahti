@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T17:25:56Z",
+  "updated": "2026-12-24T19:44:00+02:00",
   "entries": [
     {
       "updated": "2026-12-24T16:47:16Z",
@@ -2049,21 +2049,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T12:34:00+02:00",
-      "urls": [
-        {
-          "sign": "dda54adbd73e48702fe99eb90e701457153194d0fe0e93248fbe819ba2cd870d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ranskan ulkoministeri vieraili Gazassa ensimmäisenä ulkomaisena ministerinä sodan aikana",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T10:46:23Z",
@@ -7918,23 +7903,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-23T06:00:12Z",
-      "urls": [
-        {
-          "sign": "e403bdb64385f39245095bf3ff800835d7b5f024e1236bf53669b537014c886d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tutkimus: Parkinsonin tautia sairastavat sairastuvat syöpiin harvemmin – taustalla saattaa olla perimä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T06:08:17Z",
@@ -14938,6 +14906,36 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T17:40:16Z",
+      "urls": [
+        {
+          "sign": "96e3a720b73b752c442df7d7dde4bcf4cb1fa3d4ddab841cd2bee1b1a8c84c92",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kätilöt kertovat joulutyöstään Novan sairaalassa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T19:44:00+02:00",
+      "urls": [
+        {
+          "sign": "bc7170ade2138d48f63b7d5c3268515cdf20d8fc3a208f78bc07fbb9e7248bb9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Australialainen Aisha Barry sai karkotuspäätöksen työlupahakemuksen hylkäämisen jälkeen saatavuusharkinnan vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
