@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T15:00:09Z",
+  "updated": "2026-12-24T15:14:11Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1972,21 +1972,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T11:24:00+02:00",
-      "urls": [
-        {
-          "sign": "0022822ae6ccb23e553013e6a90b29d5685c96464c9ea0d16470c30aa2b335ab",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmatieteen laitos ennustaa Helsingin jouluaattona vesisadetta todennäköisemmäksi kuin lunta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T11:35:00+02:00",
       "urls": [
         {
@@ -2680,23 +2665,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T13:19:53Z",
-      "urls": [
-        {
-          "sign": "bd6dfc429535ef4cf5264abde086d9532b9e27cb2d9fcc424a07b3ff25223b40",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mediakumppani MTV toivoo nopeaa ja kestävää ratkaisua SM-liigan kuuden seuran irtautumiseen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T20:40:00+02:00",
@@ -8046,23 +8014,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-23T04:38:51Z",
-      "urls": [
-        {
-          "sign": "4b7bb37a9c121a77c6d346728933cb2ef1a0513b3566206ca1e3c5ba427f62c4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Los Angeles Kings voitti Minnesota Wildin 9–3 NHL:ssä – Adrian Kempe teki hattutempun, suomalaispelaajat keräsivät tehopisteet",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T04:30:35Z",
       "urls": [
         {
@@ -8138,7 +8089,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T13:59:16Z",
+      "updated": "2026-12-24T15:14:11Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -8147,8 +8098,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa joulunviettoa ja liikennettä tekstiseurannassa",
-      "clickbaitiness": "Very Clickbaity",
+      "title": "Onnettomuus Nelostiellä Citymarketin kohdalla – Iltalehti seuraa joulunviettoa, liikennettä ja tapahtumia",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14929,6 +14880,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T15:05:00Z",
+      "urls": [
+        {
+          "sign": "76114731f50e46fa8956fd96e7e04cf12a88529c2befecc0838fc5b55b98b397",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Minnesota Wild etsii Quinn Hughesin jatkosopimusta – asiantuntija: GM ei voi pakottaa tähtipakkia",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T15:10:53Z",
+      "urls": [
+        {
+          "sign": "f741f23d6a8d22463bd4e70f5c803ce174e27a12e7ea19112f995ff82529dc0e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Valtiovarainministeri Purra kertoo podcastissa ruokavaliostaan ja keskenmenon jälkeisistä oireistaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T17:02:00+02:00",
+      "urls": [
+        {
+          "sign": "768eb7d1956bf08ba11fcf1e9e1fa44edd3992de4fd4a75d62610d07df7c9fa3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iranin viranomaiset alkavat myöntää naisille moottoripyörän ajokortteja – huivipakko pysyy voimassa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
