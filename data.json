@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T07:55:00+02:00",
+  "updated": "2026-12-24T06:15:00Z",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -1869,23 +1869,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-20T21:00:00+02:00",
-      "urls": [
-        {
-          "sign": "57a7a0d6157c942cae1e42a79214ed46bb984a67c353573e0e56ca16d20c09f7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T02:00:00+02:00",
       "urls": [
         {
@@ -2208,23 +2191,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T07:59:14Z",
-      "urls": [
-        {
-          "sign": "b1d9d93053df111cdb8baf28cbd9a7a60d8d0f6c0da260fbc96f88379eb7e353",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Meteorologi Pekka Pouta ennustaa lumettoman joulun etelä-Suomeen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-21T08:08:03Z",
       "urls": [
         {
@@ -2301,23 +2267,6 @@
       "title": "Mies kuoli Haapajärvellä työtapaturmassa timanttiporan toimintahäiriön vuoksi",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T08:04:19Z",
-      "urls": [
-        {
-          "sign": "694251c98efa4bba57fa3053b269a66f024c4270bf590d76a98b2fd78f4d0aa7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Apulaisoikeusasiamies: Hyvinvointialueet tietävät toimivansa lainvastaisesti, mutta talous estää korjaukset",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -7450,21 +7399,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T15:14:05Z",
-      "urls": [
-        {
-          "sign": "b42959570b008813c62c31cd0d58215271870e4ac46abb8de561e0778020d799",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kansanedustaja Atte Kalevan perheeseen syntyi neljäs lapsi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T17:00:00+02:00",
       "urls": [
         {
@@ -7508,36 +7442,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T15:21:42Z",
-      "urls": [
-        {
-          "sign": "44d6cd945468c3b81ccf7826da0f592a8798ff4678c238016a97d7074207504c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ruotsi ja Norja julkaisivat joukkueensa Tour de Skiin; Sundling jää pois sairastumisen vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-22T15:25:32Z",
-      "urls": [
-        {
-          "sign": "1dd516c4617458b55f8ec7d8671a59e6d6362e350fe2c62a1e9fb2090ebd0fac",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehden lukijakysely: Suomalaiset jakautuvat norjalaisen lohen suhteen – suurin osa voisi luopua eläinsuojelu- ja ympäristösyistä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T15:31:44Z",
@@ -14900,6 +14804,100 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T06:15:00Z",
+      "urls": [
+        {
+          "sign": "a6696ef860623d7b376ffef8c6b2f425bb57b375639456118d17081bcaf47ac9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tamperelainen jääkiekkoilija Jenna Suokko pelaa ammattilaisena Kiinassa – kertoo elämästään Shenzhenissä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T05:58:22Z",
+      "urls": [
+        {
+          "sign": "7a7b3d4894bdb63804c8cb429aafa5916bed4d86bfef15e1b36f2aae11e62a4d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Manchester Cityn tähdet Fernandez ja Foden viettivät joulua Rovaniemellä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T06:10:56Z",
+      "urls": [
+        {
+          "sign": "0c8cfe12c2cb1c07bb24f53d2320af734274e294cafda16d67fee24bf8b46c06",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pirkko Mannola muistelee joulunviettoaan: tyttären syntymä nelikymppisenä muutti juhlan merkityksen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T08:00:00+02:00",
+      "urls": [
+        {
+          "sign": "600386d8f35396d2cb35a69387a93c70fd41ec86f9736439b84f419ee50d85c6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ville Ranta julkaisee kolumnin Jouluyö kaupungissa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T05:59:00Z",
+      "urls": [
+        {
+          "sign": "e0395e2e654ff2608605bae68643fa16a6213385b549af3933df1fe146604457",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuorma-autosta pudonneet possut Lempi ja Lyyti asuvat nyt Porvoon eläinten turvakodissa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T06:07:19Z",
+      "urls": [
+        {
+          "sign": "f8945c45091ca4d84c5350af88453d2f50644f92208b262aec2cda43e95f6754",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oulun poliisi on löytänyt Ilmavoimien alas ampuman kohteen Pyhäjärvellä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
