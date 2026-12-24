@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T05:04:51Z",
+  "updated": "2026-12-24T05:35:03Z",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -2078,21 +2078,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T06:00:44Z",
-      "urls": [
-        {
-          "sign": "11c736642ed35bec31c8cf54bcdc2bcc50360ee535a1767321e3c6c512c13585",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Toimituksen testi: Julkisen liikenteen yhteydet Itä- ja Länsi-Suomen välillä kilpailukykyisiä autolla useimmilla reiteilla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T06:00:48Z",
@@ -5192,23 +5177,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T15:04:57Z",
-      "urls": [
-        {
-          "sign": "ec8ce0c392b2b2c0565127bc6283d6dc953193daae3f3ec38ea214899229ca65",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Makwan Amirkhanin oikeudenkäynti päättyi – syyttäjä vaatii ehdollista vankeusrangaistusta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T04:17:58Z",
@@ -14902,6 +14870,38 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T05:35:03Z",
+      "urls": [
+        {
+          "sign": "800882d5c1410dda74b50b213a51bbabb503a4307dbbb3650a2fc27b5db7a2a0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jouluaattona sydäninfarktin riski kasvaa – asiantuntijat listaa oireet, kehottaa soittamaan 112",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T05:34:01Z",
+      "urls": [
+        {
+          "sign": "d1dcfe9ecf90d9ede35d40df27d9764ad4fec47d99dcd2e68942bbef81b139a9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä tuhoaa määrätietoisesti Dnipron siltoja uusilla risteilyohjuksillaan, ISW:n mukaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
