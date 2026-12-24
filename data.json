@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T10:09:56Z",
+  "updated": "2026-12-24T10:25:42Z",
   "entries": [
     {
       "updated": "2026-12-24T09:24:31Z",
@@ -2104,23 +2104,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T10:56:29Z",
-      "urls": [
-        {
-          "sign": "855aa8058a4f0a5fbb02d8a1cbd7ab4f5e24ede1c8db2a21a5d63302af34ab33",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Fintraffic ennustaa joululiikenteen ruuhkahuipun aatonaattona",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T08:45:14Z",
@@ -7334,23 +7317,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T19:52:44Z",
-      "urls": [
-        {
-          "sign": "2292e8a348b4efa25695d9cd1d3fb3585fef989215cc1daaa06667de44cbcba4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kolme SM-liigan kannattajaryhmää boikotoi uuden liigan perustajia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T18:45:00+02:00",
       "urls": [
         {
@@ -7872,21 +7838,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T19:37:46Z",
-      "urls": [
-        {
-          "sign": "e2b1b2492d1967382fb16f47938ffa13c94c5d30f48695f9adf93d8262d29380",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Käräjäoikeus hylkäsi syytteen Keravan Prisman sovituskohtauksesta pitkien käsittelyaikojen vuoksi ja tuomitsi miehen 2 200 euron korvauksiin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T19:54:05Z",
@@ -9004,7 +8955,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T10:03:23Z",
+      "updated": "2026-12-24T10:25:12Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -9013,8 +8964,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa joulun tapahtumia ja liikennettä sekä kerää lukijoiden havaintoja",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Iltalehti seuraa joulunviettoa ja liikennettä tekstiseurannassa",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14939,6 +14890,51 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T10:25:42Z",
+      "urls": [
+        {
+          "sign": "f651f8922fcf877edd79178ef4c12ee04b272d73578dcd0613069b45cdfc8ef5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hurstin perinteinen joulujuhla keräsi jouluaamuna pitkän jonon Helsingin Messukeskukseen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T10:22:33Z",
+      "urls": [
+        {
+          "sign": "0a34d3539e1de0ecd1e32eacca954441f8d6380e19bfa4645c140ed56827f78d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hurstin joulujuhlaan Helsingissä kertyi pitkä jono, järjestäjät varautuvat 2 600 vieraaseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T10:20:26Z",
+      "urls": [
+        {
+          "sign": "b7fa67927a57e73ebd9e68c039685ed88c5705feed1f0d44a14eb38658d2b634",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Otto Koivula siirtyy loppukauden sopimuksella Olli Jokisen Biel-Bienneen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
