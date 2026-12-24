@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T10:42:00+02:00",
+  "updated": "2026-12-24T09:00:12Z",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -2343,23 +2343,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-21T09:21:11Z",
-      "urls": [
-        {
-          "sign": "ef503caca7318441342f4878265641effc33cf89c4d5309f9ae2bfe6a7edec22",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hattulassa kuolleen rakennustyöntekijän turvaköysi ei ollut kiinnitettynä putoamishetkellä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-21T11:35:00+02:00",
       "urls": [
         {
@@ -2486,23 +2469,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T09:42:54Z",
-      "urls": [
-        {
-          "sign": "6462d5c4fb247486d6733222a6b1969f7b21ecc82611750a66d9a98181b9a7d5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pelicansin omistaja Pasi Nurminen kommentoi kuuden SM-liigaseuran irtautumissuunnitelmia maltillisesti",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T12:11:00+02:00",
@@ -7867,21 +7833,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T18:36:04Z",
-      "urls": [
-        {
-          "sign": "5a3a189f821118156c9861655aad669abb93c5b811f539c1a6811d358380e77d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pirkanmaan hyvinvointialue poistaa kahvi-, tee- ja maitotarjoilut sekä lounasedun työntekijöiden kyselyn perusteella",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T18:32:07Z",
       "urls": [
         {
@@ -9312,7 +9263,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T06:56:19Z",
+      "updated": "2026-12-24T08:45:55Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -14920,6 +14871,56 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T09:00:12Z",
+      "urls": [
+        {
+          "sign": "0111279eb970cc9bd9520c68bf9e30d164c02cb014ae9fb7e795436b687dfaa6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Asiantuntija: Poikkeava haju kodissa voi viitata homevaurioon tai puutteelliseen ilmanvaihtoon",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T08:46:17Z",
+      "urls": [
+        {
+          "sign": "a3e60eeceefab69a472ad9335b82b6541fe7b25e94af619b194e1c9b72b3a5c1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ukrainan presidentti Zelenskyi ehdottaa aselevon pidentämistä kahdeksi viikoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T08:42:23Z",
+      "urls": [
+        {
+          "sign": "b3b1fb2b8fb39265b7e11c3d0a93e43e3cbdf5960d8a07e9cde183e324c5181e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Rajavartiolaitos aloitti esitutkinnan Pyhäjärveltä löydetyistä kohteen osista alueloukkausepäilyn vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
