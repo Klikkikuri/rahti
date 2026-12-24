@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T12:45:19Z",
+  "updated": "2026-12-24T12:54:13Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -2508,21 +2508,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T12:24:46Z",
-      "urls": [
-        {
-          "sign": "65e2174b6328c150efd549f401ff648b521cd0b296fe1232c4da42454f123432",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolan viranomaiset pidättivät neljä henkilöä Venäjän puolesta suunnitelluista sabotaaseista",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-21T12:26:06Z",
       "urls": [
         {
@@ -2660,23 +2645,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T12:45:00Z",
-      "urls": [
-        {
-          "sign": "e7a673770595f19796f6920429d8887b92cf4e5c4bddce7ef0f78cb1ccb56603",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kukkakauppias Tomi Simolin neuvoo: Joulutähti tarvitsee lämmintä vettä ja suojaa kylmältä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T12:37:09Z",
@@ -14927,6 +14895,41 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T12:45:00Z",
+      "urls": [
+        {
+          "sign": "3e9b7726d2a09941cc87215ac0880a39fdbcd0814034353913db4e2e3ae0d6f4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T12:54:13Z",
+      "urls": [
+        {
+          "sign": "d49a81ad0f8590a676326c4651855c290748de7a34800515661688b6bfb0be3b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SpaceX myönsi rajoittaneensa Ukrainan Starlink-yhteyksien nopeuksia – Ukraina vaatii selitystä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
