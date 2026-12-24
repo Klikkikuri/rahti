@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T03:53:00+02:00",
+  "updated": "2026-12-24T02:15:03Z",
   "entries": [
     {
-      "updated": "2026-12-23T20:40:49Z",
+      "updated": "2026-12-24T02:15:03Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -2110,21 +2110,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T04:57:01Z",
-      "urls": [
-        {
-          "sign": "cb00546f9415e1a7c0143a8324ce0c2a4f6079717a9525a992dafc0bd446d0b5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Rovaniemi uhkaa vuokratonttien taloyhtiöitä 150 000 euron sakolla lyhytvuokrauksesta – professori pitää toimenpidettä oikeudellisesti hankalana",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T07:00:00+02:00",
@@ -7506,21 +7491,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T14:24:43Z",
-      "urls": [
-        {
-          "sign": "0d2104e00ac6630ecab037fd66be211dec49c07c9bfbb9e2af1f99d9dff9ead5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pääkirjoitus: Puolueiden vaalilupauksissa ongelmana epämääräisyys – joulun jälkeen suoraa puhetta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T14:41:02Z",
@@ -14866,6 +14836,40 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T02:12:11Z",
+      "urls": [
+        {
+          "sign": "fab142d80994fcdaeeb95a707af6bc4de7eade9cb17288c45693e82019bcba41",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "YK: Haitin rikollisjengien vastainen operaatio on aiheuttanut 340 000 ihmisen kiireellisen avun tarpeen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T02:03:36Z",
+      "urls": [
+        {
+          "sign": "615dc39b6e2233e161c34518dd30d68e511a88f6d1503a915d3431efece65642",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui epäillyn droonin alas Pyhäjärven Havukkamäellä – käytetty AIM-120 AMRAAM -ohjus painaa 150 kilogrammaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
