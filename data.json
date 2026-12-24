@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T19:44:00+02:00",
+  "updated": "2026-12-24T18:00:24Z",
   "entries": [
     {
       "updated": "2026-12-24T16:47:16Z",
@@ -7982,21 +7982,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T06:34:29Z",
-      "urls": [
-        {
-          "sign": "90b9a5844b12ce509ae807c6666b7d6b72170f44f6055a64f1d70feae87d0420",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "IPhone-sovellus Warmly muuttaa puhelimen kämmenenlämmittimeksi, kehittäjä varoittaa laitevaurioista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T10:01:11Z",
       "urls": [
         {
@@ -8011,21 +7996,6 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T06:58:42Z",
-      "urls": [
-        {
-          "sign": "12739a4781acaa6753e42a8956177e1d0f9f014982ca31160450dad72d9dfdd7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "20-vuotias amerikkalaisen jalkapallon pelaaja kuoli sydämen rytmihäiriöön Yhdysvalloissa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -14397,7 +14367,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-24T14:28:06Z",
+      "updated": "2026-12-24T17:46:57Z",
       "urls": [
         {
           "sign": "4f24a7c3d4384dfd1ddc4b701125b88f906aa56e2ed4666273cdfeba2f3a3a6e",
@@ -14406,8 +14376,8 @@
           ]
         }
       ],
-      "title": "HS: Ukrainan presidentti Zelensky armahti suomalaisavustajan, joka vapautuu todennäköisesti torstaina",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "HS: Ukrainan presidentti Zelensky armahti suomalaisavustajan, joka vapautui vankilasta",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14936,6 +14906,40 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T17:57:53Z",
+      "urls": [
+        {
+          "sign": "c21223109ac49f2987f58247218ae6be53c84c52cd66eea2ac43e716a52bb29d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Joulupukkina 38 vuotta toiminut Pertti Oinonen kertoo muistojaan ja valmistautumisestaan",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T18:00:24Z",
+      "urls": [
+        {
+          "sign": "969ba6796891391e067d58b8b58a36033ddb39985ff549adfc532d3027ecd385",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
