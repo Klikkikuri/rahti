@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T10:41:58Z",
+  "updated": "2026-12-24T10:55:32Z",
   "entries": [
     {
       "updated": "2026-12-24T09:24:31Z",
@@ -2621,23 +2621,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-21T11:47:08Z",
-      "urls": [
-        {
-          "sign": "a303757b0d90b8b1e1e0eac9c2e44818bd3adb9d7f4690d0b5c86cb556ed8ae7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Näyttelijä Essi Hellén julkaisi videon kuusivuotiaan poikansa reaktiosta Masked Singer Suomi -paljastukseen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-21T12:06:20Z",
       "urls": [
         {
@@ -2651,23 +2634,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T12:08:13Z",
-      "urls": [
-        {
-          "sign": "29bf9ac06551a9e7cabfe085a280f2f4f0e6ac43a2b54b02d7b6907b5c69f192",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SM-liigan puheenjohtaja Jyrki Seppä: Irtiottavat seurat rikkovat sopimuksia ja aiheuttavat taloudellista vahinkoa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T12:14:00Z",
@@ -7759,23 +7725,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T19:54:15Z",
-      "urls": [
-        {
-          "sign": "629192bf4d5ad97767db8adb8e348f45d43df53ae33dce29e67853d06d7d2bff",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kanadan nuorten jääkiekkomaajoukkueet pelaavat neutraaleilla paidoilla IIHF-riidan vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T05:53:31Z",
@@ -14929,6 +14878,54 @@
         }
       ],
       "title": "Janni Hussi: Eron jälkeen joulun yksinolo tuntui konkreettiselta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T10:53:38Z",
+      "urls": [
+        {
+          "sign": "7478731dd10ecd00a11ca20e7228c781c7bc8fdbce80dc76b70cb0552149187a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T10:52:13Z",
+      "urls": [
+        {
+          "sign": "2a87c39d57160aae5df70ffa84c0c480c56c4c5f4a39e9036832798e645980ee",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pelottava taklaus nuorten MM-kiekossa: Norjan Casper Kjölmoen vietiin paareille jatkohoitoon",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T10:55:32Z",
+      "urls": [
+        {
+          "sign": "208fd69327129ab5daa2216eda1b2582ed227a5baa62f2d1eeb6ee01e1c7cd3a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "San Jose Sharks pahoittelee räppäri 6ix9ineen pukukopissa käyntiä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
