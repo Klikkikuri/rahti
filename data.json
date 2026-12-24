@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T05:35:03Z",
+  "updated": "2026-12-24T07:55:00+02:00",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -2206,23 +2206,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T07:50:42Z",
-      "urls": [
-        {
-          "sign": "c48e33b94b0a6451b6d98fe48f025a924bb3e371a88abead8e94c127612fc55c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuusi jääkiekkoseuraa aikoo perustaa uuden sarjan irtautumalla SM-liigasta – Tapparan osallistumisesta epäselvyyksiä, liigapuheenjohtaja varoittaa sopimusrikkomuksesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T07:59:14Z",
@@ -14746,7 +14729,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T06:46:00+02:00",
+      "updated": "2026-12-24T07:55:00+02:00",
       "urls": [
         {
           "sign": "562a6b73a6a397df7b58914b98d27044948bccb847ba750b160dabed36275b77",
@@ -14755,7 +14738,7 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui alas tuntemattoman kohteen Pohjois-Pohjanmaalla – poliisi tutkii rajaloukkausta",
+      "title": "Pyhäjärvellä alas ammutun kohteen osia löydetty – Rajavartiolaitos aloitti esitutkinnan rajaloukkauksesta",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14902,6 +14885,21 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T05:50:36Z",
+      "urls": [
+        {
+          "sign": "ed73061bfa907c57ae597ded3a1f09d5549743e078087a11ca409fd0f8f9fdc7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui alas tuntemattoman kohteen Pyhäjärvelle, poliisi on löytänyt romut",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
