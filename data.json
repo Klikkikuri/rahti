@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T04:00:30Z",
+  "updated": "2026-12-24T04:06:45Z",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -1900,21 +1900,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-20T21:00:00+02:00",
-      "urls": [
-        {
-          "sign": "fdadebce69eeee49f1323ff409d5ae58ca86095579d1375c37feaaa290ee287a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Heinähattu ja Vilttitossu -elokuva lähtee laajaan levitykseen Japaniin 25 vuoden jälkeen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -14885,6 +14870,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T04:06:45Z",
+      "urls": [
+        {
+          "sign": "be3b6b4e44b4ce4848a9e527897e4f5e6e9aff44d19e096ec5fbf33ed43d51ab",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kirkkoherra Juho Hintikka pohtii joulun merkitystä perhesuhteille ja hengelliselle kasvulle",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-24T06:00:00+02:00",
+      "urls": [
+        {
+          "sign": "7361fdd29f667d8bcea45dcf2e5e59a9db16320e4f5c453cda844f07c0716ede",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
