@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T09:59:20Z",
+  "updated": "2026-12-24T10:09:56Z",
   "entries": [
     {
       "updated": "2026-12-24T09:24:31Z",
@@ -1899,23 +1899,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-21T06:00:00+02:00",
-      "urls": [
-        {
-          "sign": "db13a4bcf5c661f57474be1d96bd6dc0f5edc2c3d4b0fbe8bcab28b12c96612e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T04:00:54Z",
       "urls": [
         {
@@ -2542,23 +2525,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T10:55:41Z",
-      "urls": [
-        {
-          "sign": "7f8ac485e9f5410f5aecd3ef1ee49ca21fd4c877f556779d96ad8d364db18348",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin yliopiston aivotutkija Minna Huotilainen selittää, miksi joululaulut herättävät voimakkaita tunteita",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T13:00:00+02:00",
@@ -7878,21 +7844,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-22T19:25:43Z",
-      "urls": [
-        {
-          "sign": "e6ef7a0ccf2151c8a8b6d6e00958604256b75ac9f2e3197f3385f574a655ae74",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "X:ssä ilmeni kirjautumisongelmia tiistai-iltana – Downdetectoriin tuli tuhansia virheilmoituksia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-22T21:31:18Z",
       "urls": [
         {
@@ -9053,7 +9004,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T09:55:38Z",
+      "updated": "2026-12-24T10:03:23Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -9062,8 +9013,8 @@
           ]
         }
       ],
-      "title": "Iltalehti aloittaa joulunvieton liveseurannan – liikenne, tapahtumat ja lukijavinkit",
-      "clickbaitiness": "Very Clickbaity",
+      "title": "Iltalehti seuraa joulun tapahtumia ja liikennettä sekä kerää lukijoiden havaintoja",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14926,6 +14877,68 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T10:03:40Z",
+      "urls": [
+        {
+          "sign": "61fca09605b58d795cb79c60cfdd08d4ccef0ce620ce80fd27a83a49ace707df",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Turku marks start of Finnish festive season with Christmas Eve Declaration of Christmas Peace",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle news"
+    },
+    {
+      "updated": "2026-12-24T10:09:56Z",
+      "urls": [
+        {
+          "sign": "70c285e3937a60f96baaa5b28e569e6ea0e84e8a535f52c9df8d8fb2a31cf4e1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ylen joulurauhan julistuksen suorassa lähetyksessä äänet katkesivat hetkeksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T10:04:00Z",
+      "urls": [
+        {
+          "sign": "7da8354388465914444d80b2d87fb74861b9a3390d6cc2ab3d9766ef8d727ca1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Krista Siegfrids viettää joulun Suomessa ja Alankomaissa – laulaja arvostaa perheen perinteitä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T12:09:00+02:00",
+      "urls": [
+        {
+          "sign": "b33520680b1fd366e468cb9181e572e77a7fa957bba03ed8c09aaac0303d1927",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "YK:n yleiskokous nimesi Catherine Pollardin väliaikaiseksi pääsihteeriksi – järjestön historian ensimmäinen nainen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
