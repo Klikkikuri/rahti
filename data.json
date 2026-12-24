@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T04:06:45Z",
+  "updated": "2026-12-24T04:30:01Z",
   "entries": [
     {
       "updated": "2026-12-24T02:15:03Z",
@@ -2095,24 +2095,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T05:23:55Z",
-      "urls": [
-        {
-          "sign": "1877dc0c161e163ae32446f6a23ad396b0250f74c8477735203ad95e7c9d521c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T05:26:54Z",
@@ -7534,21 +7516,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T14:50:38Z",
-      "urls": [
-        {
-          "sign": "49f4364fe39ed86193349212ce0fc7e6acfddc3fe8496888e1866be2e7040fd0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tutkijat varoittavat: Euroopan Ukrainan-tuen hajoaminen voi vaarantaa Naton uskottavuuden",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-22T14:46:33Z",
@@ -14128,7 +14095,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-23T21:29:00+02:00",
+      "updated": "2026-12-24T06:15:00+02:00",
       "urls": [
         {
           "sign": "582bf614f156e74f258b14c60b9586ea71c3480af49cfbebe865c728561dfea4",
@@ -14139,7 +14106,9 @@
       ],
       "title": "Espanjan yleisradioyhtiö RTVE boikotoi Euroviisut 2027 Israelin osallistumisen vuoksi",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -14902,6 +14871,40 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T04:30:01Z",
+      "urls": [
+        {
+          "sign": "385fd0563ff636ff8d6282a9e622a6f94fbe42b5ee84c0435fd545913425e6c1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yle ei esitä Joulupukki ja noitarumpu -elokuvaa jouluna vanhentuneen kuvaston vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T04:22:00Z",
+      "urls": [
+        {
+          "sign": "00ead7e0a5e6d96461194bdfa607a86c8bd5d53fe93f30a5facc7fd6ede6a9cf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mies sai vankeustuomion Singaporessa lentokoneen selkänojan taittokiistan vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
