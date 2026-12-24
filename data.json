@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T13:38:37Z",
+  "updated": "2026-12-24T14:00:00Z",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -7875,36 +7875,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T03:00:04Z",
-      "urls": [
-        {
-          "sign": "a1d2db440b53e16c4d8c47f2db2b6c05bc2763ff87625e4a0271180bafae07e7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Traficom sallii AdBlue-lisäaineet, autovalmistajat varoittavat takuun menettämisestä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T03:28:33Z",
-      "urls": [
-        {
-          "sign": "a5c358626ada459ba47af64c98c7f0b894ff13c8af0fbf49633532cddfdac895",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Clint Eastwood kuoli 96-vuotiaana – maailmantähdet muistelevat legendaarista näyttelijää",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T10:40:27Z",
       "urls": [
         {
@@ -8361,7 +8331,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T10:25:12Z",
+      "updated": "2026-12-24T13:59:16Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -14926,6 +14896,38 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T14:00:00Z",
+      "urls": [
+        {
+          "sign": "0e32a26202e664a887dc50f5383f0b1eb9212c39c7280a96150909daa0004f42",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "IIHF:n entinen puheenjohtaja Fasel valittiin Venäjän jääkiekon kunniagalleriaan",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T13:55:14Z",
+      "urls": [
+        {
+          "sign": "0636ccfbe42e234271beb6e6d2278ca0bfc9cc278d40f9bb4868b1f66a0012a1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Espanjalaiset kausityöntekijät Rovaniemellä: palkka riittää, mutta työolosuhteissa on ongelmia",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
