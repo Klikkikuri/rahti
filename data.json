@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T11:54:00Z",
+  "updated": "2026-12-24T12:10:36Z",
   "entries": [
     {
       "updated": "2026-12-24T09:24:31Z",
@@ -370,7 +370,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-23T12:11:38Z",
+      "updated": "2026-12-24T12:10:36Z",
       "urls": [
         {
           "sign": "9a4ba9210ad1e54f1fa063f90f06d7eb82abcd2fa4c7e864d24c6bfc79836479",
@@ -379,8 +379,8 @@
           ]
         }
       ],
-      "title": "Iltalehden päivittäinen graafi näyttää pörssisähkön varttit hinnat",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Iltalehti julkaisee päivittäin graafin pörssisähkön varttitasoisista hinnoista",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -1914,23 +1914,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-21T07:00:00+02:00",
-      "urls": [
-        {
-          "sign": "8d3e6448cbf691e6e230a75d464eedd4c41f7b5d074cf4c8901a2eae29bd7acd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T06:00:48Z",
       "urls": [
         {
@@ -1995,21 +1978,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-21T08:44:00+02:00",
-      "urls": [
-        {
-          "sign": "e34d06c6471269475fead0afb59ef46da04a1af7d589112e2f9179ff39dea2c2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi ampui Islannissa harhautuneen jääkarhun ja sen poikasen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T10:00:00+02:00",
       "urls": [
         {
@@ -2042,21 +2010,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T08:12:01Z",
-      "urls": [
-        {
-          "sign": "d1f24e14a129f2e17f1c567696070edb0a2156dace5242b6e3783253ca0232d6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain hallinto suunnittelee sotilasoperaatiota Kuuban hallinnon vaihtamiseksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T08:45:14Z",
@@ -14931,6 +14884,53 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T14:00:00+02:00",
+      "urls": [
+        {
+          "sign": "fb0b7c09d376fd6fad9bf39172590c9489c577201dbff02d44bc7d5cbbe40d42",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T12:04:32Z",
+      "urls": [
+        {
+          "sign": "da3e3eb69bbad219c4491aab294003ee32da2ba4b3a92f4087385e3fd3d1a11e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui alas kohteen Pyhäjärvellä – sotilasanalyytikko kaipaa lisätietoja arviointiin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T14:08:00+02:00",
+      "urls": [
+        {
+          "sign": "8a3f799dfe72a2725357f7c28467a4cde6e589ccf2e40b4948cf84f7ea903cfe",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tuntematon nainen hyökkäsi jauheella raskaana olevaa Netflix-tähteä vastaan New Yorkissa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
