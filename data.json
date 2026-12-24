@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T18:08:42Z",
+  "updated": "2026-12-24T18:28:49Z",
   "entries": [
     {
       "updated": "2026-12-24T16:47:16Z",
@@ -2650,23 +2650,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T14:41:00Z",
-      "urls": [
-        {
-          "sign": "2229eacc3d0e7d793415cf95deafd2d78be2496c921994c03ac73bdced940d4e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Keittiömestari Roy Norro antaa vinkit joulukalan ostamiseen, kuljetukseen, säilytykseen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T14:43:25Z",
@@ -7905,21 +7888,6 @@
         "com.github.klikkikuri/processing-failure=headline-language"
       ],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-23T07:00:57Z",
-      "urls": [
-        {
-          "sign": "90927853d7edf64023811900bcf9c394ae7fd3b3a5fd32ebd6a0e0deefb5e716",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Enzo Fernández ja Phil Foden julkaisivat kuvia Rovaniemeltä Instagramissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T06:26:12Z",
@@ -14943,6 +14911,36 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T18:25:50Z",
+      "urls": [
+        {
+          "sign": "1f6cf8f28c3184be1a0004a6e5339d8cb28081c433ae10f495a2a661fc171b17",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hurstin apu järjesti Helsingissä onnistuneen joulujuhlan – ruokaa ja lahjoja riitti kaikille",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T18:28:49Z",
+      "urls": [
+        {
+          "sign": "3afcd86a0cca336fad5ec405b3e3bb1554c4f7733cbf2459d2516c3feaf1b853",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jouluaaton yössä näkyy vuoden 2026 suurin superkuu",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
