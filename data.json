@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T19:00:18Z",
+  "updated": "2026-12-24T19:10:00Z",
   "entries": [
     {
       "updated": "2026-12-24T16:47:16Z",
@@ -2034,23 +2034,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T13:15:00+02:00",
-      "urls": [
-        {
-          "sign": "3862ebd7ff2720557bbb10f0dbf3e7d5a9d247d9afc53e95f1e9f282d8e24a7f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin Asumisoikeus oy:n toimitusjohtaja ja Helsingin kaupungin virkamies: Asumisoikeusasuminen on onnistunut yhteiskunnallisessa tehtävässään",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T11:22:58Z",
       "urls": [
         {
@@ -2742,23 +2725,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T14:50:00Z",
-      "urls": [
-        {
-          "sign": "37898b891d4c386dd8f31e20fdde80701c15d53bb3d473aa5ce36abeff87dc01",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Harry ja Meghan kävivät Windsorin linnassa ilman tapaamista kuninkaan kanssa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -8093,23 +8059,6 @@
       "title": "Trumpin varapresidentti J. D. Vance sai pilkkaa 'askel taaksepäin, kolme eteenpäin' -puheellaan",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T07:36:55Z",
-      "urls": [
-        {
-          "sign": "ea2d242d0c9987988cf548a298d680d4ac5f99e6cce73caf4e0e7a17bb278a99",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Clint Eastwood on kuollut 96-vuotiaana kotonaan Kaliforniassa – viimeinen julkinen esiintyminen oli luonnonsuojelutapahtumassa maaliskuussa 2024",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14938,6 +14887,55 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "78a08b6c67b7c720a76e5b9ea3e4c524def94e8844c38d69686b71610a5f3852",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T19:02:23Z",
+      "urls": [
+        {
+          "sign": "ac9fef591a30cfb92ea33d7c4308ca9704f4376074ae083f3f5f9f62981b3c9c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Podcast: Bachelor-kisaaja Elisa kritisoi Arttu Kilpeläistä: 'Tyrmistyttävää käytöstä'",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T19:10:00Z",
+      "urls": [
+        {
+          "sign": "e0a583c2926aa3875e93fdc82dac727871e001e584a651f2275f0ad499d3015f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV Urheilu esittelee Suomen NHL-tähdistöjoukkueen ja nostaa Arttu Hyryn yllätysvalinnaksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
