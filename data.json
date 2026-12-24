@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T20:35:35Z",
+  "updated": "2026-12-24T20:59:47Z",
   "entries": [
     {
       "updated": "2026-12-24T16:47:16Z",
@@ -1923,21 +1923,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T10:08:04Z",
-      "urls": [
-        {
-          "sign": "922b06dded225f6b5426f552870bdb367a6dd34bb49df8fdab6d15282e28ddb5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuningas Haakon: Marius Borg Høibyn osallistuminen isoisän hautajaisiin oli luontevaa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T10:16:24Z",
@@ -8077,23 +8062,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T08:39:59Z",
-      "urls": [
-        {
-          "sign": "f2c7b470eb6c001ddfca6453eed0a9083c1b7d814e478b03341fb8e9bbc92fc4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Käräjäoikeus tuomitsi Vantaan vankilan vartijat ja apulaisjohtajan virkavelvollisuuden rikkomisesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T10:00:00+02:00",
@@ -14918,6 +14886,40 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T20:59:47Z",
+      "urls": [
+        {
+          "sign": "133df1dbf4909a638b047092068c7672a709a4410322cfce55f1514b0bceacde",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain kongressi kumosi presidentti Trumpin veton Epstein-asiakirjalain suhteen – analyysi: heikentynyt presidentti voi kiristää ulkopolitiikkaansa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T20:49:08Z",
+      "urls": [
+        {
+          "sign": "3b30bb172fa63e9814cbdce3657c99ad4e5149841d5551d94207549bad22bc23",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tulvat Kongon demokraattisessa tasavallassa vaativat yli sadan hengen hengen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
