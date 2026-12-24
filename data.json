@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T18:27:00+02:00",
+  "updated": "2026-12-24T18:39:00+02:00",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -2648,23 +2648,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T14:06:28Z",
-      "urls": [
-        {
-          "sign": "4dfa693e70ab140a95986a2f1be7f98eda17bf82c93edf7f7f645a3a1bd933d3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vaasan Sport pilaili Tapparan suuntaan uuden jääkiekkosarjan julkistuksen jälkeen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T16:15:00+02:00",
@@ -7984,21 +7967,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-23T05:16:44Z",
-      "urls": [
-        {
-          "sign": "fe509cfe3fa8258410b805ac2df240515d868265da0684a1c6f7aff9db579355",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Dallas Stars muisti Antti Niemen NHL-ottelussa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T05:43:00Z",
       "urls": [
         {
@@ -12716,7 +12684,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T18:21:00+02:00",
+      "updated": "2026-12-24T18:39:00+02:00",
       "urls": [
         {
           "sign": "562a6b73a6a397df7b58914b98d27044948bccb847ba750b160dabed36275b77",
@@ -12725,7 +12693,7 @@
           ]
         }
       ],
-      "title": "Pyhäjärveltä löydetty alas ammutun kohteen osia – Rajavartiolaitos aloitti esitutkinnan",
+      "title": "Pyhäjärvellä alas ammutun kohteen osia löytyi – Rajavartiolaitos aloitti esitutkinnan",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14938,6 +14906,36 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-24T16:38:32Z",
+      "urls": [
+        {
+          "sign": "ef1bd4a08b8149af03a1f7b0ed09eaaf31c4243ad18d66744e2d8e39be67b0ae",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi pidätti Helsingissä vasaraa riehumassa näytelleen miehen – poliisi korostaa, ettei uhkauksia ollut",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T16:37:00Z",
+      "urls": [
+        {
+          "sign": "b6c0cf04bc1b4f708fc98b705e523d18e7246d81b5cbf8c3d59a8b4296ebfc0e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Analyysi: Kuuban asevoimien puolustuskyky Yhdysvaltain mahdollista hyökkäystä vastaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
