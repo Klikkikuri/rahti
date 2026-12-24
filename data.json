@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T16:07:23Z",
+  "updated": "2026-12-24T18:27:00+02:00",
   "entries": [
     {
       "updated": "2026-12-24T12:33:17Z",
@@ -1991,21 +1991,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T12:11:00+02:00",
-      "urls": [
-        {
-          "sign": "650ef381021b0204b7d28c1f8239085492e4063072887a9288d32c2bb68ca6f7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lumikasan vetovoima on lapsuuden yhteinen kokemus: Ylva ja Alma leikkivät Helsingin teurastamon lumikasan kanssa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T10:08:04Z",
       "urls": [
         {
@@ -2603,21 +2588,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T13:28:53Z",
-      "urls": [
-        {
-          "sign": "938f99fb4a99d7dd3cfdbcbe03f12cc8ee4d23f6ef7ba89ee0186a376f6437de",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ukrainan joukot päättivät Vivaldi-operaation, valtasivat takaisin noin 400 neliökilometriä ja siirtyivät Donbasin taisteluihin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T13:58:32Z",
@@ -12746,7 +12716,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T12:34:00+02:00",
+      "updated": "2026-12-24T18:21:00+02:00",
       "urls": [
         {
           "sign": "562a6b73a6a397df7b58914b98d27044948bccb847ba750b160dabed36275b77",
@@ -12755,8 +12725,8 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui alas kohteen Pyhäjärveltä – sen osia on löydetty ja Rajavartiolaitos aloitti esitutkinnan",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Pyhäjärveltä löydetty alas ammutun kohteen osia – Rajavartiolaitos aloitti esitutkinnan",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14933,6 +14903,41 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T16:15:00Z",
+      "urls": [
+        {
+          "sign": "b0a08d30ccc16a7ec8e0395364b97ad315b309cdf945457009c4dd69bd44851c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Saksalainen tutkimus: Joulun aikoihin liittyy lisääntynyt riski peniksen murtumille",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-24T18:27:00+02:00",
+      "urls": [
+        {
+          "sign": "e4a85308a1693c35a0cc13365c67327908d2d0b9f72212554c74e4820d3c35f9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
