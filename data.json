@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-24T20:59:47Z",
+  "updated": "2026-12-24T21:28:20Z",
   "entries": [
     {
       "updated": "2026-12-24T16:47:16Z",
@@ -2030,23 +2030,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T13:48:00+02:00",
-      "urls": [
-        {
-          "sign": "65add07c80f2982c8eadeb23127b3cf8b7fa7d1264a77b796a5d58e6a9fc725a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Coloradon yliopiston tutkijat löysivät Yhdysvalloista uuden päästäislajin, ensimmäisen maanisäkkään 88 vuoteen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T11:53:48Z",
@@ -7679,7 +7662,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T20:11:53Z",
+      "updated": "2026-12-24T21:28:20Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -7688,8 +7671,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa joulun tapahtumia liveseurannassa",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Iltalehti seuraa joulun tapahtumia, liikennettä ja perinteitä liveseurannassa",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -8329,21 +8312,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-23T08:54:48Z",
-      "urls": [
-        {
-          "sign": "7904578411a7e8cf2257261c4ee4253c25c2c4d646259ca902bfd9cead1c57aa",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Alexander Stubb sai joululahjaksi taiteilija Manuela Boscon maalauksen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T08:22:42Z",
@@ -14920,6 +14888,36 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-24T21:19:20Z",
+      "urls": [
+        {
+          "sign": "1adfdd752d1c05c2003ed70734695b8222943e9ade871cea4bc00df014b975e3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Julie Andrews, Mel Brooks, Joan Collins ja Judi Dench ovat ylittäneet 90 vuoden iän",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-24T23:23:00+02:00",
+      "urls": [
+        {
+          "sign": "dc160fc3de8af2e437b71a6a22acd9c3d1b50681c24d0269488cc95688ea47e0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pelastuslaitos hälytettiin Suursuon sairaalalle jouluaattona näkyvän savun vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
