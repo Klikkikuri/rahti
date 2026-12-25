@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T02:00:00+02:00",
+  "updated": "2026-12-25T00:54:02Z",
   "entries": [
     {
       "updated": "2026-12-24T22:35:22Z",
@@ -8303,21 +8303,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-23T09:21:50Z",
-      "urls": [
-        {
-          "sign": "dc80d6521bcf75e940e20b00a7fa053f0ec979d515348c9f69b76200b26ed79e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kelan järjestelmävirhe viivästytti satoja tukimaksuja, mutta kaikki etuudet maksetaan ajoissa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T11:34:00+02:00",
       "urls": [
         {
@@ -14924,6 +14909,21 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T00:54:02Z",
+      "urls": [
+        {
+          "sign": "4d0145bdcd6c695f9eac4f6ec67aa37567e5b3bd6fd6a80a4137fa829b8b1c0b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trumpin entinen avustaja John McEntee nousi ehdokasspekulaatioihin",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
