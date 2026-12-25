@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T18:00:13Z",
+  "updated": "2026-12-25T18:13:38Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -1842,21 +1842,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T14:10:13Z",
-      "urls": [
-        {
-          "sign": "c54211e2330c58fa8f35b1452d9b885bdda446b81cce487cafdccb2cb86895da",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jyväskylä pidättää opettajan virasta seksuaalirikostuomion vuoksi – toinen tapaus lyhyen ajan sisällä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T14:29:52Z",
@@ -8386,23 +8371,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T19:50:09Z",
-      "urls": [
-        {
-          "sign": "2903404592efdb53c47e3627b1a244d40094bdd0df3861a744112ddbfdebd959",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui alas epäillyn ilma-aluksen Pyhäjärvelle – tutkija: Venäjä vastaa rajan yli tulevista uhista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T20:00:00+02:00",
       "urls": [
         {
@@ -8580,36 +8548,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-23T19:51:03Z",
-      "urls": [
-        {
-          "sign": "3b3a6490601ee664ee98e3a58c21f0ab7d576e3aa3a2b7064019bc5c0e17c954",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Käräjäoikeus tuomitsi 18-vuotiaan äidin Vantaalla heitteillepanosta, kun tämä jätti vauvan yksin 18 tunniksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T19:58:22Z",
-      "urls": [
-        {
-          "sign": "3f880f9c22cf70bb1aeb6e3281dc82557013edbdcdb7825184360ac39013cfdb",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin hovioikeus hylkäsi Goodrockin valituksen, järjestäjä joutuu maksamaan Maustetyttöjen keikoista noin 20 000 euron korvaukset",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T22:07:00+02:00",
@@ -14921,6 +14859,68 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T18:06:06Z",
+      "urls": [
+        {
+          "sign": "0f7618551b0f1f07267f1ae3589850aa7fea92e162ceec1ef1decf4f51c3e254",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomalainen naislentäjä Pirre Leese toimii Emiratesilla Dubaissa, miesvaltainen ala ja Arabiemiraattien työolot",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T18:00:40Z",
+      "urls": [
+        {
+          "sign": "dc47b7eac13cae85a69067e5c214dbc4cb9afd620142b44bcf57704d0e54000f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui alas venäläisen ohjuksen Pyhäjärvelle – sotilaslähteet pitävät sitä todennäköisesti vahinkona",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T18:13:38Z",
+      "urls": [
+        {
+          "sign": "ec8ce0c392b2b2c0565127bc6283d6dc953193daae3f3ec38ea214899229ca65",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Amirkhanin puolustus esitti oikeudessa videoita Mira Luodista ja kyseenalaisti hänen käytöksensä väitetyn teon jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T18:00:47Z",
+      "urls": [
+        {
+          "sign": "dc921d78c441e3fc3987163077b0f33be76c810064120be84b2d00e2919606a9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Elmo Lakka ja Teemu Ramstedt saivat diagnoosin tulehduksellisesta suolistosairaudesta – urheilijat korostavat oireiden tutkimista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
