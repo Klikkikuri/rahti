@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T20:55:34Z",
+  "updated": "2026-12-25T21:10:06Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -1859,23 +1859,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T14:43:25Z",
-      "urls": [
-        {
-          "sign": "924ffff979713d9532e871d60c6bfdc3c908b0384a2a96497aaebaff3252dd56",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pohde lopetti terveyssosiaalityön – tarkastuslautakunta arvioi avun saannin vaarantuneen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T14:35:02Z",
@@ -8492,23 +8475,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T03:54:30Z",
-      "urls": [
-        {
-          "sign": "2d946d2653b8e80b450381871c0d13e5c2c3a6f4f4d1b3ab178eceb2c6a22a72",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui keskiviikkona alas epäillyn droonin tai ohjuksen Pyhäjärven yllä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T03:53:00+02:00",
       "urls": [
         {
@@ -14847,7 +14813,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-25T20:46:08Z",
+      "updated": "2026-12-25T21:02:31Z",
       "urls": [
         {
           "sign": "877fda9865d23901e510e0c6b3d69006454dfcae6929f6925b929d297894d60b",
@@ -14856,15 +14822,13 @@
           ]
         }
       ],
-      "title": "Venäjän lentokonetta epäillään ilmatilaloukkauksesta Porvoon edustalla – Puolustusministeri käynnisti välittömän tutkinnan",
+      "title": "Venäjän lentokoneen epäillään loukanneen Suomen ilmatilaa Porvoon edustalla – Puolustusministeri käynnisti välittömän tutkinnan",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
+      "labels": [],
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-25T22:27:00+02:00",
+      "updated": "2026-12-25T23:10:00+02:00",
       "urls": [
         {
           "sign": "a2efb02a1ea11e8b9c5da570842f2d6915ab07a79b703941485ba062fa40e584",
@@ -14905,6 +14869,38 @@
       ],
       "title": "Veikkaus: Eurojackpotin arvonnassa ei osuttu päävoittoon, potti kasvaa noin 79 miljoonaan euroon",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T21:10:06Z",
+      "urls": [
+        {
+          "sign": "13b28c8f5bfd8a68c6e9f830bec09543974f7ce3ca8e1ebf4de6f107c4cc562d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustusministeriö vahvistaa venäläiskoneen epäillyn ilmatilaloukkauksen Porvoon edustalla",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T20:56:19Z",
+      "urls": [
+        {
+          "sign": "f6f3732b53ac5e6505ebbe2f29c130f39a6c210bcb4c5d4c893e87916d412d6a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Näin tunnistat peliriippuvuuden ja saat apua tukipalveluista",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
