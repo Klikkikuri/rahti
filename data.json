@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T20:30:00Z",
+  "updated": "2026-12-25T20:40:16Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -2380,23 +2380,6 @@
       "urls": [
         {
           "sign": "661f8757e16c379f5f6ffa6027c9c6d72f272b8cfdfc5ce9e98585c7bf684065",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "070fa6ae752dccc3315643cdb3ed69b066fadf3422e160476a079147f5848f52",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
@@ -8746,23 +8729,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T02:03:36Z",
-      "urls": [
-        {
-          "sign": "615dc39b6e2233e161c34518dd30d68e511a88f6d1503a915d3431efece65642",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui epäillyn droonin alas Pyhäjärven Havukkamäellä – käytetty AIM-120 AMRAAM -ohjus painaa 150 kilogrammaa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T03:00:05Z",
       "urls": [
         {
@@ -14896,7 +14862,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-25T20:28:27Z",
+      "updated": "2026-12-25T20:40:16Z",
       "urls": [
         {
           "sign": "877fda9865d23901e510e0c6b3d69006454dfcae6929f6925b929d297894d60b",
@@ -14905,11 +14871,41 @@
           ]
         }
       ],
-      "title": "Rajavartiolaitos tutkii Venäjän lentokoneen epäiltyä ilmatilaloukkausta Porvoon edustalla",
+      "title": "Venäjän lentokonetta epäillään ilmatilaloukkauksesta Porvoon edustalla – Suomen hävittäjät nousivat ilmaan",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T22:27:00+02:00",
+      "urls": [
+        {
+          "sign": "a2efb02a1ea11e8b9c5da570842f2d6915ab07a79b703941485ba062fa40e584",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen sotilaskone epäillään loukanneen Suomen ilmatilaa Porvoon edustalla joulupäivänä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T20:40:16Z",
+      "urls": [
+        {
+          "sign": "5a23692d65b007f02e96852b8b420f00012938c3408c16840510fdd300ed9748",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tappajahai-tähti Ted Grossman kuollut 95-vuotiaana",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
