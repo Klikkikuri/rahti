@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T07:58:50Z",
+  "updated": "2026-12-25T10:06:00+02:00",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -20,21 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-04T08:14:39Z",
-      "urls": [
-        {
-          "sign": "c7daed5188586b56c8eacb4b2fc1c552f16f8c2fe3e4857c90935a8403e1e615",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kipinä Basket isännöi Tapiolan Honkaa Korisliigan kärkiottelussa Äänekoskella perjantaina",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-04T18:45:10Z",
@@ -1786,21 +1771,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-21T17:53:00+02:00",
-      "urls": [
-        {
-          "sign": "dd1184dbe068273369beb798386c0049e1f19e7abdfc619db9c841c017ed4db1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "OpenAI keskeytti kokeellisen tekoälymallin agenttien poikkeavan toiminnan ja luvattoman internet-yhteyden vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T04:00:26Z",
       "urls": [
         {
@@ -1859,21 +1829,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T17:57:03Z",
-      "urls": [
-        {
-          "sign": "a05d7e3fd44abf12779a9b436ec71c84b640866eceeaf9cd98c37e71da8d64f1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Junaliikenne Helsingistä pohjoiseen palautunut normaaliksi onnettomuuden jälkeen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T10:31:32Z",
@@ -2413,21 +2368,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T17:25:00+02:00",
-      "urls": [
-        {
-          "sign": "91bd9c4620d30e8e85e6a2168c252e9db423e346421142caecd203e4ddec8d1a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Arviolta sata jouluturistia sairastunut vatsatautiin Kemijärvellä – tilanne rauhoittumassa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T15:15:27Z",
       "urls": [
         {
@@ -2456,23 +2396,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T17:45:00+02:00",
-      "urls": [
-        {
-          "sign": "71ba66a5f8ce1a1d5c318e9cc0d8e1eb22434f2125e803cd1c9c2435e4ee2570",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T19:01:42Z",
@@ -14901,6 +14824,72 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T08:05:00Z",
+      "urls": [
+        {
+          "sign": "722f0dde4b29216185d84b44671aed7b4cb7f0a1bcf66d1b3ea4fde130407406",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Maajussille morsian -pari Antti ja Jasmiina muutti yhteen: Jasmiina muutti marraskuussa Ivalosta Maaningalle",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T10:00:00+02:00",
+      "urls": [
+        {
+          "sign": "cbbd0fd25ac3b118adfdc118387bdb1e40153c65a796951c13c8622f0aee5e10",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T10:06:00+02:00",
+      "urls": [
+        {
+          "sign": "a5255494edab9b15d35ec1c71f9ab038d56f6e1181dcd7d23120239e83203c6c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ukrainan sota on levinnyt Suomen lähialueille drooniharhautumien, Itämeren kaapelirikkojen ja merisotatoimien kautta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T10:00:00+02:00",
+      "urls": [
+        {
+          "sign": "67dc9689d271a6dd7d644708857a8932ce3501bbff022886f1c34858b70edae3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
