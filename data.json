@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T16:41:47Z",
+  "updated": "2026-12-25T19:02:00+02:00",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -2359,23 +2359,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T21:00:00+02:00",
-      "urls": [
-        {
-          "sign": "66fa9af4466d21e0c1e02a87437fa71b3b211cf74a4a9707f22e7524279c5bab",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T08:10:00+02:00",
       "urls": [
         {
@@ -2390,21 +2373,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T23:41:00+02:00",
-      "urls": [
-        {
-          "sign": "e2831cd6a28f48b9698d206ba8b6abfdee3d2628eb3fd97ab7049bacc0c19855",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Spacex sai Super Heavy -kantoraketin kiinni – yhtiö pyrkii historialliseen molempien vaiheiden talteenottoon",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -2953,36 +2921,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T06:31:58Z",
-      "urls": [
-        {
-          "sign": "bc6d16775fb43cab181863d565ce717a6d059fe8747e4d763e087db5f04432b5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Maple Leafsin valmentaja penkitti William Nylanderin kovan virheen jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T06:38:34Z",
-      "urls": [
-        {
-          "sign": "2ce9ce484f60753c7fa2d84a400804cbd2a418279f7d3b8ade39e942beb5dbb5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Islannin viranomaiset ampuivat kaksi jääkarhua turvallisuussyistä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-22T06:40:15Z",
       "urls": [
         {
@@ -2996,21 +2934,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T06:32:17Z",
-      "urls": [
-        {
-          "sign": "c821ff43cd4ff8a5d9f2c263ef6d5de1dc9f8f9eb71347d7a8b2fafc8b2dbd16",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tilastokeskus: Työllisten määrä nousi marraskuussa yli 10 000 henkilöllä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T18:54:00+02:00",
@@ -14926,6 +14849,87 @@
       "urls": [
         {
           "sign": "e290f67b97edeaa488b19265e10823e05a2f4560e174cd2cf68a208f32625f43",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T16:45:00Z",
+      "urls": [
+        {
+          "sign": "575871a7c658fe111986b2b005480d8c9296712fc9dc94ab266faffd0e4dc434",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV Urheilun asiantuntija kehottaa Pittsburgh Penguinsia aloittamaan täyden uudelleenrakennuksen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T17:00:00Z",
+      "urls": [
+        {
+          "sign": "3ca9e708d333558267ee6798e508ec085ef2c5f80e6bc9c95ebf1e48500ee720",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Niko Saarinen ja Katja Lintunen antavat ensimmäiset vinkit Big Brother -talon asukkaista",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T16:58:51Z",
+      "urls": [
+        {
+          "sign": "f85c04c80740c36a00d3c7963a2268ed2b9647a7d78525147fee465ee43ac1dd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen ilmavoimat ampuivat alas venäläisen ohjuksen – ruotsalainen sotilasasiantuntija arvioi virheen tai provokaation mahdollisuutta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T18:46:00+02:00",
+      "urls": [
+        {
+          "sign": "806bffb6e077384429681fdc74ee53bd0216eb55cf37902669ec427f4e796a20",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Laulaja Anneli Saaristo on kuollut 77-vuotiaana",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T19:02:00+02:00",
+      "urls": [
+        {
+          "sign": "98b4bfa5b932f96c5bb787cdee0faf641406243f58b0406a58cf7796f4e2b323",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
