@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T11:58:55Z",
+  "updated": "2026-12-25T12:30:01Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -1873,23 +1873,6 @@
       "title": "Grönlannin pääministeri valmistautui Yhdysvaltain mahdolliseen sieppaukseen Trumpin uhkailujen aikana",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T12:48:42Z",
-      "urls": [
-        {
-          "sign": "f101704c2ae832ccd822d7bf170ee2168db8c74647306148cbbb3e50dffb2386",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi tutkii Taipalsaaren pizzaravintolan tuhopolttoa – tilaustyö mahdollisena motiivina",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
       "outlet": "Yle Uutiset"
     },
     {
@@ -7814,7 +7797,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-25T11:40:15Z",
+      "updated": "2026-12-25T12:27:34Z",
       "urls": [
         {
           "sign": "9c754e4759ac9e5bb0b0539af0699c0b8d4edd08981a6a5b9b0fe23691a0ff8b",
@@ -7823,8 +7806,8 @@
           ]
         }
       ],
-      "title": "Ilmavoimat ampui alas todennäköisesti venäläisen ohjuksen – Puolustusvaliokunta koolle",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Ilmavoimat ampui alas todennäköisesti venäläisen KH-101-ohjuksen – Puolustusvaliokunta koolle",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -8443,21 +8426,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-23T14:20:26Z",
-      "urls": [
-        {
-          "sign": "b9747c889dc8ef11b7851f5818a04c03655bc924d8bcd40f8027aa72def20bb1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SM-liigan 21 kannattajaryhmää tuomitsee uuden sarjasuunnitelman häpeälliseksi ja vaatii urheilullisia pääsarjapaikkoja",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T14:22:04Z",
@@ -14913,6 +14881,39 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T12:08:07Z",
+      "urls": [
+        {
+          "sign": "36a5c891662308372db1f972d84d23556e6f34ee65d51060039bec22b3ff137a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläisen risteilyohjuksen alas ampuminen sai laajaa kansainvälistä tukea Suomelle",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T12:30:01Z",
+      "urls": [
+        {
+          "sign": "a29cb5a4e4f580dec528033c3b92f74dec5005c7a734c34b19f7a900134e95b4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
     }
