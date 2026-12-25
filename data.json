@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T20:54:00+02:00",
+  "updated": "2026-12-25T19:05:00Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -2425,55 +2425,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "f2a43135d172f1d6779a47840386d743beba4ca4c3c0ddaee23277bd1ffff9db",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "1d7cd804fc9719a5b2dbac55a9a1f3842423c6aba994f3726578c6568edf3aea",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lahden, Jyväskylän ja Kuopion kaupunginjohtajat ehdottavat yhdeksän suuren kaupungin ja valtion yhteistyötä talouskasvun edistämiseksi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "57d967ecd5c78cb7f66982648a8cc67d34476764fb98ff1ea2fa4870ff1a8576",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin Sanomat 50 vuotta sitten 22.12.1976: Amerikkalainen David T. Warren jakaa säästörahojaan San Franciscossa joulun kaupallistumista vastustaakseen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T00:21:41Z",
       "urls": [
         {
@@ -2874,21 +2825,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T07:18:49Z",
-      "urls": [
-        {
-          "sign": "70bcbd4b9e8613523e73d4443b6b1db8fa48f6ee390f3850bbf533125ace596e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Henkilöauto syttyi palamaan Liperin Ylämyllyssä ja tuhoutui",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-22T20:20:00+02:00",
       "urls": [
         {
@@ -2932,21 +2868,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T07:34:15Z",
-      "urls": [
-        {
-          "sign": "37e9157b12ff425520ac4da0000265bd2c5c02aeab4fdcd1cfa55e2b399ed71a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iivo Niskanen vetäytyy Tour de Skiltä välilevynpullistuman vuoksi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T07:50:59Z",
@@ -8650,36 +8571,6 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T21:00:08Z",
-      "urls": [
-        {
-          "sign": "996cf737828074de7b1ae6bb0fe615d0b0665934989ad6104841dc3252a50019",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Viisi maskipäistä miestä ryösti fitnessvaikuttaja Maria Sole Barbierin kodin Milanossa, varkaille karkasi yli miljoonan edestä omaisuutta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T21:00:37Z",
-      "urls": [
-        {
-          "sign": "dec34159d62dcbb1c22dcc9193c8c0682932d296236b6934e61992910bda0675",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Entinen Jackass-tähti Bam Margera pidätettiin rattijuopumuksesta Floridassa – löytyi sammuneena auton ratista, pidätyskuva julki",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -14909,6 +14800,117 @@
         "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T19:05:00Z",
+      "urls": [
+        {
+          "sign": "368a59e273a792ae62dc500fc21bb1778336ba4639617c3f593dd276cbd5c3ec",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ottawa Senatorsin ylivoimateho on NHL:n heikoin, vaikka joukkue johtaa divisioonaaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T19:03:43Z",
+      "urls": [
+        {
+          "sign": "0d134958d2e19197bf8187cc7735b57ad4bb36a0156df069a7c9ac0404ede5b0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oikeus tuomitsi kuopiolaismiehen 180 euron sakkoihin järjestyksenvalvojan vastustamisesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "f7297c5cfa29dc40cab3be5c320cb5055bfc3e884b27f0856bf08182d79a5eee",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T19:04:01Z",
+      "urls": [
+        {
+          "sign": "e9b058157d382869fd6b40a32f9d419d396746055775d89f276ce38f18da047a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ranskalainen autonsuunnittelija Paul Bracq on kuollut 92-vuotiaana",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "0488ad86c286279945ab030864d2ef0bda8a988f992b45dbdd20944cb4fafc4e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "3587b8516d8500f3654be12658cd08185cb14d28fbf36c2a8e3392eb10ec645c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tbilisi purkaa futuristiset putkirakennukset ja rakentaa tilalle 62-kerroksisen Trump-tornin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T19:04:00Z",
+      "urls": [
+        {
+          "sign": "c38906eee55f7d419b8bdd3428be9747863af39aa26c17eac68eed75f0e4cc5c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Norjan kuninkaallinen perhe julkaisi joulutervehdyksen, Mette-Marit on poissa keuhkofibroosin vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     }
   ]
