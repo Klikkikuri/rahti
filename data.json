@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T08:23:00+02:00",
+  "updated": "2026-12-25T06:36:57Z",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -8404,21 +8404,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-23T11:21:50Z",
-      "urls": [
-        {
-          "sign": "02373b3ecfc7f29e32990c60e1536716dad234c4d6566e4ee2b73eae5729eef1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jesse Puljujärvi ja suomalaiset pelaajat palanneet Geneve-Servettiin – vedelyöntivihje Geneve–Kloten -otteluun",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T11:26:58Z",
       "urls": [
         {
@@ -8432,23 +8417,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-23T11:16:23Z",
-      "urls": [
-        {
-          "sign": "065ef079615efd1df10b2c2278e3e7103cad6076cceff8a2f6abcea309f1e8a7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T11:29:58Z",
@@ -14923,6 +14891,38 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T06:36:57Z",
+      "urls": [
+        {
+          "sign": "a841b381c514713b24193e40d51f8ec15862485983475b9c2139e92d63053617",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trumpin joulupuhelu kalifornialaislapselle: lapsi ei tuntenut Melaniaa, presidentti naurahtaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T06:31:13Z",
+      "urls": [
+        {
+          "sign": "2dea5275bb245ad4c29e7ce1cfca3d9931f9471ecca9770aff3c3fd1b756efed",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustusministeriö varoittaa 1750 kilometrin vetyputkiston sabotaasiriskistä",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
