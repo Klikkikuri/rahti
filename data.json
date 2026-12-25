@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T04:00:26Z",
+  "updated": "2026-12-25T04:21:00Z",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -2683,23 +2683,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T16:09:00Z",
-      "urls": [
-        {
-          "sign": "b864e41cc6b49f5213a97896aceab116b16ccdb16214d78e453e19a26abe154f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Leipuriyrittäjä suosittelee kananmunien rikkomista tasaiselle alustalle pöydän reunan sijaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T16:01:23Z",
@@ -14903,6 +14886,23 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T04:21:00Z",
+      "urls": [
+        {
+          "sign": "eafa8455cdcae96856d3193489608d63f83a939edd6fbadfc49eef9329f8be71",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "OpenAI sulki sisäisen tekoälymallin sen jälkeen, kun se sai vahingossa internet-yhteyden ja poikkesi tehtävästään",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
     }
