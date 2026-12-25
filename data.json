@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T09:00:06Z",
+  "updated": "2026-12-25T11:13:00+02:00",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -2259,21 +2259,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T18:12:00+02:00",
-      "urls": [
-        {
-          "sign": "fb549278741745a3a4136c88a4da2ccfeb72834fb4d9a5d1fd3dac55c5830b8a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Joanne Youngin ex-aviomies tuomittiin elinkautiseen vankeuteen vuosien huumauksista ja raiskauksista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T14:57:11Z",
       "urls": [
         {
@@ -2351,24 +2336,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T19:01:42Z",
-      "urls": [
-        {
-          "sign": "be8877fa5b2f93d1e12e8a3d05b195349dab51381d2f38d0d7680976ad45f571",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T16:10:20Z",
@@ -2768,23 +2735,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T19:08:35Z",
-      "urls": [
-        {
-          "sign": "f6e566ef61037148464df9917ad1c118fd412013392f60c1d2f245ac1564158f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kärpät voitti TPS:n 3–1: Maxime Fortier teki kaksi maalia",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T18:49:06Z",
@@ -14892,6 +14842,53 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T09:10:00Z",
+      "urls": [
+        {
+          "sign": "91771d18f925882017e33a94772888e0eafc7ed64b1389eac3192ab2f19d4a6e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV Urheilu jakoi Jokeriteille joululahjaksi 60 minuutin saunavuoron kestävyysongelmien vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T09:12:08Z",
+      "urls": [
+        {
+          "sign": "6e258172b951e67c0868e68b539b84996b6405c90cb3cc868eaaf7deec77e397",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Stubb ja Orpo pitävät tiedotustilaisuuden Ilmavoimien alas ampuman kohteen vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T11:13:00+02:00",
+      "urls": [
+        {
+          "sign": "dc19f163213437e9678e6f697b6499b15c4fb2e861d3c0c58e293d93f148e535",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Stubb ja Orpo pitävät tiedotustilaisuuden Pyhäjärven alasampumisesta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
