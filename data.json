@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T17:19:54Z",
+  "updated": "2026-12-25T17:43:06Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -1857,23 +1857,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T14:05:24Z",
-      "urls": [
-        {
-          "sign": "fda28553ff1ca928ae7c8d6bef13fb066dcec3d894825c1e3d08018a76ac9ade",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kajaanin vammaisten asumisyksikön turvallisuusongelmat: LVV valvoo korjaustoimenpiteitä, syyttäjät nostavat syytteet neljää työntekijää vastaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T14:10:13Z",
@@ -8565,23 +8548,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T19:07:56Z",
-      "urls": [
-        {
-          "sign": "a98e64296698d6dca9238ed8998354e5226b25d8177e1851d4a320e714f07ebf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tutkijat: Monipuolinen joulupöytä ja eri makumaailmat selittävät jälkiruokahimun",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T06:15:00+02:00",
       "urls": [
         {
@@ -14941,6 +14907,36 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T17:43:06Z",
+      "urls": [
+        {
+          "sign": "b05ae9cd0374692a19bb29f00229bc0e5306b8224b8251b5e18bbea5efe441ee",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kouvolalainen Timo Erikoinen nauraa yhä sukunimeensä liittyville vitsille – hänen nimensä tarkoittaa suomeksi 'erikoinen'",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T17:38:56Z",
+      "urls": [
+        {
+          "sign": "7831fc0dbb3bde21dad51f6bb71e22ac75200dc8cd7e09b623615f05b39fee73",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Arttu Wiskari kertoo Iskelmä-gaalan voittamisesta ja siitä, miksi tarinaa kysytään edelleen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
