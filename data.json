@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T11:41:00+02:00",
+  "updated": "2026-12-25T09:49:17Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -1861,21 +1861,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-21T12:26:06Z",
-      "urls": [
-        {
-          "sign": "6c0a4d3905fc8a0cdeb48acbbc4bcb326e5f633c7b544429a56ba21265f729ee",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kela vahvistaa häiriöt yleistuen hakemisessa, hakemuksia tulee jättää maanantaina",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-21T12:55:38Z",
       "urls": [
         {
@@ -2381,23 +2366,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T18:45:00+02:00",
-      "urls": [
-        {
-          "sign": "cb998cf372bd8a8bedbfd72a34c9967cf6bbf5fe038f3fd91bacf5bd0ce58cae",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mielipidekirjoitus: Sairaanhoitaja Marja-Liisa Haapakorva kehottaa osoittamaan rakkautta eläville, ei vain muistotilaisuuksissa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T18:53:00+02:00",
@@ -8458,21 +8426,6 @@
         }
       ],
       "title": "Joulun viikon urheilutapahtumat televisiossa: MM-darts, NBA, Valioliiga ja Liiga",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T13:29:17Z",
-      "urls": [
-        {
-          "sign": "e7ef13a119b42b1a8a1fb2f716a22dc458aa4550fa0bc73321c14b52da1ff98e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Zelenskyi armahti Suomessa tuomitun avustustyöntekijän",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14816,7 +14769,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-25T09:12:08Z",
+      "updated": "2026-12-25T09:49:17Z",
       "urls": [
         {
           "sign": "6e258172b951e67c0868e68b539b84996b6405c90cb3cc868eaaf7deec77e397",
@@ -14825,9 +14778,11 @@
           ]
         }
       ],
-      "title": "Stubb ja Orpo pitävät tiedotustilaisuuden Ilmavoimien alas ampuman kohteen vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
+      "title": "Presidentti Stubb, pääministeri Orpo pitävät tiedotustilaisuuden Ilmavoimien alas ampuman kohteen vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14891,6 +14846,53 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T09:48:07Z",
+      "urls": [
+        {
+          "sign": "1d6041d749fa1efd79b553637c52a74a19ef124dfb3370701d91f08528ed0b59",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Euroopan taukopaikkavertailu: Suomen moottoriteiden levähdyspaikat saivat korkeat arviot – Orimattilan Tuuliharja kärjessä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T09:48:08Z",
+      "urls": [
+        {
+          "sign": "327d0abddc5c7dc7f51cf96a8cde515c90e5c500790812e241e164a8b6339328",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kiina vaatii Yhdysvaltoja lopettamaan sotilaallisen uhkailun ja pakotteet Kuubaa vastaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T11:45:00+02:00",
+      "urls": [
+        {
+          "sign": "b0e296558d4cbd5306ccfe69c490bcf5234e27dd5fef710788516a22fdd323f1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukijan mielipide: Pappi Katja Pääkkönen vaatii yhteiskunnan turvaamaan ihmisarvon vahvalla hyvinvointivaltiolla",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
