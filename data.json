@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T15:32:22Z",
+  "updated": "2026-12-25T15:53:15Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -2964,23 +2964,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T06:07:01Z",
-      "urls": [
-        {
-          "sign": "5f85000ae276cb1e6afdc3f4fc608efab85ef8b233bc072c80a0818b5b20f096",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trumpin Grönlanti-intressit aiheuttivat kriisin – DR: saari varautui pahimpaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T06:23:24Z",
@@ -14872,7 +14855,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-25T15:22:17Z",
+      "updated": "2026-12-25T15:53:15Z",
       "urls": [
         {
           "sign": "cf8ab8798c62dbb1669970fdafd930c9e464cefff770886dcb02bdf10856cbce",
@@ -14884,8 +14867,7 @@
       "title": "Ilmavoimat ampui alas ohjuksen, joka lensi kohti Haapajärven asevarikkoa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
+        "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14935,6 +14917,23 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T15:43:25Z",
+      "urls": [
+        {
+          "sign": "db377e05f48a625be65ed189e9ebb015c826f6ec26977ace6fc0645d743478d3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Rajavartiolaitos sai Venäjältä ensimmäiset vastaukset ohjusloukkauksesta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
