@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T14:58:16Z",
+  "updated": "2026-12-25T15:12:19Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -1857,21 +1857,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T13:00:06Z",
-      "urls": [
-        {
-          "sign": "862e8ca89219fc83e3c208f8fb42d1846b20a7ad7d231095794bd1665b12ce20",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Opaskoira Ellen toipui Lahden liikenneonnettomuudesta nopeasti eikä kokenut pelkoa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T13:15:02Z",
@@ -8715,36 +8700,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T17:28:12Z",
-      "urls": [
-        {
-          "sign": "68cdb8510d0116a406421681afbca19c2496b757134878e8f3a4ebc1e158fbf2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SDP:n puheenjohtaja Lindtman: Wille Rydmanin joulukorttivideo ei ole arvokasta käytöstä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T17:34:48Z",
-      "urls": [
-        {
-          "sign": "ff97f54bca6bfdf1497cf9fef3a18c2e2a4fce6e69178317c4eabaf9d53e9e15",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi: Entisen NHL-maalivahdin Antti Niemen kuolema oli tapaturma, rikosepäilyjä ei ole",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T17:36:00Z",
       "urls": [
         {
@@ -14920,6 +14875,57 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T15:05:00Z",
+      "urls": [
+        {
+          "sign": "33e47128f4f00a4740a3dfa15e90a4e918578d73e04f16ac62b65d9d3d34eb16",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen ohjus päättyi Pyhäjärvelle – Puolustusministeri Häkkänen: Kyse on Venäjästä, ja se tekee tästä vakavaa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T15:12:19Z",
+      "urls": [
+        {
+          "sign": "23fc046f2e8adc496e4e64acbf1f83dac4a2001d56813cf34cae5ae977fe11b7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T15:11:27Z",
+      "urls": [
+        {
+          "sign": "d2be42162cf2801e39cabc1f47ebd61a08b958fe2ec1347b4fdb4fae34265d92",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ruotsalainen Lea Bank vahvistaa tietomurron, suomalaisten asiakkaiden henkilötiedot vuotaneet",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
