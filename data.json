@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T18:45:00Z",
+  "updated": "2026-12-25T20:54:00+02:00",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -2885,21 +2885,6 @@
       ],
       "title": "Henkilöauto syttyi palamaan Liperin Ylämyllyssä ja tuhoutui",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T07:14:04Z",
-      "urls": [
-        {
-          "sign": "be9375c1a13655c205f530b950b328237ad9e69b8dd46c961d65443c69872548",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mira Luoti saapui käräjäoikeuteen ja kiitti saamaansa tukea",
-      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14294,7 +14279,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-25T18:02:00+02:00",
+      "updated": "2026-12-25T20:54:00+02:00",
       "urls": [
         {
           "sign": "2faae96f71055f95b18286b799306ce4a7bd4326d2d14d68a1a1f93b7b6d6724",
@@ -14303,7 +14288,7 @@
           ]
         }
       ],
-      "title": "Nato, EU ja pohjoismaat tuomitsevat Venäjän ohjuksen Suomen ilmatilassa – Venäjä ei kommentoi",
+      "title": "Nato, EU ja länsimaat tuomitsevat Venäjän ohjuksen Suomen ilmatilassa – Venäjä ei kommentoi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
@@ -14907,6 +14892,24 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T18:34:51Z",
+      "urls": [
+        {
+          "sign": "01ebddf434a3ba507e40bb9bffe78da61acdece1d88fdca0cfdf37b8dada8336",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui venäläisen ohjuksen alas, tutkija arvioi syitä, Nato-vaikutukset",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
