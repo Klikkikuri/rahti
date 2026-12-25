@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T05:00:00Z",
+  "updated": "2026-12-25T05:08:43Z",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -1906,21 +1906,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-21T10:46:23Z",
-      "urls": [
-        {
-          "sign": "8f90da74f57b3742fed40ea6ff112611fd03a02977a43859c87bbe722768fc0a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Paavi Leo XIV kehottaa katolista kirkkoa tekemään enemmän hyväksikäytön uhrien toipumisen eteen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T11:22:58Z",
@@ -8312,21 +8297,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-23T10:25:56Z",
-      "urls": [
-        {
-          "sign": "8984fa82cce2aa1ea48783a51687991b514824c948fa652b455e906edbda8dd4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tuomariston mukaan Kia PV5 tarjoaa länsiauton ominaisuudet kiinalaisauton hinnalla ja sijoittui neljänneksi Vuoden sähköautokilpailussa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T10:51:58Z",
       "urls": [
         {
@@ -8338,21 +8308,6 @@
       ],
       "title": "Ernest Lawson muistelee Sami Pitkämöä: ”Raudanluja ammattilainen ja lämpimä ihminen”",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T10:34:31Z",
-      "urls": [
-        {
-          "sign": "3221c5a7528e4c77dc0f6233946f331c665cecee6222dd69eb543fc74dcf4ca5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi vangitsi 42-vuotiaan murhasta epäiltynä Seinäjoella",
-      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14901,6 +14856,55 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T05:02:55Z",
+      "urls": [
+        {
+          "sign": "0a9649171933f65a9611eef0354e5e631d3fbf0d4c6cab37c9e22aac38775968",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yle-toimittaja Antti Kuronen kertoo Itä-Ukrainan vaaratilanteestaan vuonna 2014 ja urastaan konfliktialueilla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T05:07:04Z",
+      "urls": [
+        {
+          "sign": "814653a6165c4083543517594d244815a7a37007f54e4e6018bd9e77fc647d9b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T05:08:43Z",
+      "urls": [
+        {
+          "sign": "de5ac1d3d08179541e177e797a72b2cda2127cfbee5209b86356ef337e8e5dd7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ylen selvitys: Spotify vahvistaa supertähtien valinnanvapautta – yhä useampi ohittaa Suomen keikkakiertueellaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
