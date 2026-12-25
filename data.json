@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T20:09:50Z",
+  "updated": "2026-12-25T20:30:00Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -8556,38 +8556,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T22:00:51Z",
-      "urls": [
-        {
-          "sign": "aad0e0bd556aa2b286069bb4cc39a8fffa7da1645cc63d8cd701cf085c34ea33",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäjä iski Kiovaan ja Punaisen Ristin pääkonttoriin ennen joulutulitaukoa – iskut osuivat myös Naton aluevesille",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T23:44:16Z",
-      "urls": [
-        {
-          "sign": "fcf0e1b6ef770ccbff03e9cf32628fc8544a2e170952905360e22342bda92656",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tutkija Elisabeth Braw: Suomen vinkki saattoi estää kaapelirikon Suomenlahdella",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T02:00:00+02:00",
       "urls": [
         {
@@ -14911,6 +14879,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T20:30:00Z",
+      "urls": [
+        {
+          "sign": "85a630c6f5d8b412c312ff02cc0fab5317821f5c11e77abaf70b2481db8b848a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Englantilainen jalkapalloilija Lui Bradbury kertoo kokemuksistaan Suomessa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T20:28:27Z",
+      "urls": [
+        {
+          "sign": "877fda9865d23901e510e0c6b3d69006454dfcae6929f6925b929d297894d60b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Rajavartiolaitos tutkii Venäjän lentokoneen epäiltyä ilmatilaloukkausta Porvoon edustalla",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
