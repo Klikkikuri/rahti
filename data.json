@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T09:29:07Z",
+  "updated": "2026-12-25T11:41:00+02:00",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -2780,21 +2780,6 @@
       ],
       "title": "Serbian viranomaiset pidättivät entisen pääministerin talousrikosepäilyistä ja pakkolunastusjuonesta",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T19:35:20Z",
-      "urls": [
-        {
-          "sign": "5f788869b68e29a2d38a6b7b024bc19d5441926686c791773c0ebe9b352a6e79",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Britannian ylähuoneuudistus sytytti kuningaskiistan – pääministeri lupaa toimenpiteitä vuotajia kohtaan",
-      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14690,7 +14675,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-25T08:58:14Z",
+      "updated": "2026-12-25T09:37:53Z",
       "urls": [
         {
           "sign": "57a1783d0c195bc1618042f4df7f5dff0b8516dce0510e72f73f1b86f924adfc",
@@ -14699,7 +14684,7 @@
           ]
         }
       ],
-      "title": "Lounais-Suomen poliisi: joulun kotihälytykset nousivat 20 prosenttia",
+      "title": "Lounais-Suomen poliisi: Joulun kotihälytykset nousivat 20 prosenttia",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14846,7 +14831,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-25T11:28:00+02:00",
+      "updated": "2026-12-25T11:41:00+02:00",
       "urls": [
         {
           "sign": "dc19f163213437e9678e6f697b6499b15c4fb2e861d3c0c58e293d93f148e535",
@@ -14889,6 +14874,23 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T09:32:00Z",
+      "urls": [
+        {
+          "sign": "4ab9d8723d04e8bfb9b7007d8799d5e9fd1fef43a7b752f9024fa5cae7d711dc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Erikoislääkäri Samuli Nissinen kertoo, milloin närästys voi viitata sydänkohtaukseen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
