@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T06:08:34Z",
+  "updated": "2026-12-25T08:23:00+02:00",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -2210,21 +2210,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T15:45:00+02:00",
-      "urls": [
-        {
-          "sign": "2859c7107ff41f464af09cbe627494f1ef6f5e42d2bd32d59f0af9f0d3367d0d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "S-ryhmä ja Lidl tarjoavat 20 prosentin alennuksen hedelmistä ja vihanneksista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T13:46:58Z",
       "urls": [
         {
@@ -2574,23 +2559,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-21T17:20:37Z",
-      "urls": [
-        {
-          "sign": "0873fc545b2899fc618c5e3217f629e7a6a6858d2d1d9e6b264854fdbe657d94",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "STM:n työryhmä ehdottaa sosiaalisen median ikärajan nostamista 16 vuoteen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-21T11:28:19Z",
       "urls": [
         {
@@ -2730,38 +2698,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T17:04:55Z",
-      "urls": [
-        {
-          "sign": "13255fb33e65c1eae7255d3768d07731ca0361aa7286e5b59b8fdf8de919467a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Autonkuljetusrekka kaatui Seinäjoella – kolme autoa putosi ojaan, henkilövahinkoja ei aiheutunut",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T17:05:00Z",
-      "urls": [
-        {
-          "sign": "e48d9db990a49cca848f22a8a7f57957338c11965e4b1e3367b3635050cd7774",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Niko Saarinen paljastaa Big Brotherin ensimmäisen käänteen, katsojat äänestävät talon 14. asukkaasta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T19:15:00+02:00",
@@ -14877,7 +14813,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-25T06:03:52Z",
+      "updated": "2026-12-25T06:16:33Z",
       "urls": [
         {
           "sign": "8cabc385e8a99934b4e3f3d9270fd687be3003d3cc1c3fff633e8a2074bbf386",
@@ -14886,7 +14822,7 @@
           ]
         }
       ],
-      "title": "Poliisi pidätti Pattayalla suomalaisen miehen surmanneen epäillyn",
+      "title": "Paikallismediat: Suomalainen mies ammuttiin kuoliaaksi Pattayalla joulupäivänä",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14920,6 +14856,73 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T06:02:00Z",
+      "urls": [
+        {
+          "sign": "8dc551127c5aa563d7c58a8336e480a195d89e985f00b76b1c5ba293054d0486",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Reijo Oras muistelee kuollutta tytärtään Olivia Orasta ja kertoo elämän raskaista menetyksistä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T06:05:00Z",
+      "urls": [
+        {
+          "sign": "5bed4c1bfc82de272a34045dd17406220dd06bb0f2a5ca6f1a61c49d9663683b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jääkiekon valmentajalegenda Hannu Jortikka täyttää 70 vuotta – haastattelussa TPS:n merkityksestä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-25T08:23:00+02:00",
+      "urls": [
+        {
+          "sign": "763cf48d5502e4ff465177fdff93ea9afa30df94c8e24877bc72a474db79ff05",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomalaismies kuoli ampumavälikohtauksessa Pattayalla – poliisi pidätti epäillyn",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T06:14:00Z",
+      "urls": [
+        {
+          "sign": "7fbf28a0fd64c4fcf68f2f51ed3fdef0509987d6d168e65f3252714a25ccf709",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Keittiömestari Roy Norro opettaa hyödyntämään joulupöydän silliä ja graavilohta lämpimiin ruokiin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
