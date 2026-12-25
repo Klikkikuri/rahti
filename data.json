@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T07:00:06Z",
+  "updated": "2026-12-25T07:10:06Z",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -2540,23 +2540,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-21T11:28:19Z",
-      "urls": [
-        {
-          "sign": "df9b5452fb82192c45108f07618cb43777656911c96affc3196ff58e714cb130",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Keski-Suomen hyvinvointialue vähentää 35 johtajanpaikkaa ja säästää 1,5 miljoonaa euroa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T16:10:20Z",
@@ -8432,23 +8415,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T11:37:19Z",
-      "urls": [
-        {
-          "sign": "f490c112edcd9f7470dc3796f5a67c29e001d98b8fbcd1c4beddde42318107d9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Muusikko Sami Pitkämö kuoli äkilliseen sairauskohtaukseen Helsingissä – jätti Tanssii tähtien kanssa -ohjelman keväällä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T00:16:00+02:00",
       "urls": [
         {
@@ -8558,23 +8524,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-23T11:46:02Z",
-      "urls": [
-        {
-          "sign": "1c442fd251272432e29da29f13eb2402cb42da53da6414aacf029a20437de0fc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "67-vuotias mies ajoi tullimiehen päälle Turun satamassa – poliisi epäilee murhan yrityksestä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T11:59:05Z",
@@ -14925,6 +14874,51 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T07:06:33Z",
+      "urls": [
+        {
+          "sign": "3a58809f5506da3ea3cbdd6c20982bc797a9284d7c717f90ec82dedd0eb28510",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Cédric Doumbé tyrmäsi Jake Paulin nyrkkeilyottelussa Dubaissa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T07:10:06Z",
+      "urls": [
+        {
+          "sign": "6a9b2fb110b910a9a2f7fda2d95db5068fde97e182b0741ed70c3b382885c467",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Omakotitalo syttyi palamaan Jyväskylässä perjantaiaamuna, liekit lyöivät katosta läpi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T07:03:21Z",
+      "urls": [
+        {
+          "sign": "4a2bdcf2d18db4fdccb17f16d4934f4ccf8d8cf10c81215d4d9170e42f1f6e1a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "George Michael löydettiin kuolleena kotoaan 10 vuotta sitten – laulaja piilotti seksuaalisen suuntautumisensa ja eli kaksoiselämää",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
