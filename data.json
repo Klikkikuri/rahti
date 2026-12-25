@@ -2152,23 +2152,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T15:00:00+02:00",
-      "urls": [
-        {
-          "sign": "234bca8fe602ce235878fe3552759e7d8ef234efaefd0c542135124fbfea0963",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mielipide: Suomen Mentorit ry:n perustaja haastaa yritykset palkkaamaan korkeakoulutettuja nuoria",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-21T13:15:02Z",
       "urls": [
         {
@@ -2507,23 +2490,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-21T15:00:12Z",
-      "urls": [
-        {
-          "sign": "58db6bad3ebc1e8560ab492c13330ef86fa2cd0bc169b2de070bf80b5ce8508e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lululemon avaa ensimmäisen myymälänsä Helsinkiin maaliskuussa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T14:57:11Z",
@@ -14905,6 +14871,40 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T06:00:00+02:00",
+      "urls": [
+        {
+          "sign": "de89bd77138c17e001499abd7ba2359e7b300478a5ef03cf92549e81cc2286a3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T04:00:00Z",
+      "urls": [
+        {
+          "sign": "a17f977f44aa2855e091534c2f6deff0cb4af8927101966500dc2aa05587cf7d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sini Vuoren katoamisesta kulunut lähes neljä vuotta – äiti Milja Mätö kertoo dokumentissa perheen odotuksesta ja toivosta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
