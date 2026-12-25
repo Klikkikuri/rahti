@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T05:41:00+02:00",
+  "updated": "2026-12-25T04:00:26Z",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -20,21 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-04T04:00:53Z",
-      "urls": [
-        {
-          "sign": "03e2a2016f3f96e4f9fba7b2483a2368cd6498c65227b613adb45735beb5cd30",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Galaxie julkaisi kappaleen Galaxien avaruusjoulu ÄKS:n Joulumanteli-kalenteriin – ideoinnissa käytettiin tekoälyä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-04T08:14:39Z",
@@ -2242,21 +2227,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T15:00:00+02:00",
-      "urls": [
-        {
-          "sign": "8d148d6d6c7dbc13c6e37b5ed893f2ce1f5485ea27bf35b31ff591ae74c97d27",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kela valvoi etätyöntekijöiden suoriutumista – työtuomioistuin totesi yhden irtisanomisen laittomaksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T20:40:00+02:00",
@@ -8301,23 +8271,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T09:42:47Z",
-      "urls": [
-        {
-          "sign": "ef35b2bf549a0d91dd25e717e6af41f6bbdb918efb621570e5b2b011089ca729",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "11 SM-liigan seuraa hylkää uuden sarjahankkeen ja pysyy nykyliigassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T12:06:00+02:00",
       "urls": [
         {
@@ -8410,23 +8363,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-23T09:56:45Z",
-      "urls": [
-        {
-          "sign": "d5a587e12e5c07a69e205f17411528b23903e5974efa475b863d33eed495b868",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tampereen Tappara: Ei päätöstä SM-liigasta irtautumisesta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T13:15:36Z",
@@ -14920,6 +14856,53 @@
       ],
       "title": "YK nimesi Catherine Pollardin väliaikaiseksi pääsihteeriksi – ensimmäinen nainen tehtävässä",
       "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T04:00:20Z",
+      "urls": [
+        {
+          "sign": "d395140556eb0cff0056093c61a0f0eb99422b400538cce1d1aa75d558d04e34",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T05:41:00+02:00",
+      "urls": [
+        {
+          "sign": "59e072497a62426a595e9c2bf7f27860f265c343515366f834f870d5a35f85cf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin pelastuslaitos sammutti tulipalon Suursuon sairaalassa ja evakuoi 16 henkilöä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-25T04:00:26Z",
+      "urls": [
+        {
+          "sign": "688913d75ce0399010cdc29a61baf25a3a688c9df619f13c1a4d4d10634636d8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Britbox tuo Kuningas Charles III:n joulupuheen Suomeen",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
