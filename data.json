@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T06:36:57Z",
+  "updated": "2026-12-25T07:00:06Z",
   "entries": [
     {
       "updated": "2026-12-25T01:34:52Z",
@@ -2238,23 +2238,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T16:15:00+02:00",
-      "urls": [
-        {
-          "sign": "05ccc1aefad873790cdcf83d156742065a21bd18737b635b9637b96535ca4267",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukijan mielipide: Juha Säijälä puolustaa arkkipiispa Luomaa: köyhien aseman puolustaminen on kristinuskon ydintä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T14:05:24Z",
@@ -8355,21 +8338,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T11:22:20Z",
-      "urls": [
-        {
-          "sign": "47fe7aafa76e2ee640137d1b2da41d3ebfce4a6cfdf7174cdbf58d410e579b4c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oulun Kärpät ja Tuukka Tieksola purkaneet sopimuksen yhteisymmärryksessä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-23T11:11:55Z",
@@ -14923,6 +14891,40 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T07:00:06Z",
+      "urls": [
+        {
+          "sign": "e48a08ea2bade5924654614fa852a40a5e659dc368bc44ed962149390386f794",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Linus Torvalds korjasi Dell XPS 13 -läppärin Wi-Fi-ongelman yhdellä koodirivillä, yhdisti korjauksen Linux-ytimeen 7.4",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T09:00:00+02:00",
+      "urls": [
+        {
+          "sign": "8005d051998c18303ad9bbccf2289bce3ccf2af493163320be70e0f37bce8615",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
