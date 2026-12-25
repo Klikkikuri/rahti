@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-25T11:11:22Z",
+  "updated": "2026-12-25T11:28:51Z",
   "entries": [
     {
       "updated": "2026-12-25T09:29:07Z",
@@ -1908,21 +1908,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-21T12:37:50Z",
-      "urls": [
-        {
-          "sign": "5e96df1969503c9403ba28e357aff6e781ec0640ab370c1fa4e3ba62e647023f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Islannin viranomaiset päättivät ampua kaksi jääkarhua Pohjois-Islannissa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-21T20:59:00+02:00",
       "urls": [
         {
@@ -2259,23 +2244,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-21T20:43:33Z",
-      "urls": [
-        {
-          "sign": "72aae9dad6713cef314100925c19f921596bf2a539d84c78c9d198cea855fbe9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Fintraffic ennustaa joululiikenteen ruuhkahuiput tiistaille ja keskiviikolle – liikenneohjaus kehottaa lähtemään aamulla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-21T15:15:27Z",
@@ -14597,7 +14565,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-25T13:09:00+02:00",
+      "updated": "2026-12-25T13:25:00+02:00",
       "urls": [
         {
           "sign": "dc19f163213437e9678e6f697b6499b15c4fb2e861d3c0c58e293d93f148e535",
@@ -14606,7 +14574,7 @@
           ]
         }
       ],
-      "title": "Stubb: Ilmatilaa loukannut kohde oli todennäköisesti venäläinen risteilyohjus",
+      "title": "Presidentti Stubb: Puolustusvoimat ampui alas todennäköisesti venäläisen ohjuksen",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14627,7 +14595,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-25T11:05:09Z",
+      "updated": "2026-12-25T11:23:51Z",
       "urls": [
         {
           "sign": "b455c1e226bd1bd60bda029352eb2d895fb2bafe685db58c140ad51f4a817c59",
@@ -14636,8 +14604,8 @@
           ]
         }
       ],
-      "title": "Presidentti Stubb ja pääministeri Orpo pitävät tiedotustilaisuuden joulupäivänä Mäntyniemessä",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Presidentti Stubb ja pääministeri Orpo: Pyhäjärvelle ammuttu ilma-alus oli todennäköisesti venäläinen KH-101-ohjus",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14895,6 +14863,38 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-25T11:28:51Z",
+      "urls": [
+        {
+          "sign": "d0adba9af025c2fb1ee4362542b5761b8f1acbfcfa62365a38c2214cd70b7795",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui alas venäläisen H-101-risteilyohjuksen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-25T11:20:00Z",
+      "urls": [
+        {
+          "sign": "4355a29bf4ec0ad78b159fd306572bad823eafefd021d5370f60d61e6818e87a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Harri Heliövaara suunnittelee olympiaosallistumista Los Angelesin 2028 kaksinpeliin vaihtamalla parinsa Julian Cashiin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
