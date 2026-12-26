@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T23:06:31Z",
+  "updated": "2026-12-27T01:29:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -2874,23 +2874,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T18:00:00+02:00",
-      "urls": [
-        {
-          "sign": "6635ff29c3d99576869ac6c1790456c9d9dd15ad2a16995b0c9bcd66cc8d02c2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-22T18:17:00+02:00",
@@ -8529,21 +8512,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-25T05:34:04Z",
-      "urls": [
-        {
-          "sign": "55d9ba8032ecbf9817311b49f461085cdc8b6b1a0f8ea1445a985f6b35c550ae",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ravitsemusterapeutit: Nämä kuusi juomaryhmää voivat haitata suoliston terveyttä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T05:58:09Z",
@@ -14930,6 +14898,36 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T23:17:05Z",
+      "urls": [
+        {
+          "sign": "7e5d843e5bd40b4cd12da29da79563c8345d34b8164efc492c7c5a7914125ff1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjän Dudinkassa hätätila sähkö- ja lämpökatkosten vuoksi – Putin vaatii selitystä viranomaisilta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T01:29:00+02:00",
+      "urls": [
+        {
+          "sign": "7d048939a748c272e4f19d5c27a0c340633e5f0051130e69268404c016a4c141",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Netanjahua tukevat mielenosoittajat ja poliisi törmäsivät Tel Avivissa – hallitus kutsuu hätäkokoukseen väkivallan vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
