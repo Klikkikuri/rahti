@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T17:04:00+02:00",
+  "updated": "2026-12-26T17:30:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T14:57:41Z",
@@ -2593,21 +2593,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T13:26:00+02:00",
-      "urls": [
-        {
-          "sign": "72934ad609eeb30bf3aef25c2913505a0fd59de24b3543eddfccf8a8de520e4c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suunto vähentää noin puolet suomalaisesta henkilöstöstään toimintojen siirryttyä Kiinaan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T15:30:00+02:00",
       "urls": [
         {
@@ -2869,21 +2854,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T13:36:17Z",
-      "urls": [
-        {
-          "sign": "f4c0dd50b9fd79c254aa24823be074b5f2a21535418d166bae80eff3d57d9f12",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Käräjäoikeus vangitsi miehen taposta epäiltynä Seinäjoella",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-22T13:49:49Z",
       "urls": [
         {
@@ -2927,21 +2897,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T14:05:05Z",
-      "urls": [
-        {
-          "sign": "b876993e4b06c9d4307d050bbaa46b0c57a65f815ac163c01dc91a755c2066e6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kela käsittelee teknisen häiriön vuoksi viivästyneet asumistuet: valtaosa ehtii tilille ennen joulua",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T14:23:27Z",
@@ -12874,7 +12829,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-26T17:04:00+02:00",
+      "updated": "2026-12-26T17:16:00+02:00",
       "urls": [
         {
           "sign": "ef96cddf551fd54d1e55d22f95c0f3911519007ff614abff6d8389ea96af4111",
@@ -12884,7 +12839,7 @@
         }
       ],
       "title": "Suomen ilmavoimat ampui alas venäläisen risteilyohjuksen – rajaviranomaiset tapaavat alkuviikosta",
-      "clickbaitiness": "Extremely Clickbaity",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14743,7 +14698,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-26T14:20:51Z",
+      "updated": "2026-12-26T15:23:48Z",
       "urls": [
         {
           "sign": "2e8631f40829a2cf5dadf79232b5222ef8149daa32617db03ba249c4ff33ffbd",
@@ -14921,6 +14876,57 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T15:19:38Z",
+      "urls": [
+        {
+          "sign": "a761baa686475dc9815e9f060b3707a6798f44bb2876811854fb2f8c96953fbe",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "KalPa-fanit osoittivat mieltään SM-liigan kuuden seuran irtautumisaikeita vastaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T17:30:00+02:00",
+      "urls": [
+        {
+          "sign": "b009b0de923b29b6321a31a50b5bf009a8d026c3d73fccb49029ccb0747d120d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T15:17:08Z",
+      "urls": [
+        {
+          "sign": "e807fa30dd5b54588b4c75a7bab4476f1a55b1bdc94189865a25dcf477f95f82",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen lentokone loukkasi joulupäivänä Suomen ilmatilaa Porvoon edustalla",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
