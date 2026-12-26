@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T04:00:19Z",
+  "updated": "2026-12-26T04:06:31Z",
   "entries": [
     {
       "updated": "2026-12-25T23:03:41Z",
@@ -2648,21 +2648,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T07:35:57Z",
-      "urls": [
-        {
-          "sign": "8a62e399d8d7e6f255378ebcf3e66b3b763794bcef09acf8114d4913a30b60a2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mira Luodin ja Makwan Amirkhanin välisen rikosasian käsittely jatkui Espoossa – Amirkhani ei saapunut, oikeusavustaja Uoti vihjasi uudesta tiedosta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T07:40:09Z",
@@ -8836,23 +8821,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T06:10:56Z",
-      "urls": [
-        {
-          "sign": "0c8cfe12c2cb1c07bb24f53d2320af734274e294cafda16d67fee24bf8b46c06",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pirkko Mannola muistelee joulunviettoaan: tyttären syntymä nelikymppisenä muutti juhlan merkityksen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T08:00:00+02:00",
       "urls": [
         {
@@ -14908,6 +14876,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T04:06:31Z",
+      "urls": [
+        {
+          "sign": "bd0d4509cea4184adc7d5229949497d87cf6db92c9f99e5bae063d3ac4756a87",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "WSJ: Stubbin ja Støren puhelu Putinin kanssa näyttäisi vaikuttaneen Venäjän ohjusvaroitukseen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T04:00:00Z",
+      "urls": [
+        {
+          "sign": "d99a79666d6b653e9023012df9196f87a0bb7e31c497ab2562e6d900864bbce0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vuorikiipeilijä Anni Penttilä: Kuoleminen kilpailumotivaation vuoksi on \"tyhmää ja turhaa\"",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
