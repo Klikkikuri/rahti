@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T10:30:00Z",
+  "updated": "2026-12-26T12:50:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T08:51:50Z",
@@ -2430,36 +2430,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T10:36:51Z",
-      "urls": [
-        {
-          "sign": "7f781eaa903d504dcecbea09ffb94998edf08b4dc3a0b364812586e9488cb872",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tanskan viranomaiset lopettivat etsinnät laivalta Itämereen pudonneen naisen perässä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T10:14:00+02:00",
-      "urls": [
-        {
-          "sign": "68e581bba592531bf0f8c17a73ee7659cc970cf186c9b68a4a7d23aa766f5f14",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jalkapallovalmentaja Erkka V. Lehtola asettuu SDP:n ehdokkaaksi Helsingin vaalipiirissä kevään eduskuntavaaleissa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T08:11:03Z",
       "urls": [
         {
@@ -2817,21 +2787,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T10:42:08Z",
-      "urls": [
-        {
-          "sign": "87878292f415a7cb8413d7cddf7ea6713b8c85037cb01dde4df974319e811b56",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tyksin erikoislääkärien mukaan potilastietojärjestelmän uudistus hankaloittaa työtä ja vaarantaa potilasturvallisuuden",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T12:30:00+02:00",
@@ -13976,7 +13931,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-26T12:24:00+02:00",
+      "updated": "2026-12-26T12:30:00+02:00",
       "urls": [
         {
           "sign": "ef96cddf551fd54d1e55d22f95c0f3911519007ff614abff6d8389ea96af4111",
@@ -13985,7 +13940,7 @@
           ]
         }
       ],
-      "title": "Suomen ilmavoimat ampui alas venäläisen risteilyohjuksen – joulupäivänä epäillään kuljetuskoneen ilmatilaloukkausta",
+      "title": "Suomen ilmavoimat ampui alas venäläisen risteilyohjuksen – joulupäivänä kuljetuskoneen epäillään loukanneen ilmatilaa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14916,6 +14871,55 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T10:39:50Z",
+      "urls": [
+        {
+          "sign": "94d4cbab6187e8664a7adca38a5b1318b1096fec5e0bcef47b67d9c87e593a02",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "FIS poisti venäläishiihtäjä Denis Spitsovin neutraalien urheilijoiden listalta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T12:50:00+02:00",
+      "urls": [
+        {
+          "sign": "fa755897039d1cd2f3284cbc3751c0caf6adce63cf5a0310362a3c7a579eb56e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T10:29:30Z",
+      "urls": [
+        {
+          "sign": "8c49a8c5e578985e07afdd4e08f5f3b5483b6228bd3aa5ec5a715b9d57263d71",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen ilmavoimat ampui joulukuussa alas venäläisen ohjuksen, rajavartiolaitos tutkii toista ilmatilaloukkausta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
