@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T03:30:35Z",
+  "updated": "2026-12-26T04:00:19Z",
   "entries": [
     {
       "updated": "2026-12-25T23:03:41Z",
@@ -20,21 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-05T04:00:57Z",
-      "urls": [
-        {
-          "sign": "9e5b6a91bbe2bda81dd4eb3ab09ce29d688c10e0478b585e9094a2664409f237",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Joulumantelin 5. luukku: Maria Vesamäki levytti Aasi ja timpurin muija -kappaleen uudessa sovituksessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-06T04:00:55Z",
@@ -8791,23 +8776,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T05:35:03Z",
-      "urls": [
-        {
-          "sign": "800882d5c1410dda74b50b213a51bbabb503a4307dbbb3650a2fc27b5db7a2a0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jouluaattona sydäninfarktin riski kasvaa – asiantuntijat listaa oireet, kehottaa soittamaan 112",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T05:34:01Z",
       "urls": [
         {
@@ -8915,21 +8883,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-24T06:07:19Z",
-      "urls": [
-        {
-          "sign": "f8945c45091ca4d84c5350af88453d2f50644f92208b262aec2cda43e95f6754",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oulun poliisi on löytänyt Ilmavoimien alas ampuman kohteen Pyhäjärvellä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-24T06:23:18Z",
@@ -14908,6 +14861,53 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-26T04:00:19Z",
+      "urls": [
+        {
+          "sign": "c1d97bca0cbf71156a56a0d5d08eb84b21ad9ff11287943db7f280f2110ac0e9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T04:00:11Z",
+      "urls": [
+        {
+          "sign": "ee71b23315d4a4779308df91be5be80924ed5d6957e315134fcd6441d990193c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pekka Ouli julkaisee Joulumantelin kymmenvuotisputken uuden swing-joululaulun Tipaton tammakuu",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-26T04:00:10Z",
+      "urls": [
+        {
+          "sign": "b6153054edff897c72e46859c6d785f3ea32fd9c4965382c79a50a5f22b16338",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Stratovariuksen basisti Lauri Porra: 'Jean Sibelius oli isoäitini isä'",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
