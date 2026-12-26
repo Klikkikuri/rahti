@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T10:00:24Z",
+  "updated": "2026-12-26T10:05:02Z",
   "entries": [
     {
       "updated": "2026-12-26T08:51:50Z",
@@ -1861,21 +1861,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-21T16:34:53Z",
-      "urls": [
-        {
-          "sign": "3f63453efdbdcb59490fd477d130520b3f90cef32d50e350c171ae578c74721b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kunnat vähentävät opettajien työpaikkoja oppilasmäärien laskun myötä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-21T16:56:00Z",
       "urls": [
         {
@@ -2846,23 +2831,6 @@
       "title": "Tyksin erikoislääkärien mukaan potilastietojärjestelmän uudistus hankaloittaa työtä ja vaarantaa potilasturvallisuuden",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T10:30:55Z",
-      "urls": [
-        {
-          "sign": "baeef4d40b56a141327a37b465b6a5f8103dc93dd46d798fb277220a2d5cc40b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sara Chafak todistaa Luodin ja Amirkhanin oikeudenkäynnissä ja kertoo omasta kokemuksestaan häirinnästä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14916,6 +14884,38 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T10:05:02Z",
+      "urls": [
+        {
+          "sign": "79217d1f56df9f73e67e45236ecddc809df95c5554d89698289291df284a1f9d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjän kuljetuskoneen epäillään loukanneen Suomen ilmatilaa joulupäivänä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T10:04:57Z",
+      "urls": [
+        {
+          "sign": "91ebe07254be9a23388658e236dabcd7213b71eae6d7881d895730642e534169",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ammattijärjestäjä Ilana Aalto: Tavaramäärä jakautuu selvästi tulotason ja asunnon koon mukaan",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
