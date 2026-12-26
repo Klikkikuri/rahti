@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T09:00:00Z",
+  "updated": "2026-12-26T09:13:48Z",
   "entries": [
     {
       "updated": "2026-12-26T08:51:50Z",
@@ -2400,23 +2400,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T08:33:00+02:00",
-      "urls": [
-        {
-          "sign": "a4c878f5a0f1ec85ecf38da433b2acacee0a92a0c44e602340713fa7f480d647",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T06:40:15Z",
       "urls": [
         {
@@ -2444,23 +2427,6 @@
       "title": "Amirkhanin käräjillä Sara Chafak todisti ettei pelännyt häntä; Luodin asianajaja totesi pelon ilmapiiristä",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T09:00:00+02:00",
-      "urls": [
-        {
-          "sign": "757b4973f8fe8e3a9b55ad72cc55d5e421b4fde4728767d8a35eca91338c8511",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -8770,21 +8736,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-24T09:15:00Z",
-      "urls": [
-        {
-          "sign": "0f6129677d80928b5c169c58cdeda34cea8bc01dac626f6d292c45652fa46918",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Analyysi: SM-liigan kapina saattoi kuolla keskiviikkona, kun 11 muuta seuraa hylkäsi uuden sarjan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T11:13:00+02:00",
       "urls": [
         {
@@ -14915,6 +14866,53 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T11:00:00+02:00",
+      "urls": [
+        {
+          "sign": "fc3157a65414b9fc8b5f41286738fd254c1ba5f055ef7a1d5638cbd2e36fb963",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Asiantuntijat: Jouluruokaan kyllästyminen johtuu aistispesifisestä kylläisyydestä ja yksilöllisistä eroista",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T11:00:00+02:00",
+      "urls": [
+        {
+          "sign": "a650cb0f3cc92ddb5a63d83e920a19b208c0f96cd6653e603c271a615911ce78",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T09:13:48Z",
+      "urls": [
+        {
+          "sign": "ee39cb39a3157a49cd728b12a6cea5c7e3d77facbba2a86c45c4338d8e7d32c3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Martat jakaa reseptejä joulukinkun ja muiden jouluruokien jäätteiden hyödyntämiseen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
