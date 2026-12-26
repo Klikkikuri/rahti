@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T22:58:25Z",
+  "updated": "2026-12-26T23:06:31Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -8501,23 +8501,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-25T05:07:04Z",
-      "urls": [
-        {
-          "sign": "814653a6165c4083543517594d244815a7a37007f54e4e6018bd9e77fc647d9b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T05:08:43Z",
       "urls": [
         {
@@ -14555,7 +14538,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-26T22:58:25Z",
+      "updated": "2026-12-26T23:06:31Z",
       "urls": [
         {
           "sign": "346d9ab30a388482f16917b7ca904f05b59cd2820368c5d3e60a28992d9dcafb",
@@ -14925,6 +14908,23 @@
         }
       ],
       "title": "Katsojat ja MTV:n selostaja Toni Saukkola arvostelevat poikkeuksellisen matalaa kuvakulmaa jääkiekon alle 20-vuotiaiden MM-ottelussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T23:06:18Z",
+      "urls": [
+        {
+          "sign": "983720fea3348dec9fca32da92692d1bce12d15f39610ac44e8c38ea89c6dfd4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen nuoret jääkiekkomaajoukkue voitti Ruotsin MM-kisojen avauspelissä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
