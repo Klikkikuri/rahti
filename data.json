@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T21:42:52Z",
+  "updated": "2026-12-26T22:00:02Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -8467,21 +8467,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-25T05:00:00Z",
-      "urls": [
-        {
-          "sign": "4c013ad362b5bc91cb2364723ab6ebbea739b6fda41a0fc6b4529d9ac7eba8a0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jääkiekkoilija Jenna Suokko kertoo kokemuksistaan Kiinan urheiluhieronnasta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T14:59:15Z",
       "urls": [
         {
@@ -8514,23 +8499,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-25T05:02:55Z",
-      "urls": [
-        {
-          "sign": "0a9649171933f65a9611eef0354e5e631d3fbf0d4c6cab37c9e22aac38775968",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yle-toimittaja Antti Kuronen kertoo Itä-Ukrainan vaaratilanteestaan vuonna 2014 ja urastaan konfliktialueilla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T05:07:04Z",
@@ -14587,7 +14555,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-26T21:20:04Z",
+      "updated": "2026-12-26T21:57:49Z",
       "urls": [
         {
           "sign": "346d9ab30a388482f16917b7ca904f05b59cd2820368c5d3e60a28992d9dcafb",
@@ -14928,6 +14896,40 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T22:00:02Z",
+      "urls": [
+        {
+          "sign": "59898b4782d8d216829ee218c6a3136de26d6fbde402c7c12722b05fde14f0cf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä iski Kiovaan heti joulutulitauon päätyttyä – Trump lupaa tukea Ukrainan ilmatorjunnalle",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T21:32:52Z",
+      "urls": [
+        {
+          "sign": "f61480614abdd88646cd6c7445d2b009fc5881be5cbb33ebe3d41d948a28d8af",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Katsojat ja MTV:n selostaja Toni Saukkola arvostelevat poikkeuksellisen matalaa kuvakulmaa jääkiekon alle 20-vuotiaiden MM-ottelussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
