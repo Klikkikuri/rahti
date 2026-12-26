@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T13:59:00+02:00",
+  "updated": "2026-12-26T14:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T08:51:50Z",
@@ -2473,21 +2473,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T10:56:00+02:00",
-      "urls": [
-        {
-          "sign": "1717fb78485202822e26a3279876216112153adfafacbd0804d5ef521f925b65",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kolme miestä murtautui Ylöjärven eläinlääkäriasemaan ja vei lääkkeitä, poliisi epäilee",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-22T11:00:00+02:00",
@@ -14921,6 +14906,23 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T14:00:00+02:00",
+      "urls": [
+        {
+          "sign": "9bd280b9edeb1a0cb2f540ed3d36ef4bea078a133a5c0030d1a50327e63d0c6c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
