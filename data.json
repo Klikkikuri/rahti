@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T05:09:09Z",
+  "updated": "2026-12-26T05:15:59Z",
   "entries": [
     {
       "updated": "2026-12-26T04:15:47Z",
@@ -8776,21 +8776,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T06:48:59Z",
-      "urls": [
-        {
-          "sign": "942bb252c398e74464fd0834531a957d5c36f5a4994369445d690e5b1e28fbbe",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Joulupukki soitti takaisin: Neljävuotiaan Alexin puhelu katkesi Ylen lähetyksessä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T07:00:04Z",
       "urls": [
         {
@@ -14911,6 +14896,24 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-26T05:15:59Z",
+      "urls": [
+        {
+          "sign": "634f19ae1dc11f59e00911264a0db2af11b203eefe9a03ac75f2357fde244ffc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lätkäpodin 100. jakso: Mikael Kotkaniemi kertoo uransa tarinoita ja suomalaisen jääkiekon nykytilasta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
