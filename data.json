@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T05:35:53Z",
+  "updated": "2026-12-26T06:00:00Z",
   "entries": [
     {
       "updated": "2026-12-26T04:15:47Z",
@@ -2680,21 +2680,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T07:57:54Z",
-      "urls": [
-        {
-          "sign": "ec9f005a21ac17cc0aae2c859a8652d323f984c696fbc7ef0fec62aa0c591591",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mies otti alaikäiseltä pojalta pelikonsolin uhkaillen – poliisi palautti laitteen nopeasti",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T08:11:03Z",
@@ -8757,36 +8742,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-24T07:00:26Z",
-      "urls": [
-        {
-          "sign": "c6b0bb47c917648b6cb22a364d4e4da463308cb3de17b498763847024e2745ba",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Eino Grön viettää joulun Hangossa, kunnioittaa edesmenneen vaimonsa muistoa ja jakaa jouluperinteistään",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-24T07:00:23Z",
-      "urls": [
-        {
-          "sign": "968be5ba71ebebe306dda18d24a6f44abf60d622e510172b623090f98a54e4af",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui alas epäillyn droonin Pyhäjärven ilmatilaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-24T08:59:00+02:00",
@@ -14912,6 +14867,55 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T05:44:29Z",
+      "urls": [
+        {
+          "sign": "95e30f4db86ba16c0c9a6a4bba830930a305912174d06ce6119e9b9a0abaeeff",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Fintraffic: Joulun paluuliikenteen vilkkain päivä tapaninpäivä, ruuhkahuiput ajoittuvat alueittain eri aikoihin",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T06:00:00Z",
+      "urls": [
+        {
+          "sign": "60eaf401bd993229f5d910ce805c9517810b452ddcc413aff3b0433daf3b83f8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jukka Jalonen toimii HPK:n taustavaikuttajana SM-liigassa, tukee valmennusta päivittäin",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T05:53:58Z",
+      "urls": [
+        {
+          "sign": "d00e961c3042146188b64f12401210b7e9e8c6e64bed647c1584559eca190819",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen ilmavoimat ampuivat alas venäläisen risteilyohjuksen Pyhäjärvellä, venäläinen sotilaskone loukkasi epäillysti Suomen ilmatilaa Suomenlahdella – Suomi pyytää Venäjältä lisätietoja",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
