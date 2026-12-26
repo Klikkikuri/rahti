@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T12:29:20Z",
+  "updated": "2026-12-26T15:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T08:51:50Z",
@@ -2458,40 +2458,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T11:00:00+02:00",
-      "urls": [
-        {
-          "sign": "b21f43f52cdb4b9dd7b1c4cf60e2efeca7b3935b1714ae74f028ef43b8ca1cc3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T11:00:00+02:00",
-      "urls": [
-        {
-          "sign": "3ad4e7d79e5a2ad4f3401646d7f2d3a1df855841b3addca598c1b54befb1183c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-22T11:12:00+02:00",
@@ -14923,6 +14889,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T15:00:00+02:00",
+      "urls": [
+        {
+          "sign": "9d415c99f601ceb635a7961cd445d0284ba477eca23f97541f611648508f0c13",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T15:00:00+02:00",
+      "urls": [
+        {
+          "sign": "1430e9bb6a79c679a69d43e19313fe37931dd658acd5639f7879dcff4202752d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukijan mielipide | Työelämässä on opittava kunnioittamaan hiljaisuutta – hiljaiset työntekijät eivät ole epäsosiaalisia",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
