@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T05:15:59Z",
+  "updated": "2026-12-26T05:35:53Z",
   "entries": [
     {
       "updated": "2026-12-26T04:15:47Z",
@@ -2616,23 +2616,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T07:50:59Z",
-      "urls": [
-        {
-          "sign": "fe4049c013d0adfbb68a8eb908bb73437d70c054fda2da77cc9b224bbedfe322",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomi liittyy Naton integroituun ilma- ja ohjuspuolustukseen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T10:36:51Z",
@@ -8776,23 +8759,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T07:00:04Z",
-      "urls": [
-        {
-          "sign": "dfa796b7edf784ed651d0df55d21e768b06a36ee84d4742f82fbe064aa3e4902",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T07:00:26Z",
       "urls": [
         {
@@ -14914,6 +14880,38 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T05:30:52Z",
+      "urls": [
+        {
+          "sign": "b74d743f4d9a31a7db579a1ac2ebd0818dc51f6bb737bbeefffbf7a3fb68c4f3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kiuasvalmistajat: Nämä neljä virhettä saunomisessa voivat vaurioittaa kiukaasi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T05:35:53Z",
+      "urls": [
+        {
+          "sign": "16a2a8b363ba1be7dbd554c6b19f8f3b1f13a72afb181ff8e752251ce2fe7252",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nuoret Leijonat kohtaa MM-avauksessa Ruotsin – Juho Piiparinen jättää turnauksen väliin",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
