@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T02:28:41Z",
+  "updated": "2026-12-26T03:21:10Z",
   "entries": [
     {
       "updated": "2026-12-25T23:03:41Z",
@@ -8793,23 +8793,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T05:01:27Z",
-      "urls": [
-        {
-          "sign": "ce5de0f957398e2f8ca8b1bde8c34e55270f0cffe1a1baefb463fc52460a4918",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Journalistit julkaisivat Valkoisen talon avustajan Natalie Harpin kirjeet Donald Trumpille: kirjeet paljastavat poikkeuksellisen suhteen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T05:04:39Z",
       "urls": [
         {
@@ -14911,6 +14894,21 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T03:21:10Z",
+      "urls": [
+        {
+          "sign": "6601e9d3fbe6973ce197f3a73b8cb4675a7e7f5b81519e3668bab2b780931870",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Donald Trump lähetti joulunviestin, jossa käsitteli rikostilastoja, maahanmuuttoa ja välivaaleja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
