@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T10:10:00+02:00",
+  "updated": "2026-12-26T08:30:27Z",
   "entries": [
     {
       "updated": "2026-12-26T04:15:47Z",
@@ -2141,23 +2141,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T08:10:00+02:00",
-      "urls": [
-        {
-          "sign": "2b4ca68d0ecda8dca17096407875b845353648ae6350f1d136ab47c05b54b6ec",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-21T22:20:55Z",
@@ -7283,23 +7266,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-24T08:30:57Z",
-      "urls": [
-        {
-          "sign": "de33d3dc0fb2ec1febf53b78d9a0211f235742b09c7a029bacdcdf9883158a97",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-23T15:38:40Z",
       "urls": [
         {
@@ -8629,21 +8595,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-24T08:15:19Z",
-      "urls": [
-        {
-          "sign": "dc51852ec240455c06e28a53319ca84830d03e88586bd476059d867d0d38144f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Joulupukki mainitsi sahtin Ylen suorassa lähetyksessä adventikalenteria puhuessaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-24T10:15:00+02:00",
@@ -14915,6 +14866,55 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T10:15:00+02:00",
+      "urls": [
+        {
+          "sign": "cd94fa1098724277fd44ab57247bd7f09b34b86cf5e026e105b860275274ae7a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Toimintaterapeutti Elina Tammisto: Suorittamisen kulttuuri on muuttanut lepon välineeksi – hyvinvointi vaatii rakenteellisia muutoksia",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T08:19:34Z",
+      "urls": [
+        {
+          "sign": "11e1aa4da15c7037c6e1a3263119b44be184974f59c7d3f3eade85ac614e1324",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jorma Uotinen vierailee tv-ohjelmassa: avautuu menneistä suhteistaan, mutta asettaa rajoja henkilökohtaisille kysymyksille",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T08:30:27Z",
+      "urls": [
+        {
+          "sign": "c581fbd90d039e1dba6512f24524b21843bf93a62c940027498a4f035cc39197",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pikajuoksija Julia Henriksson ja maalivahti Chirstoffer Rifalk muuttivat Tampereelle toistensa vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
