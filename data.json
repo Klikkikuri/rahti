@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T20:35:53Z",
+  "updated": "2026-12-26T20:57:54Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -8418,23 +8418,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-25T04:00:20Z",
-      "urls": [
-        {
-          "sign": "d395140556eb0cff0056093c61a0f0eb99422b400538cce1d1aa75d558d04e34",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T05:41:00+02:00",
       "urls": [
         {
@@ -14666,7 +14649,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-26T20:22:40Z",
+      "updated": "2026-12-26T20:57:54Z",
       "urls": [
         {
           "sign": "346d9ab30a388482f16917b7ca904f05b59cd2820368c5d3e60a28992d9dcafb",
@@ -14932,6 +14915,21 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T20:51:21Z",
+      "urls": [
+        {
+          "sign": "febcdce8649f51d91e76aa7b05d55e4e6a14a1bb20cfaec7520e11f0f3865f0d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi poisti miehen linja-autosta Jäälissä tapaninpäivänä häiriökäyttäytymisen vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
