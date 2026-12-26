@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T01:23:12Z",
+  "updated": "2026-12-26T02:28:41Z",
   "entries": [
     {
       "updated": "2026-12-25T23:03:41Z",
@@ -8825,23 +8825,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T05:01:03Z",
-      "urls": [
-        {
-          "sign": "cbe5147b16e0dd860960a9674daa0f84e175a65521a2e36c8d2ec8abfd74927d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T05:35:03Z",
       "urls": [
         {
@@ -14912,6 +14895,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-26T02:28:41Z",
+      "urls": [
+        {
+          "sign": "65805697a6e2929e8fe816076567e58291919ae408650708e95cf2ea1372a131",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomi tutkii Venäjän lentokoneen epäiltyä ilmatilaloukkausta – Kreml ei kommentoi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
