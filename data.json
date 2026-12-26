@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T20:27:03Z",
+  "updated": "2026-12-26T20:35:53Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3173,21 +3173,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T18:01:00Z",
-      "urls": [
-        {
-          "sign": "b1a1b2c8428a4dfe14e94918599e334f9eeefa346bd88a3fead47031aa272fa7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oikeuden asiakirjat: Ampuja suunnitteli Rihannan kotiin kohdistuneen iskun ChatGPT:n avulla",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T18:05:36Z",
@@ -14930,6 +14915,23 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T20:35:53Z",
+      "urls": [
+        {
+          "sign": "42e3c856935f5080a4ad971ae24d092741e2e009ab95ac71b141f2532a944bec",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "KRP: Alas ammuttu ohjus on todennäköisesti venäläinen KH-101 – vahvat viitteet räjähteistä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
