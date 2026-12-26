@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T21:41:00+02:00",
+  "updated": "2026-12-26T21:53:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3062,21 +3062,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T17:02:00Z",
-      "urls": [
-        {
-          "sign": "672eecd4b7316f4bc5ae19c5ad43e1f30408d4114235ad4cc71122a68a459403",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Zelenskyi kiittää Trumpin päätöksestä toimittaa Ukrainaan ilmatorjunta-ammukset",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T19:25:00+02:00",
@@ -8318,21 +8303,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-24T21:19:20Z",
-      "urls": [
-        {
-          "sign": "1adfdd752d1c05c2003ed70734695b8222943e9ade871cea4bc00df014b975e3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Julie Andrews, Mel Brooks, Joan Collins ja Judi Dench ovat ylittäneet 90 vuoden iän",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T05:41:00+02:00",
@@ -14771,7 +14741,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-26T20:56:00+02:00",
+      "updated": "2026-12-26T21:53:00+02:00",
       "urls": [
         {
           "sign": "f85a14d007c8f0d39e36c7a9d52c613c4b78657ba45db968f961b8bc724f91a5",
@@ -14900,7 +14870,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-26T21:41:00+02:00",
+      "updated": "2026-12-26T21:47:00+02:00",
       "urls": [
         {
           "sign": "66d2762e693ce537e18252b17338a434cf071c98093d0d9b4e300d6f064ad9ec",
@@ -14909,8 +14879,8 @@
           ]
         }
       ],
-      "title": "Venäläinen drooni loukkasi Puolan ilmatilaa – Puolan asevoimat epäilee ukrainalaista häirintää",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Puolan asevoimat: Venäläinen drooni loukkasi Puolan ilmatilaa – todennäköisesti Ukrainan elektronisen sodankäynnin seurauksena",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14928,6 +14898,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T19:50:17Z",
+      "urls": [
+        {
+          "sign": "c03ce5ef767faadf6c588a7e800368c10f4398378c1935f8ff2fe69ce3a202a9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "FIS poisti Venäjän olympiavoittajan Denis Spitsovin neutraalin urheilijan statuksen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T19:45:21Z",
+      "urls": [
+        {
+          "sign": "0d1f73c9d58fa097c10dab548f2c66977ea63d1e29bb099cfe98c54153cfcd43",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jukurit voitti SaiPan 6–3 SM-liigassa – Helminen kehui vastustajan peliä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
