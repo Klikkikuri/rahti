@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T13:15:00+02:00",
+  "updated": "2026-12-26T13:25:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T08:51:50Z",
@@ -1861,21 +1861,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-21T16:56:00Z",
-      "urls": [
-        {
-          "sign": "170bb4c718fce0f95fb2cc10ff7d3008bcea5aa4bd921a145a68bef215501966",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomalaiset joulupöydät kevenevät: ruokalajeja on vähemmän, mutta perinteet ja alueelliset erot säilyvät",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-21T17:11:43Z",
       "urls": [
         {
@@ -2490,23 +2475,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T10:30:00+02:00",
-      "urls": [
-        {
-          "sign": "c10492f48252626f37578fbbdfad2458d2049913b2dc0cf1484808ebb77b4ca5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-22T08:53:15Z",
@@ -14634,7 +14602,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-26T11:32:00+02:00",
+      "updated": "2026-12-26T13:17:00+02:00",
       "urls": [
         {
           "sign": "35c89cb01abf6c6cc76d8f2ffcc7d123b5c4a02b2b599b123e63b55f47602ec1",
@@ -14643,11 +14611,9 @@
           ]
         }
       ],
-      "title": "Keskusrikospoliisi selvittää Pyhäjärven yläpuolella alasammutun venäläisen risteilyohjuksen alkuperäistä määränpäätä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
+      "title": "Keskusrikospoliisi selvittää alasammutun venäläisen ohjuksen alkuperäistä määränpäätä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -14925,6 +14891,36 @@
         "com.github.klikkikuri/processing-failure=headline-language"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T11:22:09Z",
+      "urls": [
+        {
+          "sign": "8a6dd496b67d90115369f60f5851bdfdc8ba5768955addbb8b0f571ce57f21b3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen ohjus ja ilmatilaloukkaus Suomenlahdella nostavat esiin kysymyksen varoituskäytännöistä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-26T13:25:00+02:00",
+      "urls": [
+        {
+          "sign": "c3c041982c5a0ecaa625b0f55fe9e0e02e6e592d2551d32b63544a6be31237ed",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen ohjus putosi Pyhäjärvelle – Venäjän viranomaiset vaikenevat, somessa leviää epäilyjä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
