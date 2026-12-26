@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T21:53:00+02:00",
+  "updated": "2026-12-26T20:13:42Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3111,23 +3111,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T17:46:46Z",
-      "urls": [
-        {
-          "sign": "43d46b554c64d0e7ec4144d97468685e41a171f685a10874d31033d494b0ffad",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tapparan toimitusjohtaja Ari Penttilä: Seura ei ole vielä päättänyt SM-liigasta irtaantumista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T17:47:13Z",
@@ -14926,6 +14909,23 @@
       ],
       "title": "Jukurit voitti SaiPan 6–3 SM-liigassa – Helminen kehui vastustajan peliä",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T20:13:42Z",
+      "urls": [
+        {
+          "sign": "ad06b749b3090d8e502f1aa35334433283902c8474383bc9c47adaba9b6708b3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ässien Aleksi Anttalainen sai rangaistuksen laitataklauksesta, joka laukaisi nujakan TPS:n ja Ässien välisessä SM-liigaottelussa",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
