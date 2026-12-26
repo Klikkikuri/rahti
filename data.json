@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T14:13:16Z",
+  "updated": "2026-12-26T14:21:41Z",
   "entries": [
     {
       "updated": "2026-12-26T14:08:34Z",
@@ -1844,21 +1844,6 @@
       "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-21T17:25:19Z",
-      "urls": [
-        {
-          "sign": "e591f450fcfc8b9fb101597e44a0f30b3bc4898a1b5b4f442b9b4728252afbeb",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Rankkasade ja lumipyry keskeyttivät liikenteen ja lentotoiminnan Seattlen alueella",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-21T17:32:26Z",
@@ -14918,6 +14903,21 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T14:21:41Z",
+      "urls": [
+        {
+          "sign": "37bafb1b73fcdc4d2f286aed83329de1180dad0af7de0df10b2a590ce20aad16",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomi ja Venäjä tapaavat rajaviranomaistasolla – Suomi selvittää, miksi venäläinen ohjus ylitti rajan",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
