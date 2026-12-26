@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T09:13:48Z",
+  "updated": "2026-12-26T09:24:14Z",
   "entries": [
     {
       "updated": "2026-12-26T08:51:50Z",
@@ -2731,23 +2731,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T09:20:02Z",
-      "urls": [
-        {
-          "sign": "ed6d8ec0f4aef1b3c67d04e5634d6cead9e2053cd22fd8349f06ffd17e3b4d36",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV:n toimittajat arvostelevat sosiaali- ja terveysministeri Wille Rydmanin joulukorttitekoa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-22T09:21:04Z",
       "urls": [
         {
@@ -2853,23 +2836,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T09:45:22Z",
-      "urls": [
-        {
-          "sign": "c44d7ca0616502ba7b9b831c1fe0b536489d503e0e38bdacf31ae493c46ffba6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Fimlabin lomakepalveluun kohdistui tietomurto, laboratoriotulokset turvassa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T10:29:17Z",
@@ -8826,38 +8792,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-24T09:22:44Z",
-      "urls": [
-        {
-          "sign": "d132a5fea01fce0c2d56bc65f1246a216f9bb37faa42dec9ada56a0a84e6d8dd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimien keskiviikon ampumisoperaatio herätti huolta Pyhäjärven ja Havukkamäen asukkaiden keskuudessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-24T09:31:58Z",
-      "urls": [
-        {
-          "sign": "be8f51b580b370ac2979c317c8ea0a98e4fe81773332670a8cb5a56c48544abf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kotus kertoo joulupukin nimen alkuperästä ja historiallisesta perinteestä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-24T09:46:47Z",
@@ -14912,6 +14846,72 @@
       ],
       "title": "Martat jakaa reseptejä joulukinkun ja muiden jouluruokien jäätteiden hyödyntämiseen",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T09:15:00Z",
+      "urls": [
+        {
+          "sign": "ac2695832c33c668b253b1f6543e243cd6a9e0434beea21ee7f1217412a1ab0b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Autoliitto: Säännöllinen huolto ja akun vaihto ehkäisevät talven akkuongelmat",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T09:24:14Z",
+      "urls": [
+        {
+          "sign": "ba0afd86708cadf929f4facdcbce69fccff85de9b6d2fb8ca7d0336ab5a2ec17",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Big Brother Suomi palaa 27. joulukuuta – tuottaja Ville Panhelainen kertoo kauden asukkaista ja säännöistä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T09:19:44Z",
+      "urls": [
+        {
+          "sign": "fa637d775d8deef8ed3184e8d3f5caa99a47411a0be4dfa1c0817ad359cae546",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Miami Heatin tanssija sai sairauskohtauksen NBA-ottelun tauolla – Kamalia Soleil toipuu",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-26T09:20:54Z",
+      "urls": [
+        {
+          "sign": "04edc250f35a7a52b068a42da5081353dbebfdd5b02b1d1531e70568e40fb515",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi vangitsi Kouvolan ampumavälikohtauksesta epäillyn – kaksi loukkaantui",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
