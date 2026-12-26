@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-26T04:35:41Z",
+  "updated": "2026-12-26T05:00:07Z",
   "entries": [
     {
       "updated": "2026-12-26T04:15:47Z",
@@ -2355,23 +2355,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-22T06:00:00+02:00",
-      "urls": [
-        {
-          "sign": "f3201dd8516d6d67d2ab27ae51f31e40ff4a1e6aa85aca84d43da378fba7fb32",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T12:34:02Z",
       "urls": [
         {
@@ -2679,21 +2662,6 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-22T07:50:00Z",
-      "urls": [
-        {
-          "sign": "d3d10e09903cc06fd0ebbf6f9a6eb3d809381d53e1c6850ce273a2f116dc27ec",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sopranos-tähti Richard Portnow on kuollut 79-vuotiaana",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -8821,21 +8789,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-24T06:23:18Z",
-      "urls": [
-        {
-          "sign": "68f3a12bd7de3582e7f586b018d300573a2cab8e886e1a032f3f5168cb3384be",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Stubb pitää jouluna kolmen viikon taukoa ulkomaanmatkoistaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-24T06:28:52Z",
       "urls": [
         {
@@ -14909,6 +14862,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T05:00:07Z",
+      "urls": [
+        {
+          "sign": "48d7827eabf428f97fc23dd89dfe804aacb3f66a01a16d6a65d309a472d120c3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuopiolainen Hugo Korhonen muutti koulukiusaamisen jälkeen uransa valokuvaajaksi, kerää nyt 1,4 miljoonaa Instagram-seuraajaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-26T06:54:00+02:00",
+      "urls": [
+        {
+          "sign": "ef96cddf551fd54d1e55d22f95c0f3911519007ff614abff6d8389ea96af4111",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen ilmavoimat ampui alas venäläisen risteilyohjuksen – joulupäivänä epäillään uutta ilmatilaloukkausta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-26T04:56:00Z",
+      "urls": [
+        {
+          "sign": "071702e44e3e5a7c2a4cb7ff3ba0a440b1aa7e03ba63c15623059662a6728900",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Virtsatessa aiheutunut kirvely paljasti tyypin 1 diabeteksen kolmivuotiaalla lapsella",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
