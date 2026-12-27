@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T22:00:00+02:00",
+  "updated": "2026-12-27T20:14:11Z",
   "entries": [
     {
       "updated": "2026-12-27T18:14:56Z",
@@ -1874,21 +1874,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T11:07:18Z",
-      "urls": [
-        {
-          "sign": "dd948e948cf807ad61e07ef551170df567c3656d19f7d24ad437399d2dc26fe0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Syyttäjä vaatii Makwan Amirkhanille ehdollista vankeutta – käräjäoikeus kuulee loppulausunnot",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-22T11:23:58Z",
@@ -8125,39 +8110,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T05:15:59Z",
-      "urls": [
-        {
-          "sign": "634f19ae1dc11f59e00911264a0db2af11b203eefe9a03ac75f2357fde244ffc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lätkäpodin 100. jakso: Mikael Kotkaniemi kertoo uransa tarinoita ja suomalaisen jääkiekon nykytilasta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-26T05:30:52Z",
-      "urls": [
-        {
-          "sign": "b74d743f4d9a31a7db579a1ac2ebd0818dc51f6bb737bbeefffbf7a3fb68c4f3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kiuasvalmistajat: Nämä neljä virhettä saunomisessa voivat vaurioittaa kiukaasi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T05:35:53Z",
@@ -14415,7 +14367,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T19:44:15Z",
+      "updated": "2026-12-27T20:11:06Z",
       "urls": [
         {
           "sign": "7ce606e924897ba39817611b9384d714898e9bc419330c29112682520419dd7e",
@@ -14424,7 +14376,7 @@
           ]
         }
       ],
-      "title": "Big Brother Suomi alkaa sunnuntaina: 14 uutta asukasta muuttaa taloon, yksi valitaan katsojaäänestyksellä",
+      "title": "Big Brother Suomi alkaa sunnuntaina: 14 uutta asukasta, katsojat valitsivat Irin viimeiseksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14916,6 +14868,55 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T20:04:22Z",
+      "urls": [
+        {
+          "sign": "71dc57a3b4758be47d04ff5187b1b185dd7cd23486a2502218049e2424836712",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tässä ovat Big Brotherin 14. kauden kaikki asukkaat",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T20:00:45Z",
+      "urls": [
+        {
+          "sign": "53e7f432a09e3117845776126882fb1f8afe5f025a536289b8a977462b0e8c73",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen poliisi ei julkista Antti Niemen kuolinsyytä yksityisyydensuojan vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T20:14:11Z",
+      "urls": [
+        {
+          "sign": "63d578dc9f3793e789f6e794e8d26204f082280d53ec5ddd1fb8cdfa4f3abbf4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nato lähettää tutkavalvontakoneen pohjoiseen alueelle tammikuussa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
