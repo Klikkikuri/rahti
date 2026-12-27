@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T16:59:26Z",
+  "updated": "2026-12-27T17:02:25Z",
   "entries": [
     {
       "updated": "2026-12-27T15:24:12Z",
@@ -3040,21 +3040,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T10:07:00+02:00",
-      "urls": [
-        {
-          "sign": "0285fc112bc789afb50c7fc91c0a2e86d0bd4084eb8d2c49782c9789688ac0ef",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oulun poliisi vahvistaa tutkinnassa polkupyöräpuukotusten epäillyn rasistisen motiivin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-23T08:08:06Z",
       "urls": [
         {
@@ -3068,21 +3053,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-23T10:13:00+02:00",
-      "urls": [
-        {
-          "sign": "2bdd7e0dc0067c00b3fc2921185de990935f9cb1dcd81aed16acc2935b4d8f91",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ukraina varustaa maarobottejaan verkonheittimillä venäläisiä drooneja vastaan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-23T08:28:57Z",
@@ -8212,21 +8182,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T20:30:00Z",
-      "urls": [
-        {
-          "sign": "85a630c6f5d8b412c312ff02cc0fab5317821f5c11e77abaf70b2481db8b848a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Englantilainen jalkapalloilija Lui Bradbury kertoo kokemuksistaan Suomessa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T21:02:31Z",
@@ -14912,6 +14867,55 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T17:02:25Z",
+      "urls": [
+        {
+          "sign": "6070acb9ae5aa928770e645711d93eab633181233611ae3b298bdbf23671ee44",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Malli ja näyttelijä Elizabeth Hurley julkaisi joulukuvas Instagramissa, joka jakaa mielipiteitä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T19:02:00+02:00",
+      "urls": [
+        {
+          "sign": "3735bf80949a825cf07f7693b45aecfb3252f5a12f16e0054daf3ebd0859170f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T19:00:00+02:00",
+      "urls": [
+        {
+          "sign": "dedeb22a7a36dad7b315f84ae7e95cdf258a3ca8668aff636e86ed5504492986",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
