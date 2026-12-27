@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T20:29:34Z",
+  "updated": "2026-12-27T20:36:39Z",
   "entries": [
     {
       "updated": "2026-12-27T18:14:56Z",
@@ -3522,21 +3522,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T14:58:42Z",
-      "urls": [
-        {
-          "sign": "15eaa4e360264d2921961e498bee307b272f3d1431c920eed5a3a1b6bdc1bd3c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusvoimat ampui alas tunkeutujan Havukkamäelle väestön turvallisuuden vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T13:30:49Z",
@@ -8163,21 +8148,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-26T06:06:02Z",
-      "urls": [
-        {
-          "sign": "d42b092f63daa79a3059ebdb3f2fa8e3454f6553b8cd0aa553b4da8b7f1b04c6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pate Mustajärvi kaatui portaissa – sairaalassa paljastui syöpä, Yle esittää dokumentin laulajan elämästä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T06:03:48Z",
@@ -14917,6 +14887,40 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T20:36:39Z",
+      "urls": [
+        {
+          "sign": "7a65cd1cf9787a656e88511600356c8d87b4e189a1fe02dcfb917cb704e9bc84",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Big Brother Suomen ensimmäinen jakso jakoi katsojat kahtia – Nooa herätti kiivasta keskustelua",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T20:31:40Z",
+      "urls": [
+        {
+          "sign": "0bce721f74e8626b85ad2082676760104ed9fa00a04fbf62132c87ec883df164",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ässien Johan Olofsson sai yhden ottelun pelikiellon keihästämisestä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
