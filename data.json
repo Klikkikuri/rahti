@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T08:27:04Z",
+  "updated": "2026-12-27T10:41:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -2865,21 +2865,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-22T22:15:00+02:00",
-      "urls": [
-        {
-          "sign": "63d4d996427e6923fb1427cd44a9b25b6d24506f27b4a019b7fdfcdc171b0394",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain kauppakomissio haastoi Robloxin oikeuteen lastensuojelun ja yksityisyydensuojan laiminlyönneistä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T15:35:49Z",
       "urls": [
         {
@@ -3425,23 +3410,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T05:55:43Z",
-      "urls": [
-        {
-          "sign": "ded93b8bfd9090ef17820068778968fa0bdbacb7e8c76b3bf9d4e4ef5b989610",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump nimitti Jarrod Agenin Valkoisen talon viestintäjohtajaksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T06:08:17Z",
@@ -12689,7 +12657,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T09:01:00+02:00",
+      "updated": "2026-12-27T10:39:00+02:00",
       "urls": [
         {
           "sign": "5519b519f7d5e28c096ce89e0c32f502c8c7dd1194037fba7e04aa8c5b0d6c61",
@@ -12698,7 +12666,7 @@
           ]
         }
       ],
-      "title": "Tuomo Nopparin tutkimus osoittaa autistien ja psykopaattien jakavan haasteita tunteiden jäljittelyssä, vaikka emotionaalinen empatia eroaa",
+      "title": "Aivokuvantaminen paljasti autistien ja psykopaattien yhtäläisyydet tunteiden käsittelyssä",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14952,6 +14920,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T08:31:30Z",
+      "urls": [
+        {
+          "sign": "0937c103719b0a7cb4908fdbd99c6e17426e52e779dd1fcb54f374fad9ad6a11",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Serbialaiset äänestävät presidentistä – korruptiota vastustavan opiskelijaliikkeen Radomir Saičić ennakkosuosikki",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T10:41:00+02:00",
+      "urls": [
+        {
+          "sign": "29dfa576aa6e680f635b1e125dc1f49309506df8794233c428f7001ab9813095",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen ohjus tunkeutui Suomeen – putoamispaikka eristetty tutkittavaksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
