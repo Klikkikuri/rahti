@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T19:27:56Z",
+  "updated": "2026-12-27T22:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-27T18:14:56Z",
@@ -2775,7 +2775,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-27T14:31:52Z",
+      "updated": "2026-12-27T19:47:23Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -2784,10 +2784,11 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa joulunviettoa ja liikennettä Suomessa – tällä hetkellä ei uusia päivityksiä",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": null,
+      "clickbaitiness": null,
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
     },
@@ -3660,40 +3661,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T14:39:00Z",
-      "urls": [
-        {
-          "sign": "650ef38f0e27491c226d4971cda2f0426be116c548e6175053c77e8e3a7be7c3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Huomenta Suomen makuraati maisteli katsojien äänestämät jouluruoat: sillisalaatti ja syltty yllättivät positiivisesti",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-23T14:42:23Z",
-      "urls": [
-        {
-          "sign": "285964deec6f5494ccd32e8050764b38ce3a1bb88d959eb30bcce8f602972257",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui keskiviikkona alas tunnistamattoman kohteen Pohjois-Pohjanmaalla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T16:22:00+02:00",
@@ -8128,23 +8095,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-26T05:05:30Z",
-      "urls": [
-        {
-          "sign": "1e8ca5c4707f4b00aa412a554ad4446c1d603d34b310044ad63dee1ee1175603",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomalainen NHL-lupaus Juho Piiparinen sivussa nuorten MM-kisoista jalkavamman vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T05:00:35Z",
@@ -13218,7 +13168,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T20:02:00+02:00",
+      "updated": "2026-12-27T22:00:00+02:00",
       "urls": [
         {
           "sign": "4a98cda9fd2f596cc5b922f759c9e22a31930517f646d27d8422e354b4755229",
@@ -13228,7 +13178,7 @@
         }
       ],
       "title": "Puolustusvoimat räjäytti Pyhäjärvellä pudonneen venäläisen ohjuksen – eristys purettu",
-      "clickbaitiness": "Moderately Clickbaity",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14465,7 +14415,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T19:18:05Z",
+      "updated": "2026-12-27T19:44:15Z",
       "urls": [
         {
           "sign": "7ce606e924897ba39817611b9384d714898e9bc419330c29112682520419dd7e",
@@ -14474,7 +14424,7 @@
           ]
         }
       ],
-      "title": "IL seuraa Big Brother Suomen suoraa lähetystä sunnuntaina: 14 uutta asukasta muuttaa taloon, yksi heistä herätti eniten reaktioita studioyleisössä",
+      "title": "Big Brother Suomi alkaa sunnuntaina: 14 uutta asukasta muuttaa taloon, yksi valitaan katsojaäänestyksellä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14782,7 +14732,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T21:00:00+02:00",
+      "updated": "2026-12-27T21:30:00+02:00",
       "urls": [
         {
           "sign": "497c53fa768bb8439fea06bd131734baf89eb170ad090f2cee1d4bfa06dfa077",
@@ -14920,6 +14870,51 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T19:45:37Z",
+      "urls": [
+        {
+          "sign": "3e2b237e622aa3a13cebdd861f10c933f53beb1263b60271b78f83cd8c1fd774",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pyhäjärven hotelli lanseerasi venäläisohjuksen innoittaman H-101-drinkin matkailumarkkinointiin",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T19:33:27Z",
+      "urls": [
+        {
+          "sign": "7fbcdabb1960480c1ebbae863558bfd65f2b4635ff8f1e4d6a7cd8ad680fc451",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Max Verstappen kertoo painonneensa lisää ja haluavansa pudottaa kiloja",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T19:44:07Z",
+      "urls": [
+        {
+          "sign": "a6e6ff888a6e91d0ed80248ae979746b4ecce98a1b59378c79dd40739ca5cbbd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV esittelee Big Brother Suomi -kauden 14 uutta asukasta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     }
   ]
