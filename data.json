@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T04:00:29Z",
+  "updated": "2026-12-27T04:04:38Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3096,23 +3096,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-22T19:57:50Z",
-      "urls": [
-        {
-          "sign": "2d794afe3d4614756c6e154bbb09d6b84920c20f75ed55c02230e30c7811d56e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Perun maanvyöry surmasi kymmeniä, katkaisi valtatien – viranomaiset pelkäävät joulumatkustajien jääneen loukkuun",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T07:47:00+02:00",
@@ -8395,21 +8378,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-25T07:06:33Z",
-      "urls": [
-        {
-          "sign": "3a58809f5506da3ea3cbdd6c20982bc797a9284d7c717f90ec82dedd0eb28510",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Cédric Doumbé tyrmäsi Jake Paulin nyrkkeilyottelussa Dubaissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T07:10:06Z",
@@ -14932,6 +14900,53 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T04:00:42Z",
+      "urls": [
+        {
+          "sign": "59b0d3144aa4ba9e4bb974485d5e01ccbb33733982b913c44b44ed8042931bdc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Joulumanteli täyttää 10 vuotta – Marjo Steffansson ja Jaana Kautto laulavat Joulun jääkäreitä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-27T04:04:38Z",
+      "urls": [
+        {
+          "sign": "489c78cf9dbf82b3a6c7e74aa6c02d9dd9ee0357bc0b1e3c65023fc492c2bbc7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Washington Post: Yhdysvaltain puolustusministeriö varoittaa varojen hupenemisesta keväällä, jos kongressi ei hyväksy budjettia",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T04:00:00Z",
+      "urls": [
+        {
+          "sign": "77442b75f0d4a37a13b01609e12362f295972668587f0cda30374f283a4619aa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Alkoholin kotiinkuljetus alkaa tammikuussa – viranomaisen mukaan suosittelupalkkiot ovat markkinointia",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
