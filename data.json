@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T15:40:00+02:00",
+  "updated": "2026-12-27T13:57:29Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3021,7 +3021,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-27T13:25:39Z",
+      "updated": "2026-12-27T13:57:22Z",
       "urls": [
         {
           "sign": "f068b4e31286ae37c2be325992bb41775695d8f6f1f7d5e2569e01808c62a285",
@@ -3030,8 +3030,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa joulunviettoa, liikennettä ja perinteitä ympäri Suomea",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Iltalehti seuraa joulunviettoa ja liikennettä ympäri Suomea",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -3583,23 +3583,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T09:43:12Z",
-      "urls": [
-        {
-          "sign": "b92e9929449fafc16bae672313919588f94c263d5f1948298406bd49bd895357",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "11 SM-liigaseuraa kieltäytyy uudesta jääkiekkoliigasta – asiantuntija nostaa Tapparan avainasemaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-23T13:15:36Z",
       "urls": [
         {
@@ -3756,7 +3739,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T13:24:58Z",
+      "updated": "2026-12-27T13:47:06Z",
       "urls": [
         {
           "sign": "9c754e4759ac9e5bb0b0539af0699c0b8d4edd08981a6a5b9b0fe23691a0ff8b",
@@ -3765,10 +3748,11 @@
           ]
         }
       ],
-      "title": "Suomen ilmavoimat pudotti todennäköisen venäläisen H-101-ohjuksen Pohjois-Pohjanmaalla – presidentti ja pääministeri: ei perusteita olettaa tahallista iskua",
+      "title": "Ilmavoimat pudotti H-101-ohjuksen Pohjois-Pohjanmaalle – presidentti ja pääministeri: ei perusteita olettaa tahallista iskua",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     },
@@ -8288,21 +8272,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-25T16:34:36Z",
-      "urls": [
-        {
-          "sign": "2da50134c3b11824ec62c58124eb2e4dcedbca3a268530cf808f53fdde9f8786",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukijakysely: Perinteinen jouluruoka lipeäkala on lukijoiden yleinen inhokki",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T16:41:47Z",
       "urls": [
         {
@@ -8316,21 +8285,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T16:45:35Z",
-      "urls": [
-        {
-          "sign": "8cafca7721202fc5454c5daacddebba4f5bbcaceaef4bc1d5fbdc352f040c692",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Laulaja Anneli Saaristo, 77, kuoli äkilliseen sairauskohtaukseen Tampereella",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T18:00:00+02:00",
@@ -8461,23 +8415,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-25T16:51:35Z",
-      "urls": [
-        {
-          "sign": "071fdec10e1cdafaec113f8893b09af80cf452e62086e623e04789fc362ea4fe",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vaihtoehto Saksalle nimitti tuomitun väkivaltarikollisen Saksi-Anhaltin oikeusministeriön kansliapäälliköksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T17:19:54Z",
@@ -13894,7 +13831,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T15:36:00+02:00",
+      "updated": "2026-12-27T15:46:00+02:00",
       "urls": [
         {
           "sign": "29dfa576aa6e680f635b1e125dc1f49309506df8794233c428f7001ab9813095",
@@ -13903,7 +13840,7 @@
           ]
         }
       ],
-      "title": "Keskusrikospoliisi vahvisti alas ammutun ohjuksen olevan venäläinen H-101-risteilyohjus",
+      "title": "Keskusrikopolisi vahvisti alas ammutun ohjuksen olevan venäläinen H-101-risteilyohjus",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
@@ -14912,6 +14849,66 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T13:57:29Z",
+      "urls": [
+        {
+          "sign": "f13b3d284ef23ce4f8089e21a197a3b009fb1522d55680b997e18197dd6a6c20",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehden muotitoimitus valitsi kahdeksan asuideaalia joulun ja uudenvuoden juhliin",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T13:38:31Z",
+      "urls": [
+        {
+          "sign": "c65d05a633d629288cea89879412c3670a049d05bb51e749fbe3c4228af1fb2d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Forecan meteorologi ennustaa lauhkeaa ja sateista säätä uudenvuoteen asti – tulvariski länsi-Suomessa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T13:47:52Z",
+      "urls": [
+        {
+          "sign": "3118661dbed5fe9ac663a53b20544cddbde119269d579b0cd96ce738af739061",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Legendaarinen taitoluisteluvalmentaja Tatjana Tarasova on kuollut 79-vuotiaana",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T13:51:16Z",
+      "urls": [
+        {
+          "sign": "accccc984315168c399e09e736de5fc6d08531624cdf7c70290f4003bdacfe17",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Valmentaja Jevgeni Ter-Avanesov kertoi Tassille: entinen kolmiloikkaaja Ljukman Adams kuoli sydänkohtaukseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
