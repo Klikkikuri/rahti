@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T14:41:23Z",
+  "updated": "2026-12-27T15:03:51Z",
   "entries": [
     {
       "updated": "2026-12-27T14:28:33Z",
@@ -3538,23 +3538,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T10:39:58Z",
-      "urls": [
-        {
-          "sign": "63a6b85a4d7ce423a2e8ae26839453a0baab7b00bccfe06eddf32243e452313f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain kongressi tiukentaa tekoälysirujen vientiä Kiinaan, Trump varoittaa kauppasodasta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T10:50:41Z",
@@ -8310,23 +8293,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-25T18:00:13Z",
-      "urls": [
-        {
-          "sign": "a559f1806f7d016ac89f0383a7aad83b3455a09ec520a81f64b5568ca7d6ad2d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T18:06:06Z",
       "urls": [
         {
@@ -8371,21 +8337,6 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-25T18:00:47Z",
-      "urls": [
-        {
-          "sign": "dc921d78c441e3fc3987163077b0f33be76c810064120be84b2d00e2919606a9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Elmo Lakka ja Teemu Ramstedt saivat diagnoosin tulehduksellisesta suolistosairaudesta – urheilijat korostavat oireiden tutkimista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -14917,6 +14868,55 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-27T15:03:51Z",
+      "urls": [
+        {
+          "sign": "294d1dabd6ad7424ddcc03620c939b65b2d8d8d0e87e0221f2ff88ec5737596f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Inarin Yrityksestä erkanee jäseniä, jotka perustavat oman hiihtoseuran Saariselän Loimun",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T15:03:37Z",
+      "urls": [
+        {
+          "sign": "2cee71a22e490e62b7b195ebfe922512f3e576fcbdd697bfb3ba0365b89c0711",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Aaltonen kutsui Lukon Lämsää saunakaveriksi SM-liigan valmentajakeskustelussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T15:01:11Z",
+      "urls": [
+        {
+          "sign": "88cad6f3ef276a641ce621d55ab2e00b76240fc27c284cba67c2bd308e15771a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
