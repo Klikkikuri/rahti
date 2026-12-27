@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T18:58:35Z",
+  "updated": "2026-12-27T21:10:00+02:00",
   "entries": [
     {
       "updated": "2026-12-27T18:14:56Z",
@@ -1831,23 +1831,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-23T11:46:00+02:00",
-      "urls": [
-        {
-          "sign": "456b6c26e5951ab7b946d400dede3f0875c3ec4b96c89b72253f90ce0b3ee724",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kelan järjestelmähäiriö viivästytti yleistukien maksuja – kaikki ehtivät kuitenkin ennen joulua",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T08:50:31Z",
       "urls": [
         {
@@ -2993,21 +2976,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-23T11:35:00+02:00",
-      "urls": [
-        {
-          "sign": "2826858cf964d23d0df79763b5883e5160dc787066c6f50a3c3047ceef7cde13",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Käräjäoikeus tuomitsi Vantaan vankilan vartijat ja apulaisjohtajan sakkoihin virkarikoksista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-23T08:32:17Z",
       "urls": [
         {
@@ -3192,21 +3160,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T11:45:00+02:00",
-      "urls": [
-        {
-          "sign": "e6da64638fdec42c7894c3dd433b35eeebfbaa5169450da41c86d84664391844",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukija Xu Mengping: Tuntematon löytäjä palautti hukatussa lompakossa olleet kortit ja rahat",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-23T10:26:21Z",
@@ -12732,7 +12685,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T20:06:00+02:00",
+      "updated": "2026-12-27T21:10:00+02:00",
       "urls": [
         {
           "sign": "29dfa576aa6e680f635b1e125dc1f49309506df8794233c428f7001ab9813095",
@@ -12741,8 +12694,8 @@
           ]
         }
       ],
-      "title": "Poliisi varoittaa ohjuksen sirpaleista, tekninen tutkinta etenee ja uusi ilmatilan loukkaus epäillään",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Venäläinen ohjus tunkeutui Suomeen: poliisi varoittaa sirpaleista, tekninen tutkinta käynnissä, uusi ilmatilan loukkaus epäillään",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
@@ -14731,7 +14684,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T20:00:00+02:00",
+      "updated": "2026-12-27T21:02:00+02:00",
       "urls": [
         {
           "sign": "0da50fe232480425a38127c200f798643f4a9b91513487023d311d87d7a24bc4",
@@ -14919,6 +14872,55 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "497c53fa768bb8439fea06bd131734baf89eb170ad090f2cee1d4bfa06dfa077",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "2b58e623e07e707c24e58f0d1f4141ad7a94b40a1ba1a3cab87f33b94ffe998a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T21:06:00+02:00",
+      "urls": [
+        {
+          "sign": "34627fafa2bb60a6c180612a90e04ad307c8a306d733e54f46eee026e4cc68a2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Joulunalennukset vetävät asiakkaat kivijalkaan",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
