@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T01:26:47Z",
+  "updated": "2026-12-27T02:17:54Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -1861,21 +1861,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T00:21:41Z",
-      "urls": [
-        {
-          "sign": "891ccd24564b4ae1ea42ef5e57021b8711d74ed52d0925e51900f1a3defc731b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HS:n kysely: Enemmistö arvioi pääministeri Orpon suoriutuneen tehtävistään huonosti",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-22T03:16:40Z",
@@ -14932,6 +14917,21 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T02:17:54Z",
+      "urls": [
+        {
+          "sign": "3851c8d13486c7c493ae4abbd47b4de674397a8515004fd582311b2d126bb113",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "USA:n kongressi vastustaa Trumpin vihjailemaa sotilaallista iskua Kuubaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
