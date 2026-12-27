@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T22:21:28Z",
+  "updated": "2026-12-27T22:30:42Z",
   "entries": [
     {
       "updated": "2026-12-27T22:21:28Z",
@@ -1874,21 +1874,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T11:41:03Z",
-      "urls": [
-        {
-          "sign": "b30dbf15ad3ba30ff6f84e2ffdbc6332d8faa03e92e661a69db8cfe42184dcf3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Syyttäjä nostaa syytteet Uroksen kolmea entistä johtajaa vastaan törkeistä talousrikoksista",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-22T11:36:27Z",
@@ -14921,6 +14906,21 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T22:30:42Z",
+      "urls": [
+        {
+          "sign": "778c320c6db7aaa04cdd36614faa7344852291220f2840d3be7f11fe40b4ed67",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump kieltäytyy allekirjoittamasta siruvientilakia, sallii rajoitusten voimaantulon 1. tammikuuta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
