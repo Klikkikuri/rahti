@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T23:38:00+02:00",
+  "updated": "2026-12-27T22:00:34Z",
   "entries": [
     {
       "updated": "2026-12-27T18:14:56Z",
@@ -3768,23 +3768,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T15:44:12Z",
-      "urls": [
-        {
-          "sign": "a70d5aabec5efc199bb669acefc22fb81908c5df5506a5a9259a305b2bb75c8a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hyväntekeväisyysjärjestöt: Jouluna avun tarpeessa olevia on ennätysmäärä – keräykset ja tilaisuudet vastaavat tarpeeseen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T16:01:00Z",
@@ -8178,21 +8161,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-26T06:35:14Z",
-      "urls": [
-        {
-          "sign": "d3461a983cd56a10c2141ac587e000c831f694b807410b3e052a15a04103b170",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Etelä-Savon käräjäoikeus tuomitsi Pieksämäen taposta 20-vuotiaan yhdeksän vuoden ja yhdeksän kuukauden vankeuteen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T07:06:29Z",
@@ -14921,6 +14889,38 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T22:00:34Z",
+      "urls": [
+        {
+          "sign": "f9bbd13d087f55c22bcab0a2ab41ce601de04ad479671c3d9da27a100423395e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin: Luotan Trumpiin, toivon Ukrainan rauhaa ja EU-yhteistyötä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T00:00:00+02:00",
+      "urls": [
+        {
+          "sign": "8ce4eb6d1040eaa2dfa6be4a71c5b689edc10870fb0b91abfad97b3cb6290c36",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Viikon 52 horoskooppi kaikille merkeille: Tekoälyn laatimat vinkit rahalle, rakkaudelle ja työlle",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
