@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T03:30:35Z",
+  "updated": "2026-12-27T04:00:29Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -20,21 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-06T04:00:55Z",
-      "urls": [
-        {
-          "sign": "21d86128ed5d0033a2599bd8f78f849fc282e5fbd3fb5368bded7a874b3cf33e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Joulumantelin 6. luukku: Ari Turunen laulaa Maa on niin kaunis -joululaulun",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-06T08:13:21Z",
@@ -8395,23 +8380,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-25T07:00:06Z",
-      "urls": [
-        {
-          "sign": "e48a08ea2bade5924654614fa852a40a5e659dc368bc44ed962149390386f794",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Linus Torvalds korjasi Dell XPS 13 -läppärin Wi-Fi-ongelman yhdellä koodirivillä, yhdisti korjauksen Linux-ytimeen 7.4",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T09:00:00+02:00",
       "urls": [
         {
@@ -8457,21 +8425,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T07:03:21Z",
-      "urls": [
-        {
-          "sign": "4a2bdcf2d18db4fdccb17f16d4934f4ccf8d8cf10c81215d4d9170e42f1f6e1a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "George Michael löydettiin kuolleena kotoaan 10 vuotta sitten – laulaja piilotti seksuaalisen suuntautumisensa ja eli kaksoiselämää",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T07:33:29Z",
@@ -14947,6 +14900,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-27T04:00:29Z",
+      "urls": [
+        {
+          "sign": "62006255301eb537dff9a48da84c81c12a669305416b1e72a27bc1383e5c5f47",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T04:00:14Z",
+      "urls": [
+        {
+          "sign": "3c7247fbe33c0ce57d9a2cf0e86cc0cd9d6bb46dfec67debf8c12e8d3a03a01e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Big Brother Suomi palaa neljän vuoden tauon jälkeen, juonittelu kielletty ja katsojat vaativat tavallisia kilpailijoita",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
