@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T15:27:00+02:00",
+  "updated": "2026-12-27T15:40:00+02:00",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -20,23 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-06T13:36:13Z",
-      "urls": [
-        {
-          "sign": "07c8d326217d480d8e376e8e6d70a3ceebeb8f1c63be14dca6b6dd9c78616b20",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Äänekosken kaupunginvaltuutettu Johanna Arho-Forsblom korosti Sumiaisten kirkossa itsenäisyyspäivän puheessaan vastuuta tulevista sukupolvista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-07T04:00:50Z",
@@ -2946,23 +2929,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T06:00:00+02:00",
-      "urls": [
-        {
-          "sign": "d81e3cc8f3c977d2d357c4305e3dee52b9c56e1a75cc52ac9c0f489b59b85487",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-23T04:00:54Z",
@@ -13928,7 +13894,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T15:27:00+02:00",
+      "updated": "2026-12-27T15:36:00+02:00",
       "urls": [
         {
           "sign": "29dfa576aa6e680f635b1e125dc1f49309506df8794233c428f7001ab9813095",
@@ -13937,8 +13903,8 @@
           ]
         }
       ],
-      "title": "KRP vahvisti alas ammutun ohjuksen olevan venäläinen H-101 – Pyhäjärven eristys purettu",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Keskusrikospoliisi vahvisti alas ammutun ohjuksen olevan venäläinen H-101-risteilyohjus",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
@@ -14229,7 +14195,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-27T10:06:23Z",
+      "updated": "2026-12-27T13:35:31Z",
       "urls": [
         {
           "sign": "a2e02dc227eeb7335269b5e3080804b9a9bcee1e0e4243bceec58f74e030f5ce",
@@ -14238,8 +14204,8 @@
           ]
         }
       ],
-      "title": "Pyhäjärven alas ammutun ohjuksen tutkinta edistyy: elektroniikka talteen otettu, eristysalue purettu",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "KRP: Pyhäjärven ohjustutkinta edistyy, pudotuspaikan eristys purettu",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14918,6 +14884,23 @@
       "urls": [
         {
           "sign": "5e1051c775d8ff25350fc1044388ffbab5c521d52ec988cedc3ebb28e8704ba6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T15:40:00+02:00",
+      "urls": [
+        {
+          "sign": "ce216688e87da8743471c7daa8a1403cbb1416a39d00cc862f1f035052a02b8d",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
