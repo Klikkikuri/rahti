@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T20:36:39Z",
+  "updated": "2026-12-27T20:58:41Z",
   "entries": [
     {
       "updated": "2026-12-27T18:14:56Z",
@@ -1874,21 +1874,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T11:23:58Z",
-      "urls": [
-        {
-          "sign": "e0d501dc1c6b8945c6dcb70665a9779bb42636b5458a8e1f33ecab04ec61f8bc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "STT myy viestintäpalveluliiketoimintansa pohjoismaiselle Retrieverille",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-22T11:41:03Z",
@@ -8116,23 +8101,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-26T06:13:05Z",
-      "urls": [
-        {
-          "sign": "d00e961c3042146188b64f12401210b7e9e8c6e64bed647c1584559eca190819",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomen ilmavoimat pudottivat Pyhäjärvellä venäläisen risteilyohjuksen, Rajavartiolaitos tutkii venäläisen sotilaskoneen epäiltyä ilmatilaloukkausta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-26T06:01:00Z",
       "urls": [
         {
@@ -8190,21 +8158,6 @@
         }
       ],
       "title": "Cedric Doumbe tyrmäsi Jake Paulin jouluottelussa – Paul myönsi tappionsa Instagram-videolla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-26T06:32:35Z",
-      "urls": [
-        {
-          "sign": "1e1d5352bc1c0d3ac11c5e6e732d159d60741576c3cae37c5a86fe2c24fa1234",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yle esittää uuden Agatha Christie -sarjan: Tommy ja Tuppence eivät ole enää aviopari",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14228,7 +14181,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-27T18:30:50Z",
+      "updated": "2026-12-27T20:53:23Z",
       "urls": [
         {
           "sign": "a478787227373ce13e25c9c110a6cf97f1f00774c13bd2f6dd5cb7de962d5596",
@@ -14237,7 +14190,7 @@
           ]
         }
       ],
-      "title": "Manchester United voitti Nottingham Forestin 2–0 ja nousi ulos putoamisvyöhykkeestä",
+      "title": "Manchester United nousi ulos putoamisvyöhykkeestä voitettuaan Nottingham Forestin 2–0 – Arsenalin kärkijohdon erot supistuivat Crystal Palace -tasapelin jälkeen",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14921,6 +14874,53 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T20:58:18Z",
+      "urls": [
+        {
+          "sign": "c82f30ed8cfd67ed21297016db91b81d510eb4e38e8d08c61b88f6da7425ea4e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Entinen rugbytähti Charlie Holland ilmoitti Instagramissa avioerostaan joulupäivänä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T20:58:41Z",
+      "urls": [
+        {
+          "sign": "6b04685f7288c2f4e3e12abf46563c5b521d7ca0464d5d24baabf97cc6b7498a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nato sijoittaa AWACS-tutkavalvontakoneen pohjoiseen alueeseen tammikuussa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T20:54:06Z",
+      "urls": [
+        {
+          "sign": "e83e831d9bcd29d4415cfc9e1615764e9ccda4186251b1806e8628e74c1a1eb4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Serbian opiskelijaliike julisti Radomir Saičićin presidentinvaalien voittajaksi lähes 87 prosentin äänin",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
