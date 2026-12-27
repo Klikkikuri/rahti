@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T16:00:09Z",
+  "updated": "2026-12-27T16:07:45Z",
   "entries": [
     {
       "updated": "2026-12-27T15:24:12Z",
@@ -1863,21 +1863,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-22T09:21:04Z",
-      "urls": [
-        {
-          "sign": "9c62c129bc172760b556701b5d1d348286c4363e1067995e12a7b491c8caa90e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tekoälyavusteinen tietomurto paljasti Fimlabin lomakkeilta noin 500 asiakkaan henkilötiedot",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-22T09:35:48Z",
       "urls": [
         {
@@ -3567,23 +3552,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T11:03:00Z",
-      "urls": [
-        {
-          "sign": "2c52d865ab431457b961cfe61cb5750df8dda7012c6150dff79237dede653dec",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lihamestari Nick Wennström näyttää joulukinkkujen erot ja antaa paistovinkit",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-23T11:26:58Z",
       "urls": [
         {
@@ -3612,21 +3580,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T11:21:40Z",
-      "urls": [
-        {
-          "sign": "4b311236550584063dda2a6b792ec7b8e9cb366b8f9674e55c99158a716e7a87",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mikko Leppilampi muistelee äkillisesti kuollutta Sami Pitkämöä: \"Todella rakas veli\"",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T11:44:19Z",
@@ -14913,6 +14866,51 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T16:05:07Z",
+      "urls": [
+        {
+          "sign": "cc68b4d903c9213c51ad5330f9dad5e7197aeaec6d8f0a1570d040fceeceb673",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Olli Jokisen Biel-Bienne hankki 467 NHL-ottelun Petr Mrázekin loppukaudeksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T16:04:52Z",
+      "urls": [
+        {
+          "sign": "41806e62cd67a128b99c40057eb5ff3dcc0477379c7c5c18ee0abfa158d0ebbd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Eläkeläiset eivät ole maksaneet omia eläkkeitään – asiantuntijat kumoavat yleisimmät väärinkäsitykset eläkejärjestelmästä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-27T16:07:45Z",
+      "urls": [
+        {
+          "sign": "5f9570656628944cbb8878ecb33ec0dd8775584ad84e3a930ebbbf88ef0161ac",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Britannian hallitus aikoo kieltää hajujälkimetsästyksen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
