@@ -3113,23 +3113,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T11:00:00+02:00",
-      "urls": [
-        {
-          "sign": "eb8d0bf82c3d2199308ade325102b55f173370d7da26a45958aa682ac7b2aacd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-23T12:14:00+02:00",
       "urls": [
         {
@@ -12924,7 +12907,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T19:58:00+02:00",
+      "updated": "2026-12-27T20:06:00+02:00",
       "urls": [
         {
           "sign": "29dfa576aa6e680f635b1e125dc1f49309506df8794233c428f7001ab9813095",
@@ -12933,7 +12916,7 @@
           ]
         }
       ],
-      "title": "Poliisi varoittaa ohjuksen sirpaleista, tutkinta edistyy ja uusi ilmatilan loukkaus epäillään",
+      "title": "Poliisi varoittaa ohjuksen sirpaleista, tekninen tutkinta etenee ja uusi ilmatilan loukkaus epäillään",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
@@ -13549,7 +13532,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T15:05:00+02:00",
+      "updated": "2026-12-27T20:02:00+02:00",
       "urls": [
         {
           "sign": "4a98cda9fd2f596cc5b922f759c9e22a31930517f646d27d8422e354b4755229",
@@ -14921,6 +14904,23 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T20:00:00+02:00",
+      "urls": [
+        {
+          "sign": "0da50fe232480425a38127c200f798643f4a9b91513487023d311d87d7a24bc4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
