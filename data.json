@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T06:07:22Z",
+  "updated": "2026-12-27T06:23:30Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3474,23 +3474,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-23T04:16:00Z",
-      "urls": [
-        {
-          "sign": "c00d52c5171b9f86e779d830a6fb32e9dadcdc31de6c1cc78f355a6e0092fd71",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SATO neuvoo kerrostaloasujia turvalliseen, naapurisopuisaan joulunviettoon",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T04:25:00Z",
@@ -14958,6 +14941,21 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T06:23:30Z",
+      "urls": [
+        {
+          "sign": "d0f46604b3b498cae15c65d4bc7c43c7bc528b4a4cf7eb62540fc57e8c664823",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lauri Markkanen teki 19 pistettä, Utah Jazz hävisi kotiottelunsa Indiana Pacersille",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
