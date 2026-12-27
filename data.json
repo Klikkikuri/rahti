@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T05:16:46Z",
+  "updated": "2026-12-27T05:41:25Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -8401,21 +8401,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-25T08:41:24Z",
-      "urls": [
-        {
-          "sign": "a50f9b7934ea4ecc88a1481da566b356c47ab463ccf0116504c885186e290a91",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Näyttelijä Robson Green käytti miljoona puntaa alkoholiin ja kokaiiniin ennen raitistumistaan vuonna 1998",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T08:27:55Z",
       "urls": [
         {
@@ -8446,21 +8431,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-25T08:30:07Z",
-      "urls": [
-        {
-          "sign": "f45f365be14a3d41cff699612888f5235e00ab3d93f3b77bfd91cded46b0d57e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "EVA:n tutkimus: Suomen tulevaisuuskuva on muuttunut pessimistiseksi – Sitran asiantuntija kehottaa rakentamaan yhteisiä tulevaisuuskuvia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T10:18:49Z",
@@ -14953,6 +14923,38 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T05:30:56Z",
+      "urls": [
+        {
+          "sign": "a77e33bcc067aace43089603497db2d5b858f281ea936a6d6db0f1ca9ebc1951",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nuoret Leijonat kaatoi hallitsevan maailmanmestarin Ruotsin – Ruotsin valmentaja ja pelaaja myönsivät Suomen olleen parempi alussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T05:41:25Z",
+      "urls": [
+        {
+          "sign": "ee70c1634ed9c48b0080e3dcffa2a824990ac0a68ad2dde846eb3712d86be11f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pirkanmaan hyvinvointialue poistaa työntekijöiltä ilmaiset kahvit, teet ja maidot, työntekijät kritisointa päätöstä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
