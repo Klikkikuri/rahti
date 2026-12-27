@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T07:27:01Z",
+  "updated": "2026-12-27T07:45:21Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3551,21 +3551,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T05:25:26Z",
-      "urls": [
-        {
-          "sign": "62b3c821a5fdd73dd536ed9689c8799bdcde7e4c504498cd34b9343815ef139c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Dallasin Mikko Rantanen ja Jason Robertson joutuvat sivuun loukkaantumisten vuoksi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T05:43:00Z",
@@ -8482,36 +8467,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-25T10:30:33Z",
-      "urls": [
-        {
-          "sign": "84f169225a2c4eaeca74f97b591014f4e4bd76725f218727f22c22631dce2cda",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kanadalainen jääkiekkotoimittaja sai tappouhkauksia Antti Niemen kuolemaa kommentoituaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-25T10:44:56Z",
-      "urls": [
-        {
-          "sign": "cd967cfcb513f29aababc25fe89bd5d8dfc9ac2adb03422295abcb626cfdff69",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuningatar Camilla jättää väliin joulupäivän kävelyn flunssan vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T10:53:35Z",
@@ -14965,6 +14920,57 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T07:45:21Z",
+      "urls": [
+        {
+          "sign": "afbe482919f6b948f0765bb5c2cd2528db2a22b71049c31a90cc09099c3cc08a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Matias Vanhasen johdolla suomalaispelaajat kärjessä alle 20-vuotiaiden jääkiekon MM-kisojen pistepörssissä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T07:27:05Z",
+      "urls": [
+        {
+          "sign": "d894e3af41e49c8af980a2c75423034879124c419866be3c98d282bafc11c77f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Juhamatti Aaltonen pitää SM-liigan kapinaryhmän NHL-yhteistyöaikeita taloudellisesti epärealistisina",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T07:31:31Z",
+      "urls": [
+        {
+          "sign": "ca8f087fe990a55ce4f672c2d6f5bfa56dbfeccd1b02a5be91ce327d42bcdc07",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sade aiheuttaa tulvavaroituksen läntiseen Suomeen 26.–28.12.",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
