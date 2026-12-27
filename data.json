@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T06:23:30Z",
+  "updated": "2026-12-27T06:33:00Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3476,23 +3476,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-23T04:25:00Z",
-      "urls": [
-        {
-          "sign": "c7099cabeb5d6d895527d03965f629d714cb6b6ff628a294e4ff86e27c61148a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HSY ja Martat varoittavat: joulukinkun rasva aiheuttaa viemäritukoksia, jos se kaadetaan viemäriin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-23T04:17:56Z",
       "urls": [
         {
@@ -3506,21 +3489,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T04:38:25Z",
-      "urls": [
-        {
-          "sign": "d09bc9dfcbdc0fdfabdaff7a2defbac362b8b8f6c2b6b7cdebb8ffa43ec3c1dc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Los Angeles Kings voitti Minnesota Wildin 9–3 NHL-ottelussa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T04:30:35Z",
@@ -8448,21 +8416,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-25T09:21:57Z",
-      "urls": [
-        {
-          "sign": "5b5e820fa4ecfd8ecae8014859b9cef54c6a159c2ec788b77fdcea457d2c21a5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Minttu Räikkönen julkaisi kuvia perheen joulunvietosta – Robinin reaktio joulumuorin vierailusta herätti huomiota",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T11:39:38Z",
       "urls": [
         {
@@ -8495,21 +8448,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-25T09:48:07Z",
-      "urls": [
-        {
-          "sign": "1d6041d749fa1efd79b553637c52a74a19ef124dfb3370701d91f08528ed0b59",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Euroopan taukopaikkavertailu: Suomen moottoriteiden levähdyspaikat saivat korkeat arviot – Orimattilan Tuuliharja kärjessä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-25T09:48:08Z",
@@ -14956,6 +14894,73 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T06:33:00Z",
+      "urls": [
+        {
+          "sign": "9d420ee1ab4bdf0041aacd047e4eee5e1ea1c5a612fd24ca209c144b2347bccf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tänä vuonna kalenteriin ilmestyy viikko 53 – seuraavan kerran näin tapahtuu vuonna 2032",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T06:30:45Z",
+      "urls": [
+        {
+          "sign": "5e8c9750e86b5f9c9fe02fbd880318c545eea680f0c93a3c387a2ff50b6432cb",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Amalia Rissanen kärsii puolisonsa äkillisen kuoleman aiheuttamasta traumaperäisestä stressihäiriöstä – terapia auttoi selviytymään",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T06:30:06Z",
+      "urls": [
+        {
+          "sign": "20b70332c95214e3c2f8b831eefd1b4fafe7e860d1359bc4c5cecb4bf4e0aa5d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "ISW: Venäjän Suomeen lentänyt ohjus ei todennäköisesti ollut vahinko",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-27T06:30:51Z",
+      "urls": [
+        {
+          "sign": "171395ad1d1f67d43f3025ad51ecd9645177dba7c9c9956f863a4c5c9977abe6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Saksalainen jalkapallomaalivahti Robert Enke kuoli itsemurhaan vuonna 2009 piilotettuaan masennustaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
