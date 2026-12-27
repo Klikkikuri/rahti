@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T04:41:25Z",
+  "updated": "2026-12-27T04:51:00Z",
   "entries": [
     {
       "updated": "2026-12-26T19:33:12Z",
@@ -3111,23 +3111,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-22T21:06:27Z",
-      "urls": [
-        {
-          "sign": "9a717c19532201b20a60c91cdac5b19edcd5fdba7db0f3cd8b49a62a963d6a2c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SpaceX palautti Starship-aluksen ja Super Heavy -kantoraketin ehjinä samalla lennolla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-22T22:15:00+02:00",
@@ -14947,6 +14930,23 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-27T04:51:00Z",
+      "urls": [
+        {
+          "sign": "61b792858dddd384fd9fa9e0b71185d951d6cebc3a098e75f178fb20df58b982",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Itsemurhayritys johti 22-vuotiaan Sini Suurmäen molempien jalkojen amputaatioon – hän kokee hoidon viivästyneen ja diagnoosin vääräksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
