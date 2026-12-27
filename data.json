@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T17:27:56Z",
+  "updated": "2026-12-27T17:44:57Z",
   "entries": [
     {
       "updated": "2026-12-27T15:24:12Z",
@@ -8167,21 +8167,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-25T21:17:42Z",
-      "urls": [
-        {
-          "sign": "4869f43db64fe8a9ca545aa1c36b176192c4c41861bf0aafb83bc7553b136f2d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "NASA:n johtaja Isaacman: Avaruuden turvallisuustilanne on muuttunut",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-25T23:34:00+02:00",
       "urls": [
         {
@@ -14809,7 +14794,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T17:26:08Z",
+      "updated": "2026-12-27T17:41:03Z",
       "urls": [
         {
           "sign": "d60e1943a03b4fe21ee8b5e191cc033a1bef9a3e5e346911faa6d8a30828fa79",
@@ -14822,7 +14807,7 @@
           "labels": []
         }
       ],
-      "title": "Jääkiekkoilija Jori Lehterä jatkaa uraansa Red Bull Salzburgissa",
+      "title": "Jääkiekkoilija Jori Lehterä jatkaa uraansa Itävallan Red Bull Salzburgissa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14843,7 +14828,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-27T17:20:24Z",
+      "updated": "2026-12-27T17:44:57Z",
       "urls": [
         {
           "sign": "a478787227373ce13e25c9c110a6cf97f1f00774c13bd2f6dd5cb7de962d5596",
@@ -14852,8 +14837,8 @@
           ]
         }
       ],
-      "title": "Manchester United hallitsi avausjaksoa Nottingham Forestia vastaan – Marcus Rashford erottui, mutta tehot eivät riittäneet maaliin",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Manchester United johtaa Nottingham Forestia 2–0: Youri Tielemans ja Marcus Rashford tekivät maalit",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14920,6 +14905,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-27T17:35:45Z",
+      "urls": [
+        {
+          "sign": "7ce606e924897ba39817611b9384d714898e9bc419330c29112682520419dd7e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Big Brother Suomi palaa tänään: 14 uutta asukasta muuttaa taloon ja katsojat äänestävät yhden heistä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
