@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-27T20:58:41Z",
+  "updated": "2026-12-27T23:20:00+02:00",
   "entries": [
     {
       "updated": "2026-12-27T18:14:56Z",
@@ -3035,23 +3035,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T12:14:00+02:00",
-      "urls": [
-        {
-          "sign": "4953197e3e013f00924c11dbd0af2d404bdc1d980083ac9dd14a191518310229",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-23T09:06:42Z",
@@ -14921,6 +14904,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-27T23:20:00+02:00",
+      "urls": [
+        {
+          "sign": "cd1ea4bea769679bd79815c4fec8cdc73eee1ad7a4b3de6eb7ae48b87e7b7fd2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nato lähettää tutkavalvontakoneen Pohjoismaiden ylle tammikuussa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
