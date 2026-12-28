@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T02:36:55Z",
+  "updated": "2026-12-28T02:59:42Z",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -14895,7 +14895,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T01:59:08Z",
+      "updated": "2026-12-28T02:59:42Z",
       "urls": [
         {
           "sign": "b9ff2a5cab054f0d13bc5dd04c12ada34b8f785d558b64760199bca530f789bf",
@@ -14904,10 +14904,11 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa: Suomen U20-jääkiekkomaajoukkue pelaa Saksaa vastaan MM-kisoissa",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": null,
+      "clickbaitiness": null,
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
     },
