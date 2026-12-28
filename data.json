@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T13:15:00Z",
+  "updated": "2026-12-28T13:28:01Z",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -1870,21 +1870,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T15:31:44Z",
-      "urls": [
-        {
-          "sign": "fa517c6b9ca2a509cf499dbbc9dc25c5d26b572fd71fd9bf8ba5d3e4ed074519",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kyberrikokset kaksinkertaistuneet – näin suojautut tekoälyn aikakaudella",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-22T15:35:02Z",
@@ -8398,36 +8383,6 @@
       ],
       "title": "Loton lauantain arvontatulokset: täysosumia ei osunut, 6+1-voittajat saivat 58 397 euroa",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-26T20:03:51Z",
-      "urls": [
-        {
-          "sign": "3c0008696153d4bd49f0ffd09be211176558b8f55ccdec9bb17697ef36c295ed",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Donald ja Melania Trump viettivät joulun Mar-a-Lagossa Floridassa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-26T20:15:14Z",
-      "urls": [
-        {
-          "sign": "d855d8eb2a1d07db57ad8f90eca46ea5ce0fab8aa766c85f5916d22acbb42b57",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Inside the rink listasi parhaat U20-puolustajat – Juho Piiparinen ja Lasse Boelius mukana",
-      "clickbaitiness": "Very Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14994,6 +14949,53 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-28T13:16:12Z",
+      "urls": [
+        {
+          "sign": "afa35f3aa59383baafe24bf7922cc557735fc4da21c5c75d12869837090306c7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Antonio Flores kertoo kampaamonsa joutuneen murtoon",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T13:24:25Z",
+      "urls": [
+        {
+          "sign": "12742900c5d57bca52a61f231dd5ba3644f8adbfbfdd18907d149ff7ad74de05",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Räjähdys aiheutti kerrostalon romahduksen Leverkusenissa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-28T13:28:01Z",
+      "urls": [
+        {
+          "sign": "5b02a3a96b87ecfbb39debf693157836492b710e99294268f0f55161b12f70bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ukrainalaiset sotilaat kilpailevat Porissa, he kuvaavat Suomen rauhan ja Ukrainan sodan vastakkainasettelua",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
