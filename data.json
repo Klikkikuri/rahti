@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T19:00:11Z",
+  "updated": "2026-12-28T19:14:54Z",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -3939,21 +3939,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-25T04:46:47Z",
-      "urls": [
-        {
-          "sign": "c5ae4812628314b0e6062336263124653b3bfa1203d2648c5bb40d71eefda1b8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump päättää lähiviikkoina Yhdysvaltain sotilaallisesta toiminnasta Kuubassa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-25T14:59:15Z",
@@ -7964,23 +7949,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T08:11:15Z",
-      "urls": [
-        {
-          "sign": "a7581bcda91665e490512b6f76ab5834f3c3d9ee4646ea6dcaca9c12dc3dc083",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ruotsin hallitus perusti tilannekeskuksen turvallisuusuhkien seurantaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T08:41:22Z",
       "urls": [
         {
@@ -7991,23 +7959,6 @@
         }
       ],
       "title": "Sveitsin U20-jääkiekkoilijat haukkuvat kanadalaisille ennen MM-ottelua",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-27T08:07:37Z",
-      "urls": [
-        {
-          "sign": "aa0f7aa86646728b9ab5f2de35fd96fd80f3795e437a94d8f275eaae0c8a0494",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Asiantuntijat: Kiinan hyökkäysriski Taiwanille on pienentynyt huomattavasti",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -13819,7 +13770,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-28T18:54:24Z",
+      "updated": "2026-12-28T19:14:54Z",
       "urls": [
         {
           "sign": "e3b5fde665508b5b36c3fbd8e761e26c2c8cb2cba823edcc69b768122b05276a",
@@ -14931,6 +14882,55 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-28T19:02:13Z",
+      "urls": [
+        {
+          "sign": "7b70d0b1c455210f8e79fcb44cc78dc12ffd8fceed7576d1f92ec05b70e51bb6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kriitikko arvosteli \"Kyllä isä osaa Espanjassa\" -elokuvan huonoksi, mutta se keräsi viikonlopun katsotuimmaksi 36 663 katsojalla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T19:05:42Z",
+      "urls": [
+        {
+          "sign": "5c3ed7507b7dea055b515c37fc180ed7676006667141bc6ceaf6656cf8dd5063",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin myöntää Venäjän ohjuksen loukanneen Suomen ilmatilaa, pyytää Stubbin kanssa puhelussa anteeksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T19:02:54Z",
+      "urls": [
+        {
+          "sign": "26f925cd325c94ddf316028797d18048f6bbd7583b8b654db51ef126bacbb23d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kiekko-Espoon päävalmentaja Jyrki Aho kritisoi tuomarointia Tappara-ottelun jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
