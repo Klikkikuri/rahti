@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T13:44:51Z",
+  "updated": "2026-12-28T13:57:54Z",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -3117,21 +3117,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T21:04:00+02:00",
-      "urls": [
-        {
-          "sign": "75f604471a4ee1cd7071eba1a275694bc00050d70d8ed6824d7495a4bca8677e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jälleennäkemiset Helsinki-Vantaalla: Samuli Parviainen tapasi ensi kertaa nigerialaisen tyttöystävänsä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-23T17:58:55Z",
@@ -13359,7 +13344,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T13:00:23Z",
+      "updated": "2026-12-28T13:46:27Z",
       "urls": [
         {
           "sign": "02ce07b84af514b89c080dbf882c934badd9e8f916b812670450cacd69d839ec",
@@ -13368,8 +13353,8 @@
           ]
         }
       ],
-      "title": "Trump ilmoitti Yhdysvaltain suorittaneen iskun Kuubaan ja varoitti kostotoimista",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Donald Trump ilmoitti Yhdysvaltain suorittaneen sotilaallisen iskun Kuubaan",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -13929,7 +13914,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-28T13:44:51Z",
+      "updated": "2026-12-28T13:57:54Z",
       "urls": [
         {
           "sign": "7afe7bc444c61d10931f36b4bf86032d87ed8d97c22d6bd2bfa2c5cb86cdca44",
@@ -13938,9 +13923,11 @@
           ]
         }
       ],
-      "title": "Eduskunnan valiokunnat kokoontuvat poikkeuksellisesti turvallisuustilanteen vuoksi",
+      "title": "Eduskunnan valiokunnat keskeyttivät joulutaukonsa Venäjän ohjuslaukauksen vuoksi",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14547,7 +14534,7 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-28T12:24:49Z",
+      "updated": "2026-12-28T13:52:33Z",
       "urls": [
         {
           "sign": "fbce0189a4ac5272a5e77e17e5807c904c9d9e3b2d32b502a0a5684d785b413f",
@@ -14556,7 +14543,7 @@
           ]
         }
       ],
-      "title": "Elisa kertoo podcastissa Arttu Kilpeläisen käytöksestä Bachelor-kuvauksissa",
+      "title": "Elisa kertoo podcastissa Arttu Kilpeläisen käytöksestä ja väittää tämän keskittyneen julkisuuteen",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14998,6 +14985,21 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T15:49:00+02:00",
+      "urls": [
+        {
+          "sign": "a3f98317bd9ca2c213fe7dd964fad7896ff2fbd31dd4a52afa36fc624e11e517",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HS:n selvitys: Musiikin edistämissäätiö jakaa apurahoistaan 2016–2025 alle kolmasosan naisille",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
