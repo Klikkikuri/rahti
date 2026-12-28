@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T21:28:00+02:00",
+  "updated": "2026-12-28T19:38:25Z",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -4003,24 +4003,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T06:05:00Z",
-      "urls": [
-        {
-          "sign": "5bed4c1bfc82de272a34045dd17406220dd06bb0f2a5ca6f1a61c49d9663683b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jääkiekon valmentajalegenda Hannu Jortikka täyttää 70 vuotta – haastattelussa TPS:n merkityksestä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-25T08:23:00+02:00",
@@ -8096,23 +8078,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T08:39:28Z",
-      "urls": [
-        {
-          "sign": "3bc0e8d5b37dcaf63661820c6d9d50f34a7bd1907be51359a5cd0888db0563f8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Seinäjoen kuumepotilas kuoli väärästä lääkkeestä – lääkäri tuomittu",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T10:53:44Z",
       "urls": [
         {
@@ -8126,21 +8091,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-27T08:31:06Z",
-      "urls": [
-        {
-          "sign": "00d65e599e2bc905f2d44b575325f267ea990b61e06071f9f4a45128bd11bb15",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Big Brother Suomi palaa 27.12.: testi kertoo, selviäisitkö kahdeksan viikkoa talossa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T09:02:26Z",
@@ -14933,6 +14883,57 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-28T19:38:25Z",
+      "urls": [
+        {
+          "sign": "968946f400f9d6562b1bf619b64a8297ece938f123b09a3d6e379f03e8d3a69e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Stockmann poistaa vanhan My Stockmann -sovelluksen käytöstä 31. joulukuuta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T19:31:37Z",
+      "urls": [
+        {
+          "sign": "7033d05c6abdbe325f29484b854d8ad1e1b7bdb629589578b1542596528be26f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HIFK:n Ilari Melart kritisoi SM-liigan johtoa ja huolestuu suomalaisen jääkiekon tilasta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T19:35:55Z",
+      "urls": [
+        {
+          "sign": "2fbe992a220d9b6e18f9de203c14d30d8cf970829182230a5ace1883cd04f73f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jere Lassila ratkaisi JYPille jatkoajavoiton HIFK:sta myöhäisen rangaistuksen jälkeen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
