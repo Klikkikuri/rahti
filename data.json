@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T04:30:12Z",
+  "updated": "2026-12-28T04:36:13Z",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -487,7 +487,7 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-28T02:36:55Z",
+      "updated": "2026-12-28T04:36:13Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -3550,40 +3550,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T16:11:00Z",
-      "urls": [
-        {
-          "sign": "ed789a70c46183577f01721487846c649918039ebdec2a80da7b8fcbcfd65291",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sydänkohtausriski nousee jouluaattona talven kylmän, stressin ja suolaisen ruokavalion yhdistyessä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-23T16:11:13Z",
-      "urls": [
-        {
-          "sign": "9ed6f4a028dbf20fab591345f973ba38a678b53effe1b5c64c34481ccbd70d1f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jarmo Lindberg: Hornet käytti tutkaohjusta, koska pilvet peittivät kohteen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T18:00:00+02:00",
@@ -14928,6 +14894,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-28T04:29:53Z",
+      "urls": [
+        {
+          "sign": "c4b19694a8c71f92981ef192d728e112b183955e070d3d31720db93eda95e23a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nuoret Leijonat voitti Saksan jääkiekon nuorten MM-turnauksessa 5–2 – Matias Vanhanen johtaa pistepörssiä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T04:29:00Z",
+      "urls": [
+        {
+          "sign": "9003a5618e70f402b67b28138b59a92b4f0b5a3dbb4818bebb25a69b216a8d04",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV Uutisten kysely: Garden Helsinki -kohu heikensi kokoomuksen kannatusta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
