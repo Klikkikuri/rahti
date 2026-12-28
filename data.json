@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T17:38:57Z",
+  "updated": "2026-12-28T17:59:53Z",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -3777,23 +3777,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-24T18:06:00Z",
-      "urls": [
-        {
-          "sign": "f754044d80aa5b1187a1fdc8f774543c90099cbee6378e82c1014d813fe3a072",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Janne Saarinen haluaa säilyttää perinteisen jouluperhejuhlan: sisarusten kumppaneiden poissaolo rikkoo tutun kaavan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-24T18:08:42Z",
@@ -8056,38 +8039,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-27T06:56:28Z",
-      "urls": [
-        {
-          "sign": "12ef2cc40efc218bd693a9f2bd9a5ab2fbf4fcf91a0f43ba81ed8e1801856bb9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tiina Jylhä-Valkonen hakeutui mielenterveysosastolle konkurssin jälkeen – elää nyt rauhallisempaa elämää",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-27T07:03:22Z",
-      "urls": [
-        {
-          "sign": "e9807cc9cdb7663160d1d6afb6ff557c23b7a37cab32b02188c268803485ac90",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Rovaniemen sotilaallinen läsnäolo kasvaa – Paikalliset tottuvat hävittäjien ääniin ja Nato-harjoituksiin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T07:04:37Z",
@@ -14144,7 +14095,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-28T17:34:52Z",
+      "updated": "2026-12-28T17:59:53Z",
       "urls": [
         {
           "sign": "e3b5fde665508b5b36c3fbd8e761e26c2c8cb2cba823edcc69b768122b05276a",
@@ -14966,6 +14917,55 @@
       "labels": [
         "com.github.klikkikuri/has-video=true",
         "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T17:59:48Z",
+      "urls": [
+        {
+          "sign": "c9f45f5a855f6dc24a62885100e502e85f39184174de8d60ca5209bde5d2bbdf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tykkimies Turo Tervo hiihti 148 kilometriä 24 tunnissa – uusi ennätys Jääkäriprikaatin marssissa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T17:59:28Z",
+      "urls": [
+        {
+          "sign": "9f4de860d5c387786864501ff24afd233d7fe19adc353e42ef73003bc00a4afc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Erna Husko kertoo uutuusohjelmassaan olleensa suhteessa räppäri Ahdin kanssa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T17:49:02Z",
+      "urls": [
+        {
+          "sign": "c8d23e379940ddb9f40161f40353d92af1cd233a8d8b7388ad52e7478407b4b8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmavoimat ampui alas venäläisen ohjuksen – asiantuntija kommentoi Putinin teknisen vikan selitystä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
     }
