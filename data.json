@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T05:05:12Z",
+  "updated": "2026-12-28T07:28:00+02:00",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -3336,21 +3336,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T16:45:00+02:00",
-      "urls": [
-        {
-          "sign": "33492670b8e5dc2affb18e07c4bcaa8e00c78d39eee8748cfa7036b382f0d50a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukijan mielipide: Joulun ei tarvitse olla pakollinen ilon juhla",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-23T14:58:38Z",
       "urls": [
         {
@@ -3721,21 +3706,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T17:36:00Z",
-      "urls": [
-        {
-          "sign": "78a5f009a23293fce55c4356b7634b1ad3e7fdc96c26597aeda788e8e907c4f8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuningas Charles ja Idris Elba mainostavat King's Trust -hyväntekeväisyysjärjestön dokumenttielokuvaa somevideolla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-23T21:04:00+02:00",
       "urls": [
         {
@@ -3798,23 +3768,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-23T18:10:12Z",
-      "urls": [
-        {
-          "sign": "eaebbb097412bd7123ba80959e9d0b5af33beedd101b2dea456f977138ffb4bd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Entinen puolustusministeri Kaikkonen arvioi: Naton 4. artiklan aktivointi ei vielä tarpeen alasammutun kohteen vuoksi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T18:28:44Z",
@@ -14926,6 +14879,53 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T07:28:00+02:00",
+      "urls": [
+        {
+          "sign": "7657c54ac46c910149aa25b905b355b51b6770fa50d5461ed283ecf5c949c294",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump ei allekirjoita sirujen vientirajoituslakia ja väittää Taiwanin kuuluvan Kiinaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-28T05:14:21Z",
+      "urls": [
+        {
+          "sign": "3b9d29ec0fb18cdd02e44ee83a13c1214a7d61157e491609b8c5a281e2554a5f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustus- ja ulkoasiainvaliokunnat kokoontuvat Pyhäjärven ohjustapauksen vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T05:13:40Z",
+      "urls": [
+        {
+          "sign": "2433456a15e0138b510f8a15a97c01d971b2446159b1251f55204148bbb2869d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mikael Granlund teki alivoimamaalin NHL-ottelussa Anaheim–Colorado",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
