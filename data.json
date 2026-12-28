@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T19:38:25Z",
+  "updated": "2026-12-28T21:58:00+02:00",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -4020,23 +4020,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-25T06:14:00Z",
-      "urls": [
-        {
-          "sign": "7fbf28a0fd64c4fcf68f2f51ed3fdef0509987d6d168e65f3252714a25ccf709",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Keittiömestari Roy Norro opettaa hyödyntämään joulupöydän silliä ja graavilohta lämpimiin ruokiin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-25T09:00:00+02:00",
       "urls": [
         {
@@ -4099,23 +4082,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-25T07:46:21Z",
-      "urls": [
-        {
-          "sign": "16bf54547dc34957eef1f1ae98b4c6980e16da7032b5923d142d173368c1f3a3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV Uutiset seuraa joulunajan hälytystehtäviä – auto suistui mereen, sauna paloi ja poliisi pidätti huumekuljettajat",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-25T08:05:00Z",
@@ -7899,23 +7865,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T08:41:22Z",
-      "urls": [
-        {
-          "sign": "d6aa4b94d1497df0a87ee115e6261cf7e6fd1c06b089d5bb9f8edb59dfd199f4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sveitsin U20-jääkiekkoilijat haukkuvat kanadalaisille ennen MM-ottelua",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T08:06:00Z",
       "urls": [
         {
@@ -8008,23 +7957,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-27T08:45:38Z",
-      "urls": [
-        {
-          "sign": "eb1cc57f41d2ce4d38716f752627abceb46928918bfd4789640463e42664cee6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kanadan pelipaidat ilman vaahteralehtilogoa herättivät hilpeyttä somessa nuorten MM-kisoissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T09:56:42Z",
@@ -11716,7 +11648,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T20:11:00+02:00",
+      "updated": "2026-12-28T21:58:00+02:00",
       "urls": [
         {
           "sign": "6550a9bb21e78a02d3f2feb6463c38b693077fccdece9e36f76c21c7bd33a43d",
@@ -11725,8 +11657,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat iski Kuubaan – Trump väittää onnistuneensa, Kuuba katkaisee diplomaattisuhteet",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvallat iski Kuubaan – Trump väittää kohteiden tuhoutuneen, Kuuba katkaisee diplomaattisuhteet",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14934,6 +14866,72 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T19:53:17Z",
+      "urls": [
+        {
+          "sign": "cff7170abef90e1598c9a13c21430f5b1ec30303e7fb6db6202ebbd62eabf981",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain isku Kuubaan saa kansainvälistä kritiikkiä – virolaispoliitikko varoittaa kansainvälisen järjestelmän heikkenemisestä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T19:54:19Z",
+      "urls": [
+        {
+          "sign": "bc9dd29be7fde1df189fcb05e43766c0f7731b69176b7397dd68d3f2945a68f0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä ja Kiina pyytävät YK:n turvallisuusneuvoston hätäkokousta Kuuban tilanteesta",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T19:53:24Z",
+      "urls": [
+        {
+          "sign": "ea8e70a649c829ac3660e9d570ccf741ba3074be825310bfe5fcb3d0f6638228",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin kutsui ohjuksen tunkeutumista Suomen ilmatilaan tahattomaksi ja pyysi anteeksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T19:50:56Z",
+      "urls": [
+        {
+          "sign": "63b25931b1263858ad03ba0a6edcd9589810d4242263dbddab2ca7f7daa0a965",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kylkikipuun 10 mahdollista syytä: lihaskipusta keuhkokuumeeseen ja ohjeet lääkäriin hakeutumiseen",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
