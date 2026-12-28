@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T03:30:11Z",
+  "updated": "2026-12-28T03:42:48Z",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -1784,23 +1784,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-23T15:31:00+02:00",
-      "urls": [
-        {
-          "sign": "f178c88bffd59c11d79e39471cb9d79f59c5ea6c30db94172d71000a09738826",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-22T04:00:25Z",
       "urls": [
         {
@@ -1919,21 +1902,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T12:33:07Z",
-      "urls": [
-        {
-          "sign": "9b5b909fa4f4b45e1708b5494d79a857c2736d68bf51acdf25f9aa7cf0a9429c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimien uusi komentaja Aki Heikkinen aloittaa tehtävässään, korostaa Yhdysvaltain luotettavuutta asehankinnoissa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-22T13:04:02Z",
@@ -8131,21 +8099,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-26T08:19:34Z",
-      "urls": [
-        {
-          "sign": "11e1aa4da15c7037c6e1a3263119b44be184974f59c7d3f3eade85ac614e1324",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jorma Uotinen vierailee tv-ohjelmassa: avautuu menneistä suhteistaan, mutta asettaa rajoja henkilökohtaisille kysymyksille",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T08:30:27Z",
@@ -14924,6 +14877,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T03:30:35Z",
+      "urls": [
+        {
+          "sign": "cc08f3c07cf669a7af0e9c7dbeea0130cbb2e62fa22056e083d46d92e1cb95f5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yksinhuoltaja-isä rahoittaa poikansa 8000 euron jääkiekkoharrastuksen Kelan tukien ja ystävien avustuksella",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-28T03:42:48Z",
+      "urls": [
+        {
+          "sign": "85f74d9cc82637c84caaa481188feaec8ceb2c66f0bed3b9e5db2b19b0a47ed2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmatieteen laitos ennustaa lauhaa ja sateista säätä vuoden viimeisen viikon alkuun",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T05:42:00+02:00",
+      "urls": [
+        {
+          "sign": "d2941ee2f59aed2ad93004df5e3897766f6e0a63d595511d619c02f5c308e895",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustusvoimat ampui alas venäläisen H-101-ohjuksen – tutkinnassa selvitetään sen määränpää",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
