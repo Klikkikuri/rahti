@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T05:00:04Z",
+  "updated": "2026-12-28T05:05:12Z",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -8135,53 +8135,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-26T10:30:00Z",
-      "urls": [
-        {
-          "sign": "a95477d3fb9ff0ace9f3fb425d928342cb10a76bd14f0db4858004e51f6ef18a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Manchester United on jouluna Valioliigan viimeisenä – vain neljä joukkuetta on aiemmin välttänyt putoamisen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-26T10:06:31Z",
-      "urls": [
-        {
-          "sign": "1141e91922570e8ba2c2dda2f524aee1cc8c6b208120f82fadaa59adeefad6fc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Saka ja maahantuoja RSA aloittavat Leapmotor, Omoda ja Jaecoo -merkkien myynnin Suomessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-26T10:02:39Z",
-      "urls": [
-        {
-          "sign": "978db9b13ead9ea9bbb556f7932864b0b2761680e3620167e0f4efd27f20a743",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SM-liigassa Tapparan kokoonpanosta puuttuu Aapeli Räsänen, TPS saa Lars Bryggmanin takaisin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-26T10:39:50Z",
       "urls": [
         {
@@ -14923,6 +14876,55 @@
       "title": "Tunnettu arkkitehti ampui metsästysonnettomuudessa yritysjohtajan – tuomittiin sakkoihin",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T05:01:55Z",
+      "urls": [
+        {
+          "sign": "728aa257be4d6aaa425abcb1538aa61043b4243f6b40f0ca78cc3d80baa37737",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Toronto Maple Leafs erotti päävalmentaja Jim Hillerin",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T05:01:35Z",
+      "urls": [
+        {
+          "sign": "7e4d310978b56cec983fb54e38be02904889cca0cf54abc4e627694800a6090b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T05:05:12Z",
+      "urls": [
+        {
+          "sign": "bb81f85a74320be87c42f728f9568289b37bc41251f37d570f90a0dbd2690bd4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nuoret Leijonat voitti Saksan 5–2 – Lasse Boelius vertaa ykkösketjua PuLa-Ahoon",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
