@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T08:29:00+02:00",
+  "updated": "2026-12-28T08:37:00+02:00",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -1889,23 +1889,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-22T13:31:52Z",
-      "urls": [
-        {
-          "sign": "7bfeec545e2eb142e5136ea7a23e1216f18c21a1e89eca6e9f5bfd3d3e70ff17",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vakuutusoikeus hakee EU-tuomioistuimen kantaan kansaneläkkeiden ulkomaille maksamisesta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-22T13:49:49Z",
       "urls": [
         {
@@ -3348,23 +3331,6 @@
       "title": "Ilmavoimat ampui alas epäillyn droonin Pohjois-Pohjanmaalla – ex-komentaja Lindberg: hävittäjätorjunta on vaarallista ja kallista",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T17:02:00+02:00",
-      "urls": [
-        {
-          "sign": "e316dad984244de1139b21a98a21e871e3db7f0ae6a1b7b9a39c07ce379390da",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -8250,21 +8216,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T11:54:43Z",
-      "urls": [
-        {
-          "sign": "10a4f10fb86f3983be6071b741c242b58483511a8ffe172b38ceb12e46811f3d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "CIA:n johtaja John Ratcliffe tökki Bill Pultea ja uhkasi tämän tuhoavassa Mar-a-Lagossa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T17:13:00+02:00",
@@ -14936,6 +14887,51 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-28T06:32:18Z",
+      "urls": [
+        {
+          "sign": "fa0ac497b6441c54b7cc6fb06e69b3368591a40c0b29cc5a1a83f675492d0cfa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolan talouskasvu ja alhainen työttömyys kääntävät muuttoliikkeen Saksasta Puolaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-28T06:31:15Z",
+      "urls": [
+        {
+          "sign": "a6a7dc3382a811041fbb579df75da8a4649072cdf31a60bd42dadc2cafe92315",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kansanedustaja Ben Zyskowicz TV1:n haastattelussa: Isän holokaustikokemukset ja lapsuuden arvo",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T08:37:00+02:00",
+      "urls": [
+        {
+          "sign": "03c443d24b50e1cb3a1e1d2408239e49b102e7f8932dc074fd405b73f0e5c597",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi epäilee: Nuoret ampuivat naisen ja tämän pojan kuoliaaksi Tukholman omakotitalossa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
