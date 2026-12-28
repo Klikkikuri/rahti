@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T11:00:35Z",
+  "updated": "2026-12-28T13:15:00+02:00",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -3299,21 +3299,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T19:14:00+02:00",
-      "urls": [
-        {
-          "sign": "e582285ec3c1253cf237a3c0f35f4d70873db46d5f6c5a3bd37d52987bab47a7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SM-liigan mahdollinen hajottaminen hämmentää Tampereen kiekkofaneja",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-23T17:30:11Z",
       "urls": [
         {
@@ -3848,23 +3833,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-24T06:29:17Z",
-      "urls": [
-        {
-          "sign": "668fc076582f4102d6c9f631d6609b54877889e94dc990fa61a81d2880891986",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "CAS hylkäsi Venäjän ampumahiihtäjien valituksen – kilpailukielto jatkuu",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-24T08:59:00+02:00",
@@ -14963,6 +14931,40 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T13:15:00+02:00",
+      "urls": [
+        {
+          "sign": "7c9190f0aa32b07a8c91e8455ce0b0f8339130827a25dc2f127fe7cbdf22396f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Psykiatrinen sairaanhoitaja kritisoi Helsingin Sanomien artikkelia: Autismia ja psykopatiaa yhdistävä uutisointi vahvistaa ennakkoluuloja",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-28T11:08:14Z",
+      "urls": [
+        {
+          "sign": "0dea4f841f03212cfba836824ea9bc884c641785aa49144b2095827de5ca4e25",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Urheilujuristi Olli Rauste: SM-liigan neuvotteluissa kilpailulaki estää kausimuutokset, osakassopimuksen hylkääminen voi johtaa miljoonasakkoon",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
