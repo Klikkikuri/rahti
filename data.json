@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T19:14:54Z",
+  "updated": "2026-12-28T21:28:00+02:00",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -20,21 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-07T19:31:56Z",
-      "urls": [
-        {
-          "sign": "3ab8b36afd71e38a5d550a3cbc31ae3bf7b3c33260c81ae0ad5aa686a98608ef",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Äänekosken valtuusto hylkäsi Paula Maukosen esityksen enintään 20 oppilaan alkuopetusryhmistä äänin 23–11",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-08T04:00:58Z",
@@ -4020,23 +4005,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-25T06:02:00Z",
-      "urls": [
-        {
-          "sign": "8dc551127c5aa563d7c58a8336e480a195d89e985f00b76b1c5ba293054d0486",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Reijo Oras muistelee kuollutta tytärtään Olivia Orasta ja kertoo elämän raskaista menetyksistä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-25T06:05:00Z",
       "urls": [
         {
@@ -7998,21 +7966,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-27T08:27:04Z",
-      "urls": [
-        {
-          "sign": "c378fc2c1ada3834ee238446e8c0b9ef4b5b0555eedd524b4319dc7f6632414b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Stubb soitti Putinille Ukrainan rauhanprosessin käynnistämiseksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T08:31:30Z",
       "urls": [
         {
@@ -11544,7 +11497,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T15:37:00+02:00",
+      "updated": "2026-12-28T21:28:00+02:00",
       "urls": [
         {
           "sign": "03c443d24b50e1cb3a1e1d2408239e49b102e7f8932dc074fd405b73f0e5c597",
@@ -11553,7 +11506,7 @@
           ]
         }
       ],
-      "title": "Poliisi epäilee nuoria miehiä Tukholman kaksoismurhasta: poliisin siviilivirkailija ja hänen poikansa ammuttiin",
+      "title": "Poliisin siviilivirkailija ja hänen poikansa ammuttiin Tukholmassa – poliisi epäilee teosta teini-ikäisiä",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14931,6 +14884,55 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T19:18:40Z",
+      "urls": [
+        {
+          "sign": "c2be6d3d842fc6b9fd3510ac975fa37466f7e8f39412e759af78bdc7b1a02ea6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SaiPa voitti Pelicansin jatkoaikamaalilla 3–2 – Raimo Helminen kritisoi tuomarointia rajusti",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T19:17:55Z",
+      "urls": [
+        {
+          "sign": "9b15ace80777db132fb974638aa1163b9ec14fae5a472843cdbf1f2da943773b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin pyysi Stubbilta anteeksi Suomessa ammuttua ohjusta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T19:17:02Z",
+      "urls": [
+        {
+          "sign": "8bafd24d8705a7be9eb3cb94d248b4c28ff6d2f5d5cac6cf358e6cef752a7446",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Äänekosken Kipinä voitti Tampereen Pyrinnön 82–78 ja säilytti Korisliigan kärkipaikan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Äks"
     }
   ]
 }
