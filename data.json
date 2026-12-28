@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T20:56:15Z",
+  "updated": "2026-12-28T21:13:38Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -4086,23 +4086,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-25T08:27:55Z",
-      "urls": [
-        {
-          "sign": "3b491a8f0b03febfe82752093012758dc7ebd850ca909b8e8c5404c1977679a6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäjä avasi Kertshinsalmen sillan osittain autoliikenteelle marraskuun iskun jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-25T08:31:14Z",
@@ -14932,6 +14915,23 @@
       ],
       "title": "Pääministeri Orpo: Putinin anteeksipyyntö ei vaikuta Suomen ohjustutkintaan",
       "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T21:13:38Z",
+      "urls": [
+        {
+          "sign": "021ab9c770e4b5509309abd8a5366d3601eecfe5e54f19153bfcd5b286b084e7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV:n uutisankkuri Jesse Kamras kompastui sanaan Chihuahua Kymmenen uutisissa",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
