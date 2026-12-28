@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T00:48:42Z",
+  "updated": "2026-12-28T01:19:53Z",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -8022,21 +8022,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-26T07:23:45Z",
-      "urls": [
-        {
-          "sign": "f7b2b3679ffbdcbde024c4bd0146b241c96558b9daf2f1cf3103afd5ca20be6c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin Sanomat antaa uudelle Kyllä isä osaa Espanjassa -elokuvalle yhden tähden",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-26T07:26:24Z",
       "urls": [
         {
@@ -14924,6 +14909,24 @@
       "title": "Montreal Canadiensin Larkin ja Slafkovský sivussa 4–6 viikkoa loukkaantumisten vuoksi",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T01:19:53Z",
+      "urls": [
+        {
+          "sign": "b9ff2a5cab054f0d13bc5dd04c12ada34b8f785d558b64760199bca530f789bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
       "outlet": "Iltalehti"
     }
   ]
