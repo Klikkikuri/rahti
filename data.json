@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T06:00:09Z",
+  "updated": "2026-12-28T06:09:26Z",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -3398,23 +3398,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-23T17:00:00+02:00",
-      "urls": [
-        {
-          "sign": "6bdba6b9b8d2edacd7d5009e7b8a613a0c55fbe8558ea76b1d7b7b26fecfc195",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-23T15:38:40Z",
       "urls": [
         {
@@ -3883,21 +3866,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T20:08:09Z",
-      "urls": [
-        {
-          "sign": "b3805aae041dbb7382025cfbf2447b046f5075a2d13f0202dc0c759e27cd46d7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäjä ja Ukraina varoittavat vastaavansa toistensa aseleporikkomuksiin – aselepo alkaa tänään",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T20:26:48Z",
@@ -8248,23 +8216,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T11:42:16Z",
-      "urls": [
-        {
-          "sign": "812fe8b45c7e32408e2008e9df90b3a2127f43e6a445f8c26e40066c08944e2d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jukurit ilmoittaa: puolustaja Alex Lintuniemi väliaikaisesti sivussa henkilökohtaisten syiden vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T11:57:38Z",
@@ -14923,6 +14874,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T08:06:00+02:00",
+      "urls": [
+        {
+          "sign": "3f7015342df8e2fb4811b1ec3084d9630e07257c1445577e5df520b4adc68767",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä julisti Suomi–Venäjä-seuran ei-toivotuksi järjestöksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-28T06:09:26Z",
+      "urls": [
+        {
+          "sign": "fcd7960b472e922fb25b29f890510ed247ff066a236426d937c187551c840709",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lähitapiolan kysely: 65 prosenttia suomalaisista kannattaa ilotulitteiden kieltämistä yksityishenkilöiltä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T05:57:31Z",
+      "urls": [
+        {
+          "sign": "2eccfa01d13a112cc3ee955b53d6bbbdca30d23c73ea2bcfa395ff2c060b01aa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "New York Rangers voitti St. Louis Bluesin NHL-ottelussa 4–2 – Joonas Korpisalo torjui 27 laukausta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
