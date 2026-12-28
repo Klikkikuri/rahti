@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T10:28:53Z",
+  "updated": "2026-12-28T10:42:39Z",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -8315,21 +8315,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-26T17:08:22Z",
-      "urls": [
-        {
-          "sign": "b0286794e568b8406cc11884b97809fe5bf670f336a1012cf870351b0e84c24b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Anneli Saaristo tapasi toimittajan Tampereen Stockmannilla kaksi viikkoa ennen kuolemaansa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-26T17:21:12Z",
       "urls": [
         {
@@ -8345,23 +8330,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-26T17:10:48Z",
-      "urls": [
-        {
-          "sign": "7a17a16ca1b7b8e4afc69c27a95cea074cd2af4926648a90f0d59b1236e8bc46",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Nuorten Leijonien puolustaja Juho Piiparinen loukkaantui harjoitusottelussa ja jättää turnauksen väliin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T17:23:50Z",
@@ -14155,7 +14123,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T12:14:00+02:00",
+      "updated": "2026-12-28T12:35:00+02:00",
       "urls": [
         {
           "sign": "6550a9bb21e78a02d3f2feb6463c38b693077fccdece9e36f76c21c7bd33a43d",
@@ -14164,8 +14132,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat iski Havannan sotilastukikohtaan Trumpin mukaan – tutkija pitää uhkaväitettä tekosyynä",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Yhdysvallat iski Havannan sotilastukikohtaan – Trump väittää Kouban varoitettua, Kuuba ja Venäjä tuomitsevat iskun",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14961,6 +14929,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T10:34:08Z",
+      "urls": [
+        {
+          "sign": "033978ad6aa2c10b6a8057aa6494891e66b4e27fc1ab425201618a2736eafcd5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "KooKoo ja Kärpät kohtaavat Liigassa – otteluanalyysi ja vedonlyöntivihje",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T10:42:39Z",
+      "urls": [
+        {
+          "sign": "c08e504e5cee23bbd377b97295a2ce3ec44ff21e0e7055251e7f59b6e862a9ed",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Iltalehti"
     }
