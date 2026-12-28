@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T07:00:11Z",
+  "updated": "2026-12-28T07:11:02Z",
   "entries": [
     {
-      "updated": "2026-12-28T00:17:00Z",
+      "updated": "2026-12-28T07:11:02Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -3304,21 +3304,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-23T17:51:00+02:00",
-      "urls": [
-        {
-          "sign": "1bd5c20616b606c942ed5ee1a834ef0d6ac857b6d5eb47257b68e0799658a11a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui alas epäillyn droonin Pohjois-Pohjanmaalla – ex-komentaja Lindberg: hävittäjätorjunta on vaarallista ja kallista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-23T15:38:40Z",
       "urls": [
         {
@@ -3753,24 +3738,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T20:26:48Z",
-      "urls": [
-        {
-          "sign": "579a4d1030a21cefcca171226600e42305754084be70eda288750cced4261048",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T23:04:00+02:00",
@@ -8201,23 +8168,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-26T12:19:20Z",
-      "urls": [
-        {
-          "sign": "ce2ce51e90789e0f8a72f9e33de40934ad0a9d274071cb5d2e35842b95853c33",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lasse Boelius palaa Nuorten Leijonien puolustajaksi U20-kisoihin pitkän vammaputken jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T15:00:00+02:00",
@@ -14932,6 +14882,53 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-28T09:00:00+02:00",
+      "urls": [
+        {
+          "sign": "c4dbebec3cb9326e8b3f80f545d1aad8ab0198c5d9864cf0ae1b21907a34f234",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-28T07:08:14Z",
+      "urls": [
+        {
+          "sign": "bd6e2e87ebca75961a5edc63b33eeaea33a05ee53497c9f9ac41b8393f94b06a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "VAR hyväksyi Arsenalin maalin Valioliigassa, vaikka pallo osui Kai Havertzin käteen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T07:06:16Z",
+      "urls": [
+        {
+          "sign": "c65c0383c94ec48e46a08c33fa8e1cb45ed6ad1e3d490bb491adb68a984b9074",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehti hakee kesätoimittajia ja -kuvaajia kesäksi 2027 – hakuaika alkaa 7. tammikuuta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
