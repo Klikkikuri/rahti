@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T20:15:18Z",
+  "updated": "2026-12-28T20:25:19Z",
   "entries": [
     {
       "updated": "2026-12-28T07:11:02Z",
@@ -1867,21 +1867,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-23T05:19:37Z",
-      "urls": [
-        {
-          "sign": "b893712dbe7f172af81bbdbc6a07160e8084a45324da2dcb8267d44ea5ed04cd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Somalian lentoyhtiö Somali Airlines aloitti lennot 35 vuoden tauon jälkeen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-23T06:00:46Z",
@@ -8042,23 +8027,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-27T09:16:20Z",
-      "urls": [
-        {
-          "sign": "d78b3939c7564f48ea20d7b20cd01180dfa1c118a6a1cde9c92e60a587ad1fce",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Alpine F1-talli solmi Guccin kanssa yhteistyösopimuksen, muuttaa nimensä Gucci Racing Alpineksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T09:28:19Z",
       "urls": [
         {
@@ -8072,21 +8040,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-27T09:16:47Z",
-      "urls": [
-        {
-          "sign": "5c927f205a85fa49c41310e2a9d0d5b42fdb70c5fc3e7b1b9276d880bfe1cfe2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Itä-Suomen poliisi kehottaa kaupassa itsepalvelukassalla asioivia odottamaan kuitin ennen poistumista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T10:05:27Z",
@@ -14934,6 +14887,55 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T20:24:32Z",
+      "urls": [
+        {
+          "sign": "18a8804d579c705e257721d6798543ce31d2af5c7c1bd099652c68992d09137a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ulkopoliittisen instituutin asiantuntija: Putin ei pyytänyt anteeksi, vaan ilmaisi pahoittelunsa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T20:24:18Z",
+      "urls": [
+        {
+          "sign": "fa1291ea206d6d81e414b3a34009eed262b9e2ca3d1602a688908df8b5ba8c20",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ruotsin maajoukkueen entinen kiekkoilija tuomittu vuoden vankeuteen pahoinpitelystä ja huumausainerikoksesta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T20:25:19Z",
+      "urls": [
+        {
+          "sign": "213d6f105742e2a4340197bbe6e5e8e53eceec5f673a908ad89fa6fc4fa81517",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat iski Kuubaan – kongressi ja asiantuntijat kyseenalaistavat Trumpin strategian",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
