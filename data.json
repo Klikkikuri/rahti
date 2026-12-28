@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T03:12:56Z",
+  "updated": "2026-12-28T03:30:11Z",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -1889,21 +1889,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-22T12:07:31Z",
-      "urls": [
-        {
-          "sign": "cce1e6d0b7dbb5cfbc1c7c911f938a46cfcb04bb20e526c8ef3514f03240f1d7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Japani julisti kyberhätätilan tekoälyhyökkäysten vuoksi – asiantuntija: suomen kieli ei enää suojaa hyökkäyksiltä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-22T12:35:18Z",
@@ -8079,23 +8064,6 @@
       "title": "IIHF määräsi slovakialaisen Lukas Tomkan viiden ottelun pelikieltoon vaarallisesta taklauksesta",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-26T08:02:13Z",
-      "urls": [
-        {
-          "sign": "21a7ca4b1a7b88e3caba2227e50b678bf7770cb0f25295d6344cb3dab6525252",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14923,6 +14891,36 @@
         }
       ],
       "title": "Pate Mustajärven leski kertoo dokumentissa miehen sairauden ja peruuntuneen konsertin taustalla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T03:24:03Z",
+      "urls": [
+        {
+          "sign": "9db6b43f6a2bb7fb14c25b1cc5d8e6cc8b306e45687bc14391cf33ec05d554df",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen sää jatkuu vuoden viimeisenä viikkona pilvisenä ja lauhana",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-28T03:30:11Z",
+      "urls": [
+        {
+          "sign": "ae0683de3593381154790fffceb1c647ef844d6aeb94830a4a3b53896985f7b6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Korkea dieselin hinta kiihdyttää sähköpakettiautojen myyntiä Suomessa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
