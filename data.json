@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T20:25:19Z",
+  "updated": "2026-12-28T20:45:11Z",
   "entries": [
     {
-      "updated": "2026-12-28T07:11:02Z",
+      "updated": "2026-12-28T20:43:18Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -8010,23 +8010,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-27T09:38:59Z",
-      "urls": [
-        {
-          "sign": "91d2182cb20490868d65e2ee29721bf239b279b8c13617364987dc9b84807df6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain hallinto siirtää sotilaita Kuuban läheisyyteen – kongressissa vastustetaan toimia",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T09:28:19Z",
       "urls": [
         {
@@ -11541,7 +11524,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T21:58:00+02:00",
+      "updated": "2026-12-28T22:39:00+02:00",
       "urls": [
         {
           "sign": "6550a9bb21e78a02d3f2feb6463c38b693077fccdece9e36f76c21c7bd33a43d",
@@ -14936,6 +14919,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-28T20:45:11Z",
+      "urls": [
+        {
+          "sign": "85356089d912a206fedf37e5260dc8f23dac56bad4d18eb77b53326d532f5c9a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Slovenian yleisradioyhtiö jatkaa Euroviisujen boikotoimista taloudellisista syistä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
