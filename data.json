@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-28T05:41:39Z",
+  "updated": "2026-12-28T06:00:09Z",
   "entries": [
     {
       "updated": "2026-12-28T00:17:00Z",
@@ -3849,21 +3849,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-23T19:16:36Z",
-      "urls": [
-        {
-          "sign": "a99b4fec12d83d600a87ab45102123f683581a630a41f03c6f95be06085b2a10",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "UEFA:n puheenjohtaja Čeferin kritisoi EU:n päätöstä sulkea venäläiset urheilijat arvokisoista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-23T20:12:31Z",
@@ -8203,23 +8188,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-26T11:01:23Z",
-      "urls": [
-        {
-          "sign": "cc52cfef960624a10bc432a3391fb248bbfaebecf2dd6b647cda384e1ef21ff7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/processing-failure=headline-language"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-26T11:22:09Z",
       "urls": [
         {
@@ -8280,38 +8248,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T11:30:21Z",
-      "urls": [
-        {
-          "sign": "f1840b305aed1603c63abb8321ee8dcc5aadd24357de9092de23b90052f61bc4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jelena Välbe epäilee Norjan hiihtäjien käyttäneen kiellettyjä fluorivoiteita olympialaisissa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-26T11:29:36Z",
-      "urls": [
-        {
-          "sign": "2137aaa84975e64eb7a6de04e62a69c36253f34c74713250365eab217f5274ae",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Virolainen asiantuntija: Venäläisohjuksen harhautuminen Suomeen saattoi johtua navigointivirheestä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-26T11:42:16Z",
@@ -14921,6 +14857,70 @@
       ],
       "title": "Pate Mustajärven tytär Jenni julkaisi muistokuvan isänsä kuolemanvuosipäivänä",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T05:55:00Z",
+      "urls": [
+        {
+          "sign": "23d58a6f40c1ede7b408a89c480ed024e76fb5dfd385c0503d16c464de4f75b4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Gastroenterologian erikoislääkäri Samuli Nissinen muistuttaa: Kahvin juominen heti ruoan jälkeen voi heikentää raudan imeytymistä ruoasta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-28T06:00:09Z",
+      "urls": [
+        {
+          "sign": "123fafd50b59df8f7764c5a2969378f0c8de57f81fc46d7813ab3a8f7b2ff3aa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vantaan Flamingo kiristää spa-etikettiä ja valvontaa menneiden kohujen vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T05:58:51Z",
+      "urls": [
+        {
+          "sign": "9d53bbba5fa6a713c817347cb36196b7905f3d642c23ec8e1b5b108728c62c1b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Rakennusliike Mammutin toimitusjohtaja Ilpo Nylander kritisoi SM-liigan kapinaseurojen suunnitelmia",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-28T05:50:33Z",
+      "urls": [
+        {
+          "sign": "64236fb16bb5a18bd95606445380e529cd0a5ccfb5c03d420c93144b2ffe0492",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ylen MOT: Kotisynnytyksessä vauva kuoli, kun kätilö viivästyi ensihoidon hälyttämisessä ja jätti sydänäänten seurannan",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     }
