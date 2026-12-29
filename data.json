@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T11:42:47Z",
+  "updated": "2026-12-29T14:00:00+02:00",
   "entries": [
     {
       "updated": "2026-12-29T11:40:22Z",
@@ -20,40 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-08T11:56:35Z",
-      "urls": [
-        {
-          "sign": "f9fcf95bb07642dab8cfd77df68857a1b282af96e1caabc42303831aaa9ecd00",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Äänekosken kaupungin kaupunkirakennepalvelut ja ympäristötoimi muuttavat kaupungintalolta Teollisuuskadun väistötiloihin sisäilmahaasteiden vuoksi joulukuun 2026 lopulla",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-08T11:51:31Z",
-      "urls": [
-        {
-          "sign": "9728fd5e4bcf2e7defa551d8f5bb1df96877615606f73554ee7d3902c527ea07",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vapaaehtoiset siirsivät Äänekosken kauppalan pienoismallin ensi vuonna avautuvaan kaupunginmuseoon",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-09T03:00:40Z",
@@ -2312,21 +2278,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-24T19:00:00+02:00",
-      "urls": [
-        {
-          "sign": "562a6b73a6a397df7b58914b98d27044948bccb847ba750b160dabed36275b77",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Alas ammutun kohteen osia löydetty Pyhäjärvellä – Rajavartiolaitos tutkii tapausta, Kreml ei kommentoi",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-24T05:34:01Z",
@@ -14967,6 +14918,23 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T14:00:00+02:00",
+      "urls": [
+        {
+          "sign": "ed58cbec1cae38d8013d138267c16033e330f0263031c92a5cdbd0961c9199bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
