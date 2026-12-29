@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T18:26:00+02:00",
+  "updated": "2026-12-29T16:43:33Z",
   "entries": [
     {
       "updated": "2026-12-29T16:00:47Z",
@@ -1970,51 +1970,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-24T13:38:37Z",
-      "urls": [
-        {
-          "sign": "86d849835a979ed039fbb4d6b18483472cdc45e1f002a9a706114b8377c77d78",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "BBC listasi seitsemän tämän vuoden tieteellistä löytöä ja läpimurtoa: pienistä hiukkasista uusiin lajeihin",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-24T15:21:58Z",
-      "urls": [
-        {
-          "sign": "35d98d7a20ff77c6aaee6f7f5b483ef15567fb4929bf0a0d7d979b2828778cfc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Hurstin joulujuhlaan mahtui tänä vuonna 2 600 vieraata – Heikki Hursti arvosteli hallituksen leikkauksia ja kysyi, miksi Suomessa on niin paljon vähävaraisia",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-24T15:59:09Z",
-      "urls": [
-        {
-          "sign": "58fd8f5f90883d4bd7e1e7dd69d499ad1c1103fc58aa76e095bfc21dd58879ae",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui alas tunnistamattoman kohteen Pohjois-Pohjanmaalla – todennäköisesti drooni tai ohjus",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-24T16:00:49Z",
       "urls": [
         {
@@ -2182,21 +2137,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T08:23:00+02:00",
-      "urls": [
-        {
-          "sign": "763cf48d5502e4ff465177fdff93ea9afa30df94c8e24877bc72a474db79ff05",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomalaismies kuoli ampumavälikohtauksessa Pattayalla – poliisi pidätti epäillyn",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-25T09:00:00+02:00",
@@ -3365,23 +3305,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-26T11:05:00Z",
-      "urls": [
-        {
-          "sign": "caef768160c384adc04e33f39880f13eab071f71843efc504a865b0062fa1ce3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sasu Salin antoi valmentajalleen ampumaratakäynnin Secret Santa -lahjaksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-26T11:22:09Z",
@@ -7614,21 +7537,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-28T08:28:56Z",
-      "urls": [
-        {
-          "sign": "79713e0ea079e68efea29c3b33a5ff96ecd60ac961fdc5d8fc2bc2ef0462a29a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Uusi tv-lupamaksu alkaa 1.1.2026 – lähes 30 000 toimijaa tarvitsee luvan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T08:36:39Z",
@@ -14533,7 +14441,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-29T16:03:42Z",
+      "updated": "2026-12-29T16:43:33Z",
       "urls": [
         {
           "sign": "523f7fac508bbfab3899433b8ed65b31b413998bb4d689a736d5017a8c005962",
@@ -14542,10 +14450,11 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa SM-liigan tiistaista kierrosta kapinakohun keskellä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": null,
+      "clickbaitiness": null,
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
     },
@@ -14960,6 +14869,98 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T16:40:17Z",
+      "urls": [
+        {
+          "sign": "3782f5fa5055828091b480e5c836b2a5d47b02c64642deccb0254338e2696a08",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Australialainen mainosvalvonta kielsi Toyotan Hilux-mainoksen koirien kuljetusturvallisuuden vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T16:41:57Z",
+      "urls": [
+        {
+          "sign": "995546cffb74901048a6aff79cd06e6a9ba3c4e17864c833986b510635c63c57",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kirgisia aikoo kieltää sijaissynnytykset ulkomaalaisille skandaalin jälkeen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T16:30:22Z",
+      "urls": [
+        {
+          "sign": "6a697886e5af7f4df235f8ec8442c6d69e6882e8b1ce7e04b2fbc42487702d24",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Solar Foods odottaa EU:n lupaa soleiiniproteiinille, mikä mahdollistaa Lappeenrannan tehtaan rakentamisen syksyllä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T18:30:00+02:00",
+      "urls": [
+        {
+          "sign": "d41fd10b7807578c4a5bd91f99f7e53134b3c5d8f1645e8bce04f3dbeab3d3e8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Helsingin uudenvuodenjuhlat sateessa – Ilmatieteen laitos ennustaa kosteaa ja tuulista yötä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T16:39:46Z",
+      "urls": [
+        {
+          "sign": "7620bea54b738a6445e9286603fd9665495e0cbc113d1e852c4eb3c8b8ea23f1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ässät ja Jukurit tekivät kuusi maalia SM-liigan ensimmäisessä erässä – Määttä-isku hyväksyttiin videotarkistuksen jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T16:37:59Z",
+      "urls": [
+        {
+          "sign": "b695c470cf599c09fe8aa181dee7daf985243f073bf574e2505282690416c327",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Käräjäoikeus tuomitsi miehen lähes viiden vuoden vankeuteen 144 000 euron varkaudesta ja asunnon polttamisesta Seinäjoella",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
       "outlet": "Yle Uutiset"
     }
   ]
