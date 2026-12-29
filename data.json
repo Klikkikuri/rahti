@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T06:13:00Z",
+  "updated": "2026-12-29T06:28:04Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -7771,21 +7771,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T13:57:29Z",
-      "urls": [
-        {
-          "sign": "f13b3d284ef23ce4f8089e21a197a3b009fb1522d55680b997e18197dd6a6c20",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehden muotitoimitus valitsi kahdeksan asuideaalia joulun ja uudenvuoden juhliin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T13:51:16Z",
       "urls": [
         {
@@ -14451,7 +14436,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-29T04:01:48Z",
+      "updated": "2026-12-29T06:28:04Z",
       "urls": [
         {
           "sign": "78c6ef4db5f6545be19622a48c1c468a86f067727f33cc7ea1638de30ab25dc2",
@@ -14460,7 +14445,7 @@
           ]
         }
       ],
-      "title": "Podcast: Esko Eerikäisen havainto Kimmo Vehviläisestä johti keuhkosyöpädiagnoosiin",
+      "title": "Kimmo Vehviläinen podcastissa: Peppi-tytär sairastaa Hodgkinin lymfoomaa, isä leikattiin keuhkosyövästä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14943,6 +14928,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T06:19:21Z",
+      "urls": [
+        {
+          "sign": "f2bb42c0e16d58376057de4f8332d93ba51fba4c8b43b6d2dae3c72df5f1cce3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lentopallolegenda Normunds Veinbergs muutti Suomeen 1990-luvulla ja rakensi Rovaniemelle menestyvän matkailuyrityksen",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T06:19:32Z",
+      "urls": [
+        {
+          "sign": "dae2eef3d4b8861283274c7d53d2f2572130720715090dafb6dad945b54202bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Putin tells Stubb Russian missile entered Finland due to technical fault",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle news"
     }
   ]
 }
