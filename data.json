@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T08:14:24Z",
+  "updated": "2026-12-29T10:22:00+02:00",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -2820,23 +2820,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-24T16:00:00+02:00",
-      "urls": [
-        {
-          "sign": "3379b4766b00e7768348155fa3a3a7308bb48eef4fa14efdae83330023bebfd6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-24T16:06:00+02:00",
@@ -14108,7 +14091,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-29T06:41:00+02:00",
+      "updated": "2026-12-29T10:22:00+02:00",
       "urls": [
         {
           "sign": "e712ede017bcab60c18376c44633a74733d74bd67ae4f498d33a23c9395f01c1",
@@ -14117,8 +14100,8 @@
           ]
         }
       ],
-      "title": "Putin myönsi venäläisen ohjuksen päättyneen Suomeen – asiantuntijat: Venäjä testaa rajojaan välttääkseen eskalaation",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Putin myönsi ohjuksen päätymisen Suomeen ja pahoitteli sitä – asiantuntijat: Venäjä testaa rajojaan",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14951,6 +14934,21 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T10:15:00+02:00",
+      "urls": [
+        {
+          "sign": "56f2f2a41caed416637893b9a8366d57645667311d88f66d8bb1279183925dfa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mia Kavasto: Romaaneihin ei kuulu alaviitteitä, mutta tutkimukseen perustuviin teoksiin tulisi mainita lähteet",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
       "outlet": "Helsingin Sanomat"
     }
   ]
