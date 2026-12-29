@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T19:42:04Z",
+  "updated": "2026-12-29T19:57:29Z",
   "entries": [
     {
       "updated": "2026-12-29T16:00:47Z",
@@ -2255,23 +2255,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T17:00:00+02:00",
-      "urls": [
-        {
-          "sign": "ce988ea308e41b027ec3728927ba447912387baf3c513f2aaa89d08c699c28d1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-25T20:54:00+02:00",
@@ -7307,36 +7290,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-28T11:30:02Z",
-      "urls": [
-        {
-          "sign": "e32eb58c03a8fae16e02ef35326bc2e910329cd843d85cfcc7bb85593f8aa02e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin poliisi ottaa pääpoliisiasemalle pakolliset turvatarkastukset – asiakkaiden tulee saapua 10 minuuttia ennen varausta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-28T11:25:53Z",
-      "urls": [
-        {
-          "sign": "ec555415a370b888e2086de2f714a78f171311a125e2de0502acf587bed80bf1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Espanjalaisjuoksija Adrián Ben loukkaantui voimaharjoituksessa, kun 180 kilon painot putosivat hänen päälleen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T11:21:34Z",
       "urls": [
         {
@@ -7365,23 +7318,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T11:21:02Z",
-      "urls": [
-        {
-          "sign": "8fbb57b6f5247f29dcedfc0d5f7072e374693c21b35319d7dc10397b98d4b9d1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain iskut Kuubaan kiihdyttävät maailmanpolitiikkaa – tutkija varoittaa Kiinan ja Taiwanin tilanteen muutoksesta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T11:36:23Z",
@@ -14894,7 +14830,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-29T19:40:00Z",
+      "updated": "2026-12-29T19:56:14Z",
       "urls": [
         {
           "sign": "b5ff8605c7143ae2f0797b011fbe4ba331101499260cffc1ff9458342f8c2aaa",
@@ -14903,7 +14839,7 @@
           ]
         }
       ],
-      "title": "SM-liiga ja kuusi seuraa eivät päässeet sopuun sarjarakenteen uudistamisesta",
+      "title": "SM-liiga ja kuusi seuraa eivät sopineet sarjarakenteen uudistamisesta",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true",
@@ -14955,6 +14891,68 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T19:57:29Z",
+      "urls": [
+        {
+          "sign": "7aaee7452287349a3a83404a6938fead25f28d55bfd4c15f95302726f627bced",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehti seuraa Suomen U20-jääkiekkomaajoukkueen ottelua Yhdysvaltoja vastaan nuorten MM-kisoissa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T19:46:18Z",
+      "urls": [
+        {
+          "sign": "7b002201de191bc9d0380ebbe7d87eec3522c524da4d1c7dfb049210440b2602",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä väittää Puolan ja Romanian olevan ensimmäiset kohteet, jos Nato sijoittaa maihin tutkajärjestelmiä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T21:50:00+02:00",
+      "urls": [
+        {
+          "sign": "1c733840bf8e6482388f6233f0c13460dfae911699db9bf2bed273d61d2ad27d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vatikaani: Paavi Leo XIV:n talouteen saapunut chow chow -pentu ei ole paavin henkilökohtainen lemmikki",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T19:52:37Z",
+      "urls": [
+        {
+          "sign": "368a4e57ceef3256cf24d26ee7e1b8a543922bab53c70f8eab8bb6db945c83ca",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Anaheim Ducksin maalivahti Ville Husso sivussa 4–6 viikkoa alavartalovamman vuoksi",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
