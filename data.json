@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T10:14:16Z",
+  "updated": "2026-12-29T12:27:00+02:00",
   "entries": [
     {
       "updated": "2026-12-29T09:22:05Z",
@@ -2760,23 +2760,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-24T18:27:00+02:00",
-      "urls": [
-        {
-          "sign": "e4a85308a1693c35a0cc13365c67327908d2d0b9f72212554c74e4820d3c35f9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-24T19:00:00+02:00",
       "urls": [
         {
@@ -3704,23 +3687,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-25T16:45:00Z",
-      "urls": [
-        {
-          "sign": "575871a7c658fe111986b2b005480d8c9296712fc9dc94ab266faffd0e4dc434",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV Urheilun asiantuntija kehottaa Pittsburgh Penguinsia aloittamaan täyden uudelleenrakennuksen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-25T17:00:00Z",
@@ -7850,21 +7816,6 @@
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-27T18:46:17Z",
-      "urls": [
-        {
-          "sign": "a676123ed7e24b2993691a7e390564617a8bc276346541f906e6d4478a5a4fb9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sievin lasten suun terveys huolestuttavalla tasolla – hampaiden reikiintyminen yleisempää kuin keskimäärin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
       "outlet": "Iltalehti"
     },
     {
@@ -14974,6 +14925,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T12:27:00+02:00",
+      "urls": [
+        {
+          "sign": "8fa18054e652f936e7cf97658b680e33e25059aa9aa1f9130fc493280353a041",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kristillisdemokraattien eduskuntaryhmä valitsi Päivi Räsäsen puheenjohtajakseen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T10:24:05Z",
+      "urls": [
+        {
+          "sign": "cc55b5d6c0492e8adeeafef1c151a56f6f29daf8b1fea9702bed25193670e8a2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kysely: Lähes puolet suomalaisista haluaisi kieltää yksityishenkilöiden ilotulitteet",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T10:23:22Z",
+      "urls": [
+        {
+          "sign": "b1f236d35608c47d95e8a481b041343881543852cbda321b25102e14f2527270",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "EU:n määräys vaatii sähköautoilta akun kunnon näytön – vaikutuksia käytettyjen autojen kauppaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
