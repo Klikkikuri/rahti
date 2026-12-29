@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T22:12:48Z",
+  "updated": "2026-12-29T22:29:50Z",
   "entries": [
     {
       "updated": "2026-12-29T20:12:25Z",
@@ -1983,21 +1983,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-25T06:00:35Z",
-      "urls": [
-        {
-          "sign": "30f8fb902464f23b13bd0424004858f57830a5c24e7968f7d3db65b70a8b880c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Valaistusasiantuntijat: Kattolamppu ei riitä suomalaisiin koteihin, kerroksellinen valaistus parantaa hyvinvointia",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-25T07:10:06Z",
@@ -14617,7 +14602,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T22:05:20Z",
+      "updated": "2026-12-29T22:25:44Z",
       "urls": [
         {
           "sign": "7aaee7452287349a3a83404a6938fead25f28d55bfd4c15f95302726f627bced",
@@ -14626,11 +14611,10 @@
           ]
         }
       ],
-      "title": null,
-      "clickbaitiness": null,
+      "title": "Iltalehti seuraa Suomen ja Yhdysvaltojen jääkiekon U20-MM-ottelua – Suomen VHS-ketju kommentoi vertailuja PuLa-Aho-ketjuun",
+      "clickbaitiness": "Very Clickbaity",
       "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
+        "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
     },
@@ -14966,6 +14950,21 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T22:29:50Z",
+      "urls": [
+        {
+          "sign": "8fbb1c6079d38102327e32a0706b79dc976b5aee3ef5a3f8e3fcf9311b4dfbb3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Reuters: Israelin tiedustelu kertoi Yhdysvalloille Iranin droonitoimituksista Kuubaan",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
