@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T07:38:49Z",
+  "updated": "2026-12-29T08:00:04Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -2792,21 +2792,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-24T14:08:00+02:00",
-      "urls": [
-        {
-          "sign": "8a3f799dfe72a2725357f7c28467a4cde6e589ccf2e40b4948cf84f7ea903cfe",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tuntematon nainen hyökkäsi jauheella raskaana olevaa Netflix-tähteä vastaan New Yorkissa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-24T14:16:00+02:00",
@@ -7874,21 +7859,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-27T15:56:20Z",
-      "urls": [
-        {
-          "sign": "9b840e601533224850b1ed1bc42f3a97f8a5e562155ae333d42a1df11332dba7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pullonpalautuslahjoitukset ohjataan ilmoitetuille järjestöille, mutta hallinto- ja varainhankintakulut vaihtelevat",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T18:00:00+02:00",
       "urls": [
         {
@@ -7902,23 +7872,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-27T16:00:09Z",
-      "urls": [
-        {
-          "sign": "1cf0f38f0e2231b353bcf1461b76328920dd997c041eb30f57088f4f9d0e16da",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T16:05:07Z",
@@ -14949,6 +14902,55 @@
       "title": "Tänään TV1:llä: Peltsin toinen luonto -ohjelmassa Mikko Peltola ja Taneli Roininen pyöräilevät sähköpyörävaelluksella Lappiin",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T07:59:31Z",
+      "urls": [
+        {
+          "sign": "b2cb8e124704b9a8d97f6df561185348009845a8783855d59e3f7c527bfdf741",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Finnairin lento kääntyi takaisin Helsinkiin teknisen vian vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T10:00:00+02:00",
+      "urls": [
+        {
+          "sign": "3a87ffb117df0c0fb6189ed0c9a60c9816a453b2b93721c7faa5db37098814f5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T08:00:04Z",
+      "urls": [
+        {
+          "sign": "613d163f7d6cb8a224453cba1de476cd6efc2e6f9e017ce6ee30778dba611a70",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Google poistaa tammikuussa Gmailin kolmannen osapuolen sähköpostitilien tuen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
