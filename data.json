@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T18:25:30Z",
+  "updated": "2026-12-29T18:40:32Z",
   "entries": [
     {
       "updated": "2026-12-29T16:00:47Z",
@@ -1968,23 +1968,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-24T20:49:08Z",
-      "urls": [
-        {
-          "sign": "3b30bb172fa63e9814cbdce3657c99ad4e5149841d5551d94207549bad22bc23",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tulvat Kongon demokraattisessa tasavallassa vaativat yli sadan hengen hengen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-24T22:55:02Z",
@@ -6621,21 +6604,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-28T10:20:02Z",
-      "urls": [
-        {
-          "sign": "558e4bcedb5c618f70c0a0aec7a178e20fbc1798ef9566f04ede2764f6392fcd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tunnettu arkkitehti tuomittiin sakkoihin metsästysonnettomuudesta Lapissa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T12:22:00+02:00",
       "urls": [
         {
@@ -7456,23 +7424,6 @@
       "title": "Yhdysvallat iski sotilaallisesti Kuubaan – Trump ilmoitti Havannan sotilastukikohdan tuhoutuneen",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-28T10:23:28Z",
-      "urls": [
-        {
-          "sign": "4f9ffcd3d75507e312778e1df8e630e2329e800a742e8cd63a8bb99e38a184da",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Peter Östman eroaa Kristillisdemokraattien eduskuntaryhmän puheenjohtajan tehtävästä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14948,6 +14899,56 @@
       "clickbaitiness": null,
       "labels": [
         "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T18:33:06Z",
+      "urls": [
+        {
+          "sign": "a1827c5d4436c687bcd749f4edd74c188bc75c505fe6500a2938c9b2aad86917",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T18:36:57Z",
+      "urls": [
+        {
+          "sign": "80f5b6c4ae373fcc05bea66c80f48ba6d8a8c6f4f6e7039cfe309594cabcd2fc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Presidentti Stubb myöntää, ettei liittolaisia informoitu etukäteen hänen ensimmäisestä puhelustaan Putinin kanssa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T18:40:32Z",
+      "urls": [
+        {
+          "sign": "2c32bb1edef8b3f08c56981131893145114a38eaf13e26e22f37033be54a72d7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Valtioneuvosto perustaa uuden ministerivaliokunnan kokonaisturvallisuudelle ja varautumiselle",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
