@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T04:04:27Z",
+  "updated": "2026-12-29T04:30:28Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -3885,23 +3885,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-25T10:42:02Z",
-      "urls": [
-        {
-          "sign": "6e258172b951e67c0868e68b539b84996b6405c90cb3cc868eaaf7deec77e397",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Stubb: Pyhäjärvellä alas ammuttu kohde on todennäköisesti venäläinen risteilyohjus",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-25T18:32:00+02:00",
       "urls": [
         {
@@ -7712,24 +7695,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T11:42:02Z",
-      "urls": [
-        {
-          "sign": "53929529d1304d7b314f22ba94b944142420274c148ac50ecaca63eb28f088c4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi purki eristyksen Pyhäjärven Havukkamäen alueelta – Keskusrikospoliisi tutkii seuraavaksi hylyn elektroniikkaa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T10:17:04Z",
       "urls": [
         {
@@ -7869,21 +7834,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-27T11:36:46Z",
-      "urls": [
-        {
-          "sign": "13a146ec54e6fe2d475395380cfa665bb33dace033fa8fec7e653d4428522fe2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Sharks ja Canadiens muistivat Antti Niemeä hiljaisella hetkellä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T11:37:23Z",
@@ -14940,6 +14890,53 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T04:16:37Z",
+      "urls": [
+        {
+          "sign": "0f4c96d713fa817e047c21564ce8fddab19b1462cc708e73026e941534e79477",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Gazan terveysministeriön mukaan Israelin iskut vaatineet yli 75 000 hengen",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T04:16:09Z",
+      "urls": [
+        {
+          "sign": "6a23d2ca7301f0ae53ab5ce74f0aeb8aadd3c0e6636a57991acb414dcae29453",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kata liittyi Bachelor Suomi -ohjelmaan Artun avustajaksi – kilpailijat tuntevat hänet Instagramista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T04:30:28Z",
+      "urls": [
+        {
+          "sign": "cb3c876db34d5d5b908413e4e90ac7af289de40535c8d47d680bfa8f8f91ee0e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "ADHD-yhteyttä havaittu kognitiivisten toimintojen heikkenemiseen – tutkimus 187 000 yhdysvaltalaisesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
