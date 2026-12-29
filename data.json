@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T06:00:19Z",
+  "updated": "2026-12-29T06:13:00Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -1929,21 +1929,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-23T09:00:50Z",
-      "urls": [
-        {
-          "sign": "5e5c4d92ea8a0d21f2e330b7ec8a1400da957d5cdfc8eb4d227f9753b3d15cc6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Liigan 11 seuraa torjuu irtioton tehneiden omistajien uuden sarjan",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-23T09:06:42Z",
@@ -3942,23 +3927,6 @@
         }
       ],
       "title": "Suomen viranomaiset ampuivat alas venäläisen ohjuksen – Pietarin lennonjohto varoitti Suomea",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-25T13:03:00Z",
-      "urls": [
-        {
-          "sign": "a670b60538fce7d54cf15317383c658714777591ddb224e79e6a30931a1635de",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Joululahjapettymykset: Psykologi neuvoo vanhempien puhuvan rehellisesti budjetista ja välttämään lisäostoksia",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14943,6 +14911,38 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T06:13:00Z",
+      "urls": [
+        {
+          "sign": "c382f59dab23d48b45e9fb781e286f2655ce54d69a66c139ee81edc14c24f8dc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jääkaapissa olevasta riisipuurosta voi paistaa rapeita vohveleita",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T06:00:39Z",
+      "urls": [
+        {
+          "sign": "5eb9a9132d79d28e3d0cf5384012863a3b2de404a5d09ed721ed1c5ef5e2fc50",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Liikenneturvan mukaan Lapin liikenneturvallisuus heikkeni selvästi, ja vuokra-autoilla liikkuvat matkailijat ovat osallisina useissa onnettomuuksissa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
