@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T06:45:04Z",
+  "updated": "2026-12-29T06:58:01Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -3911,23 +3911,6 @@
       ],
       "title": "Suomen viranomaiset ampuivat alas venäläisen ohjuksen – Pietarin lennonjohto varoitti Suomea",
       "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-25T13:20:26Z",
-      "urls": [
-        {
-          "sign": "7b51890c4889488af78a73f024682741ec869bcb540c6ebe1ce386797b2d846b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläinen risteilyohjus tunkeutui Suomen ilmatilaan ja ammuttiin alas",
-      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -7895,21 +7878,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-27T15:03:51Z",
-      "urls": [
-        {
-          "sign": "294d1dabd6ad7424ddcc03620c939b65b2d8d8d0e87e0221f2ff88ec5737596f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Inarin Yrityksestä erkanee jäseniä, jotka perustavat oman hiihtoseuran Saariselän Loimun",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T15:03:37Z",
       "urls": [
         {
@@ -7925,23 +7893,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-27T15:01:11Z",
-      "urls": [
-        {
-          "sign": "88cad6f3ef276a641ce621d55ab2e00b76240fc27c284cba67c2bd308e15771a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T16:45:00+02:00",
@@ -14957,6 +14908,53 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T06:55:52Z",
+      "urls": [
+        {
+          "sign": "44477213024a277b64c8c80fd5b1ed78363aada2911b31ec1bf362cec14990ff",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sebastian Aho tasoitti Teemu Selänteen ennätyksen perättäisistä 20 maalin NHL-kausista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T06:56:28Z",
+      "urls": [
+        {
+          "sign": "eacbf10a993d720fef44b21bb2dd546e9bda67f9c46c49bac0bf7415feffd8ff",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Saksalaisjuoksija Alica Schmidt vahvistaa Instagramissa eronsa valokuvaaja Fredi Richterin kanssa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T06:58:01Z",
+      "urls": [
+        {
+          "sign": "6d7c913a005cd3ff27021bf915e8aed63306344e734b7cf8c2aa385167fdd752",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Käärijä ja Joost Klein julkaisivat Thaimaan-lomakuvia Instagramissa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
