@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T22:26:00+02:00",
+  "updated": "2026-12-29T20:44:35Z",
   "entries": [
     {
       "updated": "2026-12-29T20:12:25Z",
@@ -14816,7 +14816,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T19:57:29Z",
+      "updated": "2026-12-29T20:44:35Z",
       "urls": [
         {
           "sign": "7aaee7452287349a3a83404a6938fead25f28d55bfd4c15f95302726f627bced",
@@ -14825,10 +14825,11 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa Suomen U20-jääkiekkomaajoukkueen ottelua Yhdysvaltoja vastaan nuorten MM-kisoissa",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": null,
+      "clickbaitiness": null,
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
     },
