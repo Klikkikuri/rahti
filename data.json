@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T13:27:21Z",
+  "updated": "2026-12-29T13:43:26Z",
   "entries": [
     {
       "updated": "2026-12-29T12:51:02Z",
@@ -1895,21 +1895,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-23T16:52:58Z",
-      "urls": [
-        {
-          "sign": "e235296399804368bf626b36da7af5ac59299393296d7459b4c026e2e915848b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Bangladeshin entinen pääministeri Sheikh Hasina palaa maanpaosta kotimaahansa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-23T17:04:37Z",
       "urls": [
         {
@@ -2398,23 +2383,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-24T21:00:00+02:00",
-      "urls": [
-        {
-          "sign": "78a08b6c67b7c720a76e5b9ea3e4c524def94e8844c38d69686b71610a5f3852",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-24T20:49:08Z",
@@ -7521,24 +7489,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-28T04:17:16Z",
-      "urls": [
-        {
-          "sign": "b9ff2a5cab054f0d13bc5dd04c12ada34b8f785d558b64760199bca530f789bf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T08:45:07Z",
       "urls": [
         {
@@ -7661,21 +7611,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-28T04:01:00Z",
-      "urls": [
-        {
-          "sign": "2b9f4854150364fc68968d6d6dad34dc9b13f47c08d4a6787ca24d3877607f84",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mies pyysi Turkin klinikalta miesten implantteja – sai naisten rintaimplantit",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T04:30:12Z",
@@ -14952,6 +14887,70 @@
       "title": "Ilmatieteen laitos ja Foreca ennustavat uudenvuodenaattona sateista ja tuulista säätä",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T15:30:00+02:00",
+      "urls": [
+        {
+          "sign": "407ba2c4434c9b2aa58a8cf25c7cc9f8c9573668d89df6e99bee9a439a61c065",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Valtioneuvosto perustaa uuden ministerivaliokunnan kokonaisturvallisuuteen ja varautumiseen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T13:43:26Z",
+      "urls": [
+        {
+          "sign": "17648a67c237e8f9847b095da4be032bba760ab44a4af5be4e3f7ef6042a0afe",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kaksi kuljettajaa loukkaantui Nokkakolarissa Saariselällä – Nelostie yhä poikki",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T13:42:20Z",
+      "urls": [
+        {
+          "sign": "953e4d7e77f777c0501204ab34c4823745b7db6bbedd20d3c65e47e04a59d796",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sisäministeriön virkamies vertasi kokoomusta ja perussuomalaisia laitaoikeistoon – ylijohtaja: asiaa selvitetään, Mankkinen poisti viestinsä",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T13:34:12Z",
+      "urls": [
+        {
+          "sign": "4d89469464f26951174760ab141b908fa4ad8c9808c86ff11573a05527017339",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Etelä-Savon käräjäoikeus tuomitsi 55-vuotiaan miehen yhdeksäksi vuodeksi vankeuteen taposta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
