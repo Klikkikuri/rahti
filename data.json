@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T20:59:19Z",
+  "updated": "2026-12-29T21:12:45Z",
   "entries": [
     {
       "updated": "2026-12-29T20:12:25Z",
@@ -2332,23 +2332,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T18:00:00+02:00",
-      "urls": [
-        {
-          "sign": "e290f67b97edeaa488b19265e10823e05a2f4560e174cd2cf68a208f32625f43",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-25T18:46:00+02:00",
@@ -14741,7 +14724,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T20:44:35Z",
+      "updated": "2026-12-29T21:12:45Z",
       "urls": [
         {
           "sign": "7aaee7452287349a3a83404a6938fead25f28d55bfd4c15f95302726f627bced",
@@ -14962,6 +14945,23 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T23:05:00+02:00",
+      "urls": [
+        {
+          "sign": "874356b3f2e8232552366d6f9df1dc814ab08d5864bb6e69ca0af8d479c3c245",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Hakkeri varasti Googlelta Gemini-tekoälymallien koodia, FBI tutkii",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
