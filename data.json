@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T19:23:16Z",
+  "updated": "2026-12-29T19:42:04Z",
   "entries": [
     {
       "updated": "2026-12-29T16:00:47Z",
@@ -1970,23 +1970,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-24T23:56:05Z",
-      "urls": [
-        {
-          "sign": "405c2ceba7ba3a7b082c519c6e5bbe17cd103bcaad9ad1e9570bb2cbad41fcdb",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Talvimyrsky keskeyttää joulumatkustusta ja aiheuttaa sähkökatkoja Yhdysvalloissa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-25T01:00:09Z",
       "urls": [
         {
@@ -3316,21 +3299,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T14:30:04Z",
-      "urls": [
-        {
-          "sign": "558470750a65931ccf62da611056205e5a9af64bc20f429981eb9c157a7dbbe2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Katsojat äänestävät Big Brother Suomi -kauden viimeisen asukkaan – äänestys päättyy sunnuntaina",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-26T16:45:00+02:00",
@@ -7305,38 +7273,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-28T11:00:35Z",
-      "urls": [
-        {
-          "sign": "a891e1c0ae6614ccac9d33263f1695bb88870c38e41609b21808f171363167a4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-28T10:51:58Z",
-      "urls": [
-        {
-          "sign": "67a234facc40c867980b907a693b8e7ceec30fd70dad7f7822f372ee89d10dd6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuluttajariitalautakunta muutti tulkintaa: käytettyjen autojen korjauskulut jäävät myyjälle – asiantuntijat arvioivat markkinavaikutuksia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T13:15:00+02:00",
       "urls": [
         {
@@ -7429,23 +7365,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T11:08:54Z",
-      "urls": [
-        {
-          "sign": "751468812deea1bdcd854e0d7a010fcd4bce1f314a5e5e2c150d385032162523",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Clint Eastwoodin tytär jakaa muistokirjoituksen isänsä kuoleman johdosta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T11:21:02Z",
@@ -14956,6 +14875,86 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T19:37:55Z",
+      "urls": [
+        {
+          "sign": "bb9149f3b1a0de6a7fec8cac5d193e1ce11dea4947ee9965ee02bd7f0a801a6e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kuusi SM-liiga-seuraa ja Liiga neuvottelivat sarjauudistuksesta – seurat: mitään ei ole vielä sovittu",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T19:40:00Z",
+      "urls": [
+        {
+          "sign": "b5ff8605c7143ae2f0797b011fbe4ba331101499260cffc1ff9458342f8c2aaa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "SM-liiga ja kuusi seuraa eivät päässeet sopuun sarjarakenteen uudistamisesta",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T19:30:44Z",
+      "urls": [
+        {
+          "sign": "e38a888016b057e305965800bb924b5c7caee3d31dfcbb2af9ca118aeeaaf567",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Käräjäoikeus tuomitsi vaasalaismiehen murhan yrityksestä poliisia vastaan – määräsi viiden ja puolen vuoden vankeuden",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T19:34:10Z",
+      "urls": [
+        {
+          "sign": "51cfed3ce923fbc9b8a653b9f99c673179cd8df95c7aebe8eec824f405139f73",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Timo Kahilainen kannattaa Kummelin Panomies-sketsin aikuisviihdeparodiaa: ”Suomi on vapaa maa”",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T19:42:04Z",
+      "urls": [
+        {
+          "sign": "bd15178e38e57579698f3a328fb1b862ea01526312dae4e0d08b6ade4057f1ed",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tanskan kansallismuseo palkkasi parantajan kummitusepäilyjen vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
