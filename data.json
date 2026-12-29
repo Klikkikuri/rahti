@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T20:14:22Z",
+  "updated": "2026-12-29T22:26:00+02:00",
   "entries": [
     {
       "updated": "2026-12-29T20:12:25Z",
@@ -2208,21 +2208,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T17:24:00+02:00",
-      "urls": [
-        {
-          "sign": "ba80ad97f173c3da747595ff9f77ed405ae2296b784b6c40ab87d2ca61e16284",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat pudotti venäläisen H-101-risteilyohjuksen Pyhäjärvelle",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-25T14:06:14Z",
@@ -6854,21 +6839,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-28T11:58:54Z",
-      "urls": [
-        {
-          "sign": "fa0ceadb472ae41feb3dc4b24c8a2aa309b5b88251e4adc56a2566acdae3cb3d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Useat kansanedustajat tuomitsevat Yhdysvaltojen iskun Kuubaan; Limnell varoittaa turvallisuuspoliittisista seurauksista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T10:00:00+02:00",
       "urls": [
         {
@@ -7348,21 +7318,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T12:09:25Z",
-      "urls": [
-        {
-          "sign": "9c8b06194cdfecc3aa57989c0f995e543a2c2182e6587cb682e70aba5c8455f3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Myrkytystietokeskus varoittaa joulun myrkytysriskeistä: Lääkkeet ja nappiparistot vaarallisia lapsille",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-29T09:00:00+02:00",
@@ -14953,6 +14908,53 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T22:26:00+02:00",
+      "urls": [
+        {
+          "sign": "c6b8fc9b617ebf18dd9bcd4af2b45915e74c7d9c7a1fa1085ddc9fcc1905ba5d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Riian apulaispormestari varoittaa: Moskovan aikaan ilotulittaville tulee sakot",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T20:19:37Z",
+      "urls": [
+        {
+          "sign": "6eca9edd7dd66b858f2c778207eeaaa4288d39240fd20cca251416c2f114a89a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Maria Hoikkalasta Lounais-Suomen poliisilaitoksen ensimmäinen naisjohtaja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T20:24:45Z",
+      "urls": [
+        {
+          "sign": "423f42e84d482ceb6bd8fbd6099cbea08f6dfd2f2926ee9610675e8e023f0825",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vasaloppet parantaa lähtöä, latuja ja väliaikoja maaliskuun 2027 kilpailussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     }
