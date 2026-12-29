@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T05:38:58Z",
+  "updated": "2026-12-29T06:00:19Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -1929,21 +1929,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-23T08:43:39Z",
-      "urls": [
-        {
-          "sign": "a76f90a326e984fe8ea13739f52d1ea8350c48a9027fb9fdfe1bd32e09324181",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Itä-Uudenmaan käräjäoikeus tuomitsi Vantaan vankilan apulaisjohtajan, kolme vartijaa sakkoihin sellimurhatapauksessa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-23T09:00:50Z",
@@ -3930,24 +3915,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-25T12:55:31Z",
-      "urls": [
-        {
-          "sign": "d149a080dc7aa239b81530f7a3359ebab6d8f2fbdb71c24e5bc728ff98424d93",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-25T17:24:00+02:00",
@@ -7846,36 +7813,6 @@
         }
       ],
       "title": "Iltalehden muotitoimitus valitsi kahdeksan asuideaalia joulun ja uudenvuoden juhliin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-27T13:38:31Z",
-      "urls": [
-        {
-          "sign": "c65d05a633d629288cea89879412c3670a049d05bb51e749fbe3c4228af1fb2d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Forecan meteorologi ennustaa lauhkeaa ja sateista säätä uudenvuoteen asti – tulvariski länsi-Suomessa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-27T13:47:52Z",
-      "urls": [
-        {
-          "sign": "3118661dbed5fe9ac663a53b20544cddbde119269d579b0cd96ce738af739061",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Legendaarinen taitoluisteluvalmentaja Tatjana Tarasova on kuollut 79-vuotiaana",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14940,6 +14877,72 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T05:51:13Z",
+      "urls": [
+        {
+          "sign": "696de02d2959bfb3c3e81c9567cf5a636e3beebe1c8e69c5c4e5e96429dc5fe4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Keskuskauppakamari: Naisten osuus Suomen pörssiyhtiöiden johtoryhmissä nousi ennätykseen",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T06:00:19Z",
+      "urls": [
+        {
+          "sign": "7856460546eeff23dd11e9125f5f03563c567dfcfd8d1b42ca4bccdd57b9bdc5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen ohjus, lentokone loukkasivat Suomen ilmatilaa jouluna – kenraali Lindberg: valmiuden on oltava 24/7",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T05:55:00Z",
+      "urls": [
+        {
+          "sign": "29a01508d5d6350cc4e4ceb4d7e94766b1456ac6ed5f9f51829af04bc0f53859",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "MTV:n kysely: SDP:n piiripäättäjien arviot Nasima Razmyarista jakautuivat – tyytymättömien osuus nousi selvästi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T05:48:00Z",
+      "urls": [
+        {
+          "sign": "726af04c660ae5803337345bfccd7655434f202c623039f7a26286904bd1c200",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen olympiavoittaja Oksana Grishuk avautuu kuolleen valmentajansa Tatjana Tarasovan muistosta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
