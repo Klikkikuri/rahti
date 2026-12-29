@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T17:44:35Z",
+  "updated": "2026-12-29T17:58:19Z",
   "entries": [
     {
       "updated": "2026-12-29T16:00:47Z",
@@ -3254,23 +3254,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-26T12:17:12Z",
-      "urls": [
-        {
-          "sign": "b09d08cb79a045278a2b9ad94cc71bcdef934b7fe2432069690471c63d9fa984",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jukurien tähtipuolustaja Alex Lintuniemi sivussa henkilökohtaisten syiden vuoksi",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-26T15:00:00+02:00",
@@ -7473,23 +7456,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T09:20:44Z",
-      "urls": [
-        {
-          "sign": "adb99b7f7f88ff69d4218437aebcb7b3e6ac7b28cc7b10e4d771822590967d8a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tapparan omistaja Ville Kopra avautuu SM-liigan jakautumisesta: nykytilanne on kestämätön",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T09:41:53Z",
@@ -14134,7 +14100,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-29T17:37:59Z",
+      "updated": "2026-12-29T17:53:05Z",
       "urls": [
         {
           "sign": "523f7fac508bbfab3899433b8ed65b31b413998bb4d689a736d5017a8c005962",
@@ -14143,8 +14109,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa SM-liigan kierrosta, kapinakohun tilannetta",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Iltalehti seuraa SM-liigan tiistaista kierrosta ja kapinakohun tilannetta",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14927,7 +14893,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-29T17:35:16Z",
+      "updated": "2026-12-29T17:54:07Z",
       "urls": [
         {
           "sign": "56ee364769313a0f77aa15aedbfffe733c9381544626cb3c3f629e875e5d6c7f",
@@ -14936,7 +14902,7 @@
           ]
         }
       ],
-      "title": "Norjalaishyppääjä Isak Langmo putosi Mäkiviikon avauksessa ja joutui sairaalaan",
+      "title": "Norjalainen mäkihyppääjä Isak Langmo kaatui Mäkiviikon avauskilpailussa ja vietiin sairaalaan",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14955,6 +14921,38 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T17:47:48Z",
+      "urls": [
+        {
+          "sign": "7488d1615e1d7f1a0c6ef7859ce5aa8b3453c1a8e0f4663a242e7ac193afe574",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Näyttelijä Pyry Kähkönen äänestää Big Brother Suomi -kauden ohjeet",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T17:58:19Z",
+      "urls": [
+        {
+          "sign": "68beae1badef00600bdbf9b4ccc691cb455da2d4f385e1882a069f4fd432e2a3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilmasotaopin pääopettaja: Venäjän ohjuksen tekninen vika uskottava selitys",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
