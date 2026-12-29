@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T01:40:29Z",
+  "updated": "2026-12-29T03:00:01Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -7937,21 +7937,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-27T10:48:08Z",
-      "urls": [
-        {
-          "sign": "07e07760a485090d8fe41fbee5cbd6d0c4304cfa572eea96f260c64910ef31c0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Toimittaja Maria Veitola julkaisi videon kissastaan, joka leikkii hieromasauvalla",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T10:58:09Z",
       "urls": [
         {
@@ -14936,6 +14921,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T03:00:01Z",
+      "urls": [
+        {
+          "sign": "1c667508a3a43c5fe6fe814be9be8c0b02b7d668c76f9786cb3b65792d951206",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Uutissuomalaisen joulukuun gallup: SDP:n haluaisi hallitukseen 48 prosenttia suomalaisista",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
