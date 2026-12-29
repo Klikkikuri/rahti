@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T15:35:29Z",
+  "updated": "2026-12-29T15:58:19Z",
   "entries": [
     {
       "updated": "2026-12-29T12:51:02Z",
@@ -2137,21 +2137,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T05:41:00+02:00",
-      "urls": [
-        {
-          "sign": "dc160fc3de8af2e437b71a6a22acd9c3d1b50681c24d0269488cc95688ea47e0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suursuon sairaalassa paloi jouluaattona, 16 henkilöä evakuoitiin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-24T22:55:02Z",
@@ -7524,36 +7509,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-28T07:33:52Z",
-      "urls": [
-        {
-          "sign": "3d40f6583eed9550700308088f8cb9d1f001ac9d782b6c64f8029a97820f6488",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Konkurssimäärä kasvoi vuonna 2026 voimakkaasti: ravintolat, leipomot ja perheyritykset ajautuivat konkurssiin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-28T07:35:56Z",
-      "urls": [
-        {
-          "sign": "3ca35770168dd6387bf8b3a1c15425d822c1ce2b7e215fff30b3194b37156031",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Prinssi Louis teki hassuja ilmeitä kameralle joulupäivän jumalanpalveluksen jälkeen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T09:29:00+02:00",
@@ -14787,7 +14742,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-29T15:16:19Z",
+      "updated": "2026-12-29T15:58:19Z",
       "urls": [
         {
           "sign": "523f7fac508bbfab3899433b8ed65b31b413998bb4d689a736d5017a8c005962",
@@ -14796,10 +14751,11 @@
           ]
         }
       ],
-      "title": "Iltalehden livepäivitys: SM-liigan tiistain kierros etenee kapinakohun keskellä",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": null,
+      "clickbaitiness": null,
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
     },
@@ -14962,6 +14918,53 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T17:48:00+02:00",
+      "urls": [
+        {
+          "sign": "5aa09a8c799ca913e6029c68012dfea7242104c891baf4281ee4020cc29d5656",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T15:51:13Z",
+      "urls": [
+        {
+          "sign": "25227000f6a01d209862d9c5324d42b2811f609705df156731fde63cb2ebde30",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltalaisen Mazzy Star -yhtyeen perustajajäsen Suki Ewers on kuollut 66-vuotiaana",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T15:47:35Z",
+      "urls": [
+        {
+          "sign": "7e2a54992e3bd895405eb1e2c0b00b1180367e6ce0e77a6ebeb706ef7ba5d17c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Prisma Mylly myy joulun jäljelle jäänyttä lanttusosetta 97 prosentin alennuksella hyväntekeväisyyteen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
