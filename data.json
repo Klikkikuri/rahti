@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T16:11:48Z",
+  "updated": "2026-12-29T18:26:00+02:00",
   "entries": [
     {
       "updated": "2026-12-29T16:00:47Z",
@@ -1970,21 +1970,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-24T12:04:32Z",
-      "urls": [
-        {
-          "sign": "da3e3eb69bbad219c4491aab294003ee32da2ba4b3a92f4087385e3fd3d1a11e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui alas kohteen Pyhäjärvellä – sotilasanalyytikko kaipaa lisätietoja arviointiin",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-24T13:38:37Z",
       "urls": [
         {
@@ -3392,23 +3377,6 @@
         }
       ],
       "title": "Sasu Salin antoi valmentajalleen ampumaratakäynnin Secret Santa -lahjaksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-26T10:59:00Z",
-      "urls": [
-        {
-          "sign": "7017949e959c5cd2762cd9314cd035bd26492e3f8aa34ae4a1ef061eb0bcaaf5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kukkakauppias Tomi Simolin: Ruukkukasveja kannattaa kastella talvella 10–20 prosentin säännöllä",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -7507,23 +7475,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T08:00:38Z",
-      "urls": [
-        {
-          "sign": "ed0d347e91400f4e1cacfcaa23b259228a0ede21e8c24106dad5b16b8fba60ef",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T11:58:54Z",
       "urls": [
         {
@@ -7584,21 +7535,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T08:09:27Z",
-      "urls": [
-        {
-          "sign": "ff90b0ed72904e42094d565047bc611ec453e00941574e0bbd3e659dfb3bed06",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvallat iski Kuubaan: Havannassa räjähdyksiä, Trumpin mukaan tavoitteena lamauttaa ohjus- ja drooliohjelma",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T08:07:29Z",
@@ -14759,7 +14695,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-29T17:30:00+02:00",
+      "updated": "2026-12-29T18:26:00+02:00",
       "urls": [
         {
           "sign": "2d4638f6209ff802b9417380e32969255e54c90fc529e90acce5c050975eecd7",
@@ -14768,8 +14704,8 @@
           ]
         }
       ],
-      "title": "Harry Potter -sarja rikkoi HBO Maxin katseluennätykset huolimatta J.K. Rowlingin näkemyksiin liittyvästä kritiikistä",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Harry Potter -sarja rikkoi HBO Maxin katseluennätykset, vaikka osa katsojista boikotoi sarjaa",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14960,6 +14896,70 @@
       "title": "Hakkeri varasti Googlen kahden Gemini-tekoälymallin koodin jouluaattona",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T16:20:52Z",
+      "urls": [
+        {
+          "sign": "5fd657a13e7802c5f87ec68942a5a2558d6a3ed0c5af74557f7f8625525bff42",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomen Tekstiili & Muoti ry:n asiantuntija: Muotialalla on ollut paljon konkursseja, mutta suhdannepohja on saavutettu",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T16:20:09Z",
+      "urls": [
+        {
+          "sign": "dc24a5000ad9b93fb16df64b4f69d134a02cca6b1394166a9ad3c0cd3bb31d40",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Herttoniemen nuoret räjäyttelevät ilotulitteita holtittomasti – poliisi kehottaa asukkaita olemaan puuttumatta tilanteeseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T16:13:40Z",
+      "urls": [
+        {
+          "sign": "be4789e1eabbc967fbe6dabf2b1d4943a803862a41a9a8e5d9b2dbe8911dc8a8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tshekkiläinen tennispelaaja Darja Vidmanova kertoo dopingtestaajien valvovan häntä suihkussa ja vaihtohuoneessa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T16:23:08Z",
+      "urls": [
+        {
+          "sign": "241dbcfcbfbc95caa1300b0274da7d2b6f9f51baa9fc8b337344969beae5dc73",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Europarlamentaarikko Mika Aaltola ja puoliso Kirsi ilmoittavat tyttärensä syntymästä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
       "outlet": "Yle Uutiset"
     }
   ]
