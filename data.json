@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T03:30:13Z",
+  "updated": "2026-12-29T03:41:19Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -1901,21 +1901,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-23T07:11:11Z",
-      "urls": [
-        {
-          "sign": "69171a1f27b3d1ae5f9cb5f8e855572a846640ff32cfb67c4910292af77e48a4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "NYT: Iranin drooneista löytyi Nvidian siruja, joilla on isketty yhdysvaltalaisjoukkoja vastaan",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-23T07:27:33Z",
       "urls": [
         {
@@ -1929,21 +1914,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-23T07:28:43Z",
-      "urls": [
-        {
-          "sign": "56a46927b2d468c1804717ea8ca249c913ce83fa426510558c16d55a8fcef6d3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump hakee ulospääsyä Iranin sodasta, Eisenkot pyrkii parantamaan Israelin suhdetta Yhdysvaltoihin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-23T07:46:01Z",
@@ -11937,7 +11907,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-29T03:18:16Z",
+      "updated": "2026-12-29T03:41:19Z",
       "urls": [
         {
           "sign": "dd95f00f79add1589bdb0265e9fe6fe33e110b51b50a9f5e2c6637df7d9ca188",
@@ -11946,8 +11916,8 @@
           ]
         }
       ],
-      "title": "Venäjä tuomitsee Yhdysvaltojen iskun Kuubaan ja pitää sitä kansainvälisen oikeuden vastaisena",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvaltojen sotilaallinen isku Kuubaan saa laajan kansainvälisen tuomion",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14938,6 +14908,36 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T03:30:35Z",
+      "urls": [
+        {
+          "sign": "f45155d1685868a7c94e84282872cd4b518cc5b47f2f1e4d887199cb683ab69b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Neuromodulaatiopuku vähentää MS-taudin aiheuttamaa lihasjäykkyyttä ja väsymistä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T03:31:15Z",
+      "urls": [
+        {
+          "sign": "192bd52bf2005f0570662735a7c95c5d960a101a5912fe884995b553e5be48cf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Meteorologi Anne Borgström ennustaa sateista uudenvuodenaattoa etelä- ja keskisuomeen, Lapissa poutaa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
