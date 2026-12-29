@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T09:41:09Z",
+  "updated": "2026-12-29T11:45:00+02:00",
   "entries": [
     {
       "updated": "2026-12-29T09:22:05Z",
@@ -2787,23 +2787,6 @@
       "title": "Helsingin poliisi otti kiinni vasaraa heiluttaneen miehen raitiovaunusta Jätkäsaaressa",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-24T17:44:00+02:00",
-      "urls": [
-        {
-          "sign": "41be125c02cbec0ed9eb696666d3ffb819d1be3c61423ae514f2144cab962f2d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -14973,6 +14956,23 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-29T11:45:00+02:00",
+      "urls": [
+        {
+          "sign": "29094eb6c4c387d57067187a62378c3d7a7ad3a4c0717d1b7e5da04e91f2d41f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Opettaja Anni Tele esittää ilotulitteiden myyntiajan lyhentämistä eläinten ja ympäristön vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
