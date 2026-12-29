@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T22:29:50Z",
+  "updated": "2026-12-29T22:41:39Z",
   "entries": [
     {
       "updated": "2026-12-29T20:12:25Z",
@@ -7544,21 +7544,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-28T13:36:04Z",
-      "urls": [
-        {
-          "sign": "6fd59d2e5f37ac02a8442b0f95a2527548552675d12393db8656218981069fac",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tulipalo Eurajoen omakotitalossa – henkilö kuoli",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T13:41:09Z",
       "urls": [
         {
@@ -14602,7 +14587,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T22:25:44Z",
+      "updated": "2026-12-29T22:40:23Z",
       "urls": [
         {
           "sign": "7aaee7452287349a3a83404a6938fead25f28d55bfd4c15f95302726f627bced",
@@ -14611,7 +14596,7 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa Suomen ja Yhdysvaltojen jääkiekon U20-MM-ottelua – Suomen VHS-ketju kommentoi vertailuja PuLa-Aho-ketjuun",
+      "title": "Iltalehti seuraa Suomen ja Yhdysvaltojen jääkiekon U20-MM-ottelua — VHS-ketju kommentoi vertailuja PuLa-Aho-ketjuun",
       "clickbaitiness": "Very Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14965,6 +14950,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T22:41:39Z",
+      "urls": [
+        {
+          "sign": "9cb2251984c965b10a40a0479ae886d6e17dd362a037682bbe76f85ac30dd1fd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Oulun poliisi pyytää malttia uudenvuoden ilotulitteiden käytöstä Pohjois-Pohjanmaalla ja Kainuussa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
