@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T06:58:01Z",
+  "updated": "2026-12-29T07:13:34Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -1931,21 +1931,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-23T09:50:39Z",
-      "urls": [
-        {
-          "sign": "388e910055f4a0022390b9c88c063ff08801bca05203f185890c33b6acf974a8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tommy Karf jatkaa nälkälakkoa vaimonsa kanssa säilytetyn yhteydenpidon kiellon vuoksi; Norjan viranomaiset vahvistavat Suomen pyytäneen rajoitusta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-23T10:00:14Z",
       "urls": [
         {
@@ -2777,23 +2762,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-24T13:00:00+02:00",
-      "urls": [
-        {
-          "sign": "89979e5d210470c7abcc22ca07196178d8623b7ddaf7edd546930e98ecff96fe",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Väitöskirjatutkija Petri Heinonen: Kulttuuri tarvitsee rahoitusta yhtä lailla kuin maanpuolustus",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-24T11:23:43Z",
       "urls": [
         {
@@ -2824,23 +2792,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-24T14:00:00+02:00",
-      "urls": [
-        {
-          "sign": "fb0b7c09d376fd6fad9bf39172590c9489c577201dbff02d44bc7d5cbbe40d42",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-24T12:04:32Z",
@@ -3898,23 +3849,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-25T13:56:19Z",
-      "urls": [
-        {
-          "sign": "13a3dfccbcc134e90a8ad34d38e81462509cebcc41c562f6a4fe628f8c32bcd0",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomen viranomaiset ampuivat alas venäläisen ohjuksen – Pietarin lennonjohto varoitti Suomea",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-25T16:00:00+02:00",
@@ -11472,7 +11406,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T14:00:00+02:00",
+      "updated": "2026-12-29T09:00:00+02:00",
       "urls": [
         {
           "sign": "5d90874bec541ef3c948d67976f7102ec6af935d59579c51ee4634d97d3f808f",
@@ -14956,6 +14890,70 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T09:12:00+02:00",
+      "urls": [
+        {
+          "sign": "8d147bd8baee1dee4f85ac7a2a00a13e47d8c731b7a30f81c37695acc92c3ed4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T09:00:00+02:00",
+      "urls": [
+        {
+          "sign": "53c289d357cf788c5b000b783908fb0c09f441f8b77982681c2579578ee182a3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-29T07:13:34Z",
+      "urls": [
+        {
+          "sign": "c30614f1eb98fe62f198f70cece048e25b48d55ad93a9f878c91dcaeb79a26c8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Valokuitumyyjä solmi 84-vuotiaan Sisko Kallioniemen kanssa kuuden vuoden sopimuksen – poika löysi tilausvahvistuksen äidin sähköpostista",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T06:58:58Z",
+      "urls": [
+        {
+          "sign": "148bb5b6f35fd6d4264666b8ed6dccd89dc778f1cbb002275887457dc4a1a505",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Podcast: Kimmo Vehviläinen ja hänen tyttärensä saivat syöpädiagnoosin samana päivänä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
