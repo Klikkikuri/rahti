@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T23:10:56Z",
+  "updated": "2026-12-29T23:23:35Z",
   "entries": [
     {
       "updated": "2026-12-29T20:12:25Z",
@@ -2058,21 +2058,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T18:32:00+02:00",
-      "urls": [
-        {
-          "sign": "dc19f163213437e9678e6f697b6499b15c4fb2e861d3c0c58e293d93f148e535",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusvoimat räjäytti joulupäivänä Pyhäjärvellä alas ammutun venäläisen risteilyohjuksen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-25T09:48:08Z",
@@ -14587,7 +14572,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T22:48:15Z",
+      "updated": "2026-12-29T23:23:35Z",
       "urls": [
         {
           "sign": "7aaee7452287349a3a83404a6938fead25f28d55bfd4c15f95302726f627bced",
@@ -14596,10 +14581,11 @@
           ]
         }
       ],
-      "title": "Iltalehden liveseuranta: Suomen U20-joukkue kohtaa Yhdysvallat – ottelu viivästyi",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": null,
+      "clickbaitiness": null,
       "labels": [
-        "com.github.klikkikuri/has-video=true"
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
     },
@@ -14967,6 +14953,21 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T01:16:00+02:00",
+      "urls": [
+        {
+          "sign": "0b845c49d7c9f7dd9d7f4b505297a0f4996d89d1e870b0689b706e31975c68bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "The Guardian: Helsinki, Tukholma ja Kööpenhamina ainoat eurooppalaiskaupungit, jotka täyttävät jo EU:n vuoden 2030 ilmanlaatuvaatimukset",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
