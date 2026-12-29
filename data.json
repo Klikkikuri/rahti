@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T07:13:34Z",
+  "updated": "2026-12-29T07:28:48Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -3896,23 +3896,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-25T14:02:00Z",
-      "urls": [
-        {
-          "sign": "ab4adca3a0f71cb88fccec1d204222dec81890228e1793cfdafc5e871a0a4b2a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jukka Rautakorpi ja Ville Nieminen palaavat Tapparaan valmentajiksi – kaksikko keskittyy yhteistyöhön 2014 kohun sijaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-25T14:42:00Z",
@@ -7859,23 +7842,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-27T15:24:25Z",
-      "urls": [
-        {
-          "sign": "9b0689fa0437f17f7c115cd3954395e2cf1931502f4250278b552c0177a4811b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Europarlamentaarikko Mika Aaltola kritisoi Yhdysvaltojen viestiä Pyhäjärven ohjuksesta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-27T17:15:00+02:00",
@@ -14953,6 +14919,38 @@
       "title": "Podcast: Kimmo Vehviläinen ja hänen tyttärensä saivat syöpädiagnoosin samana päivänä",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-29T07:17:05Z",
+      "urls": [
+        {
+          "sign": "bef009abbe1f6a30ee8ac778ffc541058e8c6a81b63e3b7e8e1f3f40604cfc86",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Käräjäoikeus myönsi lähestymiskieltoon Uudenkaupungin päiväkodin työntekijöille",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T07:28:48Z",
+      "urls": [
+        {
+          "sign": "790da54aab7a857acfdfd6ce7cc1be2c461290213a5e656e1bab0694f3c59fa9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Normaali arki aiheuttaa eniten naapuririitoja – asiantuntijat korostavat vuoropuhelun ja sovittelun merkitystä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     }
   ]
