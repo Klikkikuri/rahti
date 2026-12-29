@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T05:10:25Z",
+  "updated": "2026-12-29T05:22:08Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -7772,21 +7772,6 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-27T12:35:20Z",
-      "urls": [
-        {
-          "sign": "af6f221bf9b9a28425fbbed91d3796b9944e011263c99ade760123f33d3e860b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläinen ohjus putosi Pyhäjärvelle – Hannu Hautala oli ensimmäisiä tutkimaan hylkyä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T12:36:57Z",
       "urls": [
         {
@@ -7812,21 +7797,6 @@
         }
       ],
       "title": "Taylor Swift jakoi sadan dollarin seteleitä Arrowhead Stadiumin työntekijöille",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-27T12:53:34Z",
-      "urls": [
-        {
-          "sign": "66fd5d81d27cebb8e19279e9ab7a55f41e95cbecee68c1c38397db587d54573a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "HS: Mikko Kuustonen oppi siskonsa kuolinvuoteella, ettei totuutta tarvitse korjata",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14937,6 +14907,40 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T05:22:08Z",
+      "urls": [
+        {
+          "sign": "da94c3e7762352e5e4c84512dbc959e5c8cc5a403fc5e6596b659940e6b4c7a9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-29T05:18:21Z",
+      "urls": [
+        {
+          "sign": "6c80810a0b1ca7c3df525c3a86fa62d66c558aa0051730ace42b3d6a157169c8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jori Lehterä jatkaa uraansa Red Bull Salzburgissa – Lätkäpodi pohtii HIFK-sopimuksen päättymistä",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
