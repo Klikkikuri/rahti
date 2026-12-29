@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-29T03:03:11Z",
+  "updated": "2026-12-29T03:30:13Z",
   "entries": [
     {
       "updated": "2026-12-28T20:43:18Z",
@@ -7905,23 +7905,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-27T10:54:53Z",
-      "urls": [
-        {
-          "sign": "e54181cc79cab727225472f211249cb55d90569710317c395714a050b193cb61",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Stubb kieltää Zelenskyitä iskemästä Suomen lähivesille",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-27T10:58:09Z",
       "urls": [
         {
@@ -11954,7 +11937,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T10:03:37Z",
+      "updated": "2026-12-29T03:18:16Z",
       "urls": [
         {
           "sign": "dd95f00f79add1589bdb0265e9fe6fe33e110b51b50a9f5e2c6637df7d9ca188",
@@ -11965,7 +11948,9 @@
       ],
       "title": "Venäjä tuomitsee Yhdysvaltojen iskun Kuubaan ja pitää sitä kansainvälisen oikeuden vastaisena",
       "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14428,7 +14413,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T21:25:28Z",
+      "updated": "2026-12-29T03:21:57Z",
       "urls": [
         {
           "sign": "bc9dd29be7fde1df189fcb05e43766c0f7731b69176b7397dd68d3f2945a68f0",
@@ -14437,8 +14422,8 @@
           ]
         }
       ],
-      "title": "YK:n turvallisuusneuvosto pitää tiistaina hätäkokouksen Kuubaan kohdistuneesta iskusta",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "YK:n turvallisuusneuvosto pitää hätäkokouksen Kuuban iskusta – Guterres tuomitsi Yhdysvaltojen toiminnan",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14936,6 +14921,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-29T03:30:13Z",
+      "urls": [
+        {
+          "sign": "4237d3f5dafc1aad81734e2dc0cdf684d6f6f8eb1c6261917d58c702d455f751",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Asiantuntijat arvioivat Kuuban hallinnon tulevaisuutta Yhdysvaltain painostuksen ja mahdollisten iskujen alla",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
