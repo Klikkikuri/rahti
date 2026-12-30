@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T13:09:29Z",
+  "updated": "2026-12-30T13:28:02Z",
   "entries": [
     {
       "updated": "2026-12-30T12:50:35Z",
@@ -2183,21 +2183,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-26T16:50:56Z",
-      "urls": [
-        {
-          "sign": "6264c373cc2e8c6177d65fe256b8f76a6ce065cffc051b9d06350e52cae2fe4e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Entinen puolustusvoimain komentaja Jarmo Lindberg: Naton tutkavalvontalentokoneet olisivat Suomen konkreettisin sotilastuki",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-26T19:18:00+02:00",
@@ -7503,23 +7488,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-29T05:48:00Z",
-      "urls": [
-        {
-          "sign": "726af04c660ae5803337345bfccd7655434f202c623039f7a26286904bd1c200",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläinen olympiavoittaja Oksana Grishuk avautuu kuolleen valmentajansa Tatjana Tarasovan muistosta",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-29T06:13:00Z",
@@ -14990,6 +14958,38 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T13:28:02Z",
+      "urls": [
+        {
+          "sign": "b100ac799dfda74135390f2795953e4ab15c046acb0b5a16e9c35888c6197440",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Finnairin kaksi konetta kääntyi takaisin Helsinkiin teknisen vian vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T13:17:39Z",
+      "urls": [
+        {
+          "sign": "806d238f4a74090676823d04510f31cd9966fee5d6aff700ddee4402b470404e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Rasvaputkien tukkeutuminen aiheutti hajuhaittaa Jumbon kauppakeskuksessa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
