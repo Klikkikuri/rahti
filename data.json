@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T05:30:14Z",
+  "updated": "2026-12-30T05:40:13Z",
   "entries": [
     {
       "updated": "2026-12-30T00:29:29Z",
@@ -1968,21 +1968,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-25T11:28:51Z",
-      "urls": [
-        {
-          "sign": "d0adba9af025c2fb1ee4362542b5761b8f1acbfcfa62365a38c2214cd70b7795",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui alas venäläisen H-101-risteilyohjuksen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-25T11:33:32Z",
       "urls": [
         {
@@ -2360,23 +2345,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T10:10:00+02:00",
-      "urls": [
-        {
-          "sign": "e115453174eeab86eef51f959c42258ea69e21f5d23f4b66cf5b2f00127fbb8e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-26T10:15:00+02:00",
@@ -7170,23 +7138,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-28T16:51:14Z",
-      "urls": [
-        {
-          "sign": "eef71a84559d13360fa2f5a110ab132bfea1bfde8779bc29f8ea12edb2ae06b9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Stubb: Putin myönsi ohjuksen päässeen Suomen ilmatilaan teknisen vian vuoksi – vaatii täyttä selvitystä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T16:47:23Z",
@@ -14969,6 +14920,53 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T05:37:41Z",
+      "urls": [
+        {
+          "sign": "2c966f2e043bb22160dae0cd5099a4850f25b8571c44b0557d0609899657bb01",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Mikael Granlund pelasi NHL:ssä 1 000. runkosarjaottelunsa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T07:32:00+02:00",
+      "urls": [
+        {
+          "sign": "3fab6af5e1a75ff1f67cb6ad794aea7ba05e1eacb64bfa6341983cb034d7ca78",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tanskan kansallismuseo palkkasi henkiparantajan onnettomuuksien ja kummitusväitteiden vuoksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-30T05:40:13Z",
+      "urls": [
+        {
+          "sign": "e31336b4b1c7d0e2dd0a2b17e2834627172069b70cf15d787a85f1cb8dcfdd15",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sisäministeriön pelastusylitarkastaja Jarkko Häyrinen ohjeistaa: suojaudu sisätiloihin tai maanpinnan alapuolelle vaaratiedotteen soidessa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
