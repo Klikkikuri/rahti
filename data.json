@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T04:08:33Z",
+  "updated": "2026-12-30T04:30:18Z",
   "entries": [
     {
       "updated": "2026-12-30T00:29:29Z",
@@ -2898,23 +2898,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-26T15:50:36Z",
-      "urls": [
-        {
-          "sign": "a761baa686475dc9815e9f060b3707a6798f44bb2876811854fb2f8c96953fbe",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Useiden SM-liigaseurojen kannattajat osoittivat mieltään kuuden seuran liigasta irtautumista vastaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-26T17:30:00+02:00",
@@ -7567,21 +7550,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-28T15:39:33Z",
-      "urls": [
-        {
-          "sign": "9a22d6aedde17c34212d1980513c5571d256d7cc223f242388f42d602d9ffbbb",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ruokavirasto suosittelee graavikalan säilytystä 0–3 asteessa ja muistuttaa raakakalan pakastamisesta",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T15:20:46Z",
@@ -14956,6 +14924,56 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T04:30:18Z",
+      "urls": [
+        {
+          "sign": "f80d3e6f2728cf93a1f0b7e5f22b1875d007f9a884696ad5a980dd25983ad690",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jari-Matti Latvala esitti Kimi Räikkösen kiinteistön todisteeksi veropetostutkinnassa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T04:29:28Z",
+      "urls": [
+        {
+          "sign": "e8a34f49094094353e6b657a11279d6e99fb6fb1868ebd5fd3dec9fd91403acd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Sumialaiset vaativat kuntalaisaloitteessa 312 000 euroa Kuntalan kuntotutkimukseen ja välttämättömiin korjauksiin",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-30T04:21:00Z",
+      "urls": [
+        {
+          "sign": "aebb1415968e7f637213ed823059cc32a23936f6508c82b27d9167571535a231",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/type=video"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
