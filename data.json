@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T20:28:07Z",
+  "updated": "2026-12-30T20:43:22Z",
   "entries": [
     {
       "updated": "2026-12-30T14:26:07Z",
@@ -2040,38 +2040,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-27T08:00:00+02:00",
-      "urls": [
-        {
-          "sign": "d4e16a912229d10c735129c6e6d7a6c45b32cbe1b4ce34ecfb5e3d570df4b4e9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-27T08:00:00+02:00",
-      "urls": [
-        {
-          "sign": "ae1336152cb47feae0dd558910799c20c2a697780ff9420f4e8b5f48d04bb358",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin Sanomat julkaisee 50 kuvakysymyksen jouluisen autovisan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-30T11:34:00+02:00",
@@ -7188,21 +7156,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T13:26:26Z",
-      "urls": [
-        {
-          "sign": "5b649f0c209147ccfcd5459f93f930bea32ec4aeae46532706fc45c1e98f50f7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kysely: Suomalaiset käyvät kirppareilla useimmiten muutaman kerran vuodessa, ja käytettyjen tavaroiden kauppa kasvaa nuorten keskuudessa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-29T13:21:58Z",
@@ -14817,7 +14770,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-30T20:20:25Z",
+      "updated": "2026-12-30T20:41:06Z",
       "urls": [
         {
           "sign": "e001978a6d821d5c66c23339e34fe468452c13557ee9203f877dfcc34f9d87e9",
@@ -14826,7 +14779,7 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa keskiviikon Valioliigaa: United, Arsenal ja Newcastle johdossa",
+      "title": "Iltalehti seuraa keskiviikon Valioliigaa: United, Arsenal ja Newcastle johtavat, Sinisalo pelaa Skotlannissa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -14999,6 +14952,51 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T22:42:00+02:00",
+      "urls": [
+        {
+          "sign": "45b10a5501c12dc889058018501c70b182f6db4c7bd939cb9289d87dc34e7f7e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä ja Ukraina iskivät toistensa alueille tunteja ennen vuodenvaihteen tulitauon alkua",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-30T22:32:00+02:00",
+      "urls": [
+        {
+          "sign": "2cf365eaa831ab4f469b7980097dee512f164e2de673f9106d1790866ae945b0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Herttoniemenrannan nuoret ampuvat ilotulitteita kohti autoja ja poliiseja",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-30T20:43:22Z",
+      "urls": [
+        {
+          "sign": "ac5d4b109286a72859b5e3142bfa6f388ea249fb11284e86e6ed64e87954ff4d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Maantiepyöräilylegenda Oscar Freire pidätetty Espanjassa ex-vaimon häirintä- ja väkivallanepäilyjen vuoksi",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
