@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T07:00:28Z",
+  "updated": "2026-12-30T07:06:30Z",
   "entries": [
     {
       "updated": "2026-12-30T06:47:11Z",
@@ -1983,21 +1983,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-25T15:19:30Z",
-      "urls": [
-        {
-          "sign": "ba24025bce1e1b2ba8410a797b95a8a1a63a2a23becc4c05b33555d37748135b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmavoimat ampui alas venäläisen risteilyohjuksen, poliisi aloitti esitutkinnan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-25T15:32:22Z",
       "urls": [
         {
@@ -2283,23 +2268,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T10:15:00+02:00",
-      "urls": [
-        {
-          "sign": "cd94fa1098724277fd44ab57247bd7f09b34b86cf5e026e105b860275274ae7a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Toimintaterapeutti Elina Tammisto: Suorittamisen kulttuuri on muuttanut lepon välineeksi – hyvinvointi vaatii rakenteellisia muutoksia",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-26T10:30:00+02:00",
@@ -12798,7 +12766,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T19:00:00+02:00",
+      "updated": "2026-12-30T09:04:00+02:00",
       "urls": [
         {
           "sign": "d0e1dcb2a27b3e2b712d8815d44aba38c01058873ddb1e1080730abca1b17086",
@@ -13652,7 +13620,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-29T23:05:00+02:00",
+      "updated": "2026-12-30T09:04:00+02:00",
       "urls": [
         {
           "sign": "874356b3f2e8232552366d6f9df1dc814ab08d5864bb6e69ca0af8d479c3c245",
@@ -13661,8 +13629,8 @@
           ]
         }
       ],
-      "title": "Hakkeri varasti Googlelta Gemini-tekoälymallien koodia, FBI tutkii",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Hakkeri varasti Googlen Gemini-tekoälymallien koodin, FBI tutkii tapauksen",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
@@ -14982,6 +14950,38 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T09:00:00+02:00",
+      "urls": [
+        {
+          "sign": "29ec4bc7e0fba11b4358b728fe1edbea2e188055873d2b688422b153ae4fe0ee",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-30T07:06:30Z",
+      "urls": [
+        {
+          "sign": "aee484427a439cc41d681733ac660d599002a630d379a1cb3ad30fbde355efc7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Risto Räppääjä -kirjasarja täyttää 30 vuotta vuonna 2027 – Tiina Nopola kertoo hahmon synnystä ja juhlistaa klassikkoa uudella elokuvalla",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
