@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T03:00:01Z",
+  "updated": "2026-12-30T03:10:28Z",
   "entries": [
     {
       "updated": "2026-12-30T00:29:29Z",
@@ -1966,21 +1966,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-25T07:33:29Z",
-      "urls": [
-        {
-          "sign": "0b8ccf0574ef00c6ed98090deead978bfbd15e6bbc24522a3b583d63f51f0af1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäjä otti palvelukseen uuden ydinsukellusveneen, joka on varustettu hypersoonisilla ohjuksilla",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-25T08:31:14Z",
@@ -14943,6 +14928,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T03:10:28Z",
+      "urls": [
+        {
+          "sign": "ade98d1ee27f33031c2b626c5fe6eee6e9d0374941050f63582cd47a2f640b6d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Trump: Yhdysvaltain ulkoministeri Rubio käy päivittäisiä keskusteluja Kuuban viranomaisten kanssa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
