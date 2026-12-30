@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T21:35:32Z",
+  "updated": "2026-12-30T21:51:06Z",
   "entries": [
     {
       "updated": "2026-12-30T14:26:07Z",
@@ -7218,23 +7218,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-29T13:56:45Z",
-      "urls": [
-        {
-          "sign": "3a11c3a007a8d379c410d1c9effae75752da95318f9a1992bc3c4eb53d757fa9",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Leevi Tukiainen rikkoi SM-liigan laukausennätyksen 24 laukauksella HIFK-ottelussa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-29T14:07:46Z",
@@ -14995,6 +14978,21 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T21:51:06Z",
+      "urls": [
+        {
+          "sign": "0259849cdc3893c43efc4a3fb5499d721ccfe46f83c430df96785a258009f1b6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjän ulkoministeri Lavrov vaatii Naton laajentumisen pysäyttämistä ja Suomen sekä 15 muun maan ulospääsyä liitosta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
