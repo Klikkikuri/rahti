@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T06:15:55Z",
+  "updated": "2026-12-30T06:45:28Z",
   "entries": [
     {
       "updated": "2026-12-30T06:15:55Z",
@@ -1981,23 +1981,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-25T15:05:00Z",
-      "urls": [
-        {
-          "sign": "33e47128f4f00a4740a3dfa15e90a4e918578d73e04f16ac62b65d9d3d34eb16",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläinen ohjus päättyi Pyhäjärvelle – Puolustusministeri Häkkänen: Kyse on Venäjästä, ja se tekee tästä vakavaa",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-25T15:19:30Z",
@@ -7589,23 +7572,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T17:25:40Z",
-      "urls": [
-        {
-          "sign": "4b622120eb824b102141cba968b7ba4fd06ea4725f033e12e9af0cac67e8e04a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Parkkipaten valvoja kertoo tappouhkauksista ja puutteellisista turvatoimista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T17:28:31Z",
@@ -14984,6 +14950,36 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T06:31:32Z",
+      "urls": [
+        {
+          "sign": "0896af0ac2206c580cfd3cdfb7d2929d594e44d7e1fff7872e44379e73e604df",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lihavuusleikkaus pienentää maksan, kohdun ja munasarjan syöpäriskiä, osoittaa laaja pohjoismainen tutkimus",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T06:45:28Z",
+      "urls": [
+        {
+          "sign": "2f18380af6638f10538675a2b7300c03665a1dab795f4a431f5b0e5627637446",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "YIT rakentaa kolmannen datakeskuksen Kouvolan Myllykoskelle, hankkeen arvo 290 miljoonaa euroa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
