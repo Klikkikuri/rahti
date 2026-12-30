@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T12:29:51Z",
+  "updated": "2026-12-30T12:39:55Z",
   "entries": [
     {
       "updated": "2026-12-30T10:12:48Z",
@@ -7517,23 +7517,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-29T05:18:21Z",
-      "urls": [
-        {
-          "sign": "6c80810a0b1ca7c3df525c3a86fa62d66c558aa0051730ace42b3d6a157169c8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jori Lehterä jatkaa uraansa Red Bull Salzburgissa – Lätkäpodi pohtii HIFK-sopimuksen päättymistä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-29T05:32:26Z",
       "urls": [
         {
@@ -14992,6 +14975,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T12:39:55Z",
+      "urls": [
+        {
+          "sign": "59d14c18a6a09dcd3d6f69f7429096e16f8c5a05b6b847d54dcfeb9d8a6fea34",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain yliopistojoukkue voitti Spengler Cupissa Davosin ja Mannheimin lukemin 11–1 ja 8–1",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
