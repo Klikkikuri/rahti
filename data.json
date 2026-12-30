@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T07:30:03Z",
+  "updated": "2026-12-30T07:40:08Z",
   "entries": [
     {
       "updated": "2026-12-30T06:47:11Z",
@@ -3036,23 +3036,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-26T19:45:21Z",
-      "urls": [
-        {
-          "sign": "0d1f73c9d58fa097c10dab548f2c66977ea63d1e29bb099cfe98c54153cfcd43",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jukurit voitti SaiPan 6–3 SM-liigassa – Helminen kehui vastustajan peliä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-26T20:13:42Z",
@@ -7574,23 +7557,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-28T18:10:35Z",
-      "urls": [
-        {
-          "sign": "42568c807d5252ef239a7eb7a0ab9a31948d96a53d7a222f44bcc41418ab6333",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T18:11:45Z",
@@ -14934,7 +14900,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-30T07:28:04Z",
+      "updated": "2026-12-30T07:35:15Z",
       "urls": [
         {
           "sign": "ed647aa8ed43097c1b3d2cb02840039b6e46948826cbbe5379f986a3df15d7f6",
@@ -14943,7 +14909,7 @@
           ]
         }
       ],
-      "title": "Jääkiekkoliiton puheenjohtaja Hietanen arvostelee kuuden SM-liigaseuran suunnitelmia uudesta sarjasta",
+      "title": "Jääkiekkoliitto arvostelee kuuden SM-liigaseuran suunnitelmia uudesta sarjasta",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
@@ -14979,6 +14945,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T07:36:12Z",
+      "urls": [
+        {
+          "sign": "fbedc7407e9afbcd6003e1b54b10fc7cfab6bf9ec3cdc439230d4c62d711ba96",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Jääkiekkoliitto kritisoi kuuden SM-liiga-seuran hanketta uudeksi sarjaksi ja varoittaa koko suomalaisen jääkiekon rakenteen heikkenemisestä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T07:40:08Z",
+      "urls": [
+        {
+          "sign": "4b9c2a4fa5b0d0911df5b3d06b451985011ee5943f6ceebfb56fb0b2f8270f2d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Santosin maalivahti Diógenes Vinicius da Silva kateissa Brasiliassa sattuneessa veneonnettomuudessa – perheestä kuolonuhreja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
