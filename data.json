@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T16:26:35Z",
+  "updated": "2026-12-30T16:44:05Z",
   "entries": [
     {
       "updated": "2026-12-30T14:26:07Z",
@@ -2010,21 +2010,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-26T18:53:00+02:00",
-      "urls": [
-        {
-          "sign": "01c58e31c5069757a38c422bf6e03eabe3585a5f431f0da1675bf5408c9a4da7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusministeri Häkkänen: Venäjän ohjus tunkeutui Suomeen mahdollisesti tahallaan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-26T19:18:00+02:00",
       "urls": [
         {
@@ -2597,21 +2582,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-27T12:03:32Z",
-      "urls": [
-        {
-          "sign": "f339fd09592ec419453ba83cdc3ab2e6f01bec7ecaa90a224c8c8e87fd9552ef",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Majakanvartijoiden arki meren keskellä oli karua, kohtalot usein traagisia – Suomen majakkaseuran historiankirjoitus tuo tarinat esiin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-27T12:36:57Z",
@@ -7291,21 +7261,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-29T10:10:05Z",
-      "urls": [
-        {
-          "sign": "bed6272d591e2e299d4e431ce693ba846c4dc97e178c49d5ca10bcf449cde627",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jarmo Viskari valittiin Vuoden valmentajaksi 2026",
-      "clickbaitiness": "Very Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-29T10:03:10Z",
@@ -14574,7 +14529,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-30T16:26:35Z",
+      "updated": "2026-12-30T16:44:05Z",
       "urls": [
         {
           "sign": "3f190d975e0c74bf19b5bb1f23cd15f355cfd061c5086de0d2642749bad4cc49",
@@ -15004,6 +14959,53 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T16:42:06Z",
+      "urls": [
+        {
+          "sign": "85c439e3b6061f25bc0d3782bdffef98abd82eea814d0313ae66cb2497e9b533",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tampereen ratikkavuosi 2026: tapon yritys, kolareita ja Hervannan katkos, mutta luotettavuus pysyi korkealla",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T16:35:08Z",
+      "urls": [
+        {
+          "sign": "a308449e7b7d256c2b45864554adbcfb14b3f12a958d3aad698fb7bd78d348de",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Motonet varoittaa tietoturvaloukkauksen vuotaneiden asiakastietojen käytöstä huijausviesteissä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T18:38:00+02:00",
+      "urls": [
+        {
+          "sign": "ea821facaec5355401f1b2ad49f6f945846369839c920c2a01c093c0ceb9e387",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
