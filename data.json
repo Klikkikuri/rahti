@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T01:07:25Z",
+  "updated": "2026-12-30T01:22:20Z",
   "entries": [
     {
       "updated": "2026-12-30T00:29:29Z",
@@ -7425,23 +7425,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-28T14:09:24Z",
-      "urls": [
-        {
-          "sign": "9e59b1c3929130d50185cce2435f9140828567d01dd7bc7dcf7079b8d60695b1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ranska on ottanut käyttöön liikennemerkin, joka varaa kaistan kimppakyydeille",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T14:21:09Z",
@@ -14960,6 +14943,23 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T01:22:20Z",
+      "urls": [
+        {
+          "sign": "893066ea5fd3216590b2016a4eedbcf7766f0261b3913aa4c3cb9c6b9b356b77",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat haastoi Nuorten Leijonien maalin videotarkistukseen – valmentaja perusteli strategian",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
