@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T09:13:41Z",
+  "updated": "2026-12-30T09:23:24Z",
   "entries": [
     {
       "updated": "2026-12-30T06:47:11Z",
@@ -1965,21 +1965,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-25T20:09:50Z",
-      "urls": [
-        {
-          "sign": "69cefc8bd7f179600ce5a79e406df701d69e4e95d62da5f2758622395c6f1e3e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kinnulassa kiertävät joulupäivänä retupukit – paikalliset naamioituvat omaleimaiseen jouluperinteeseen",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-25T21:10:06Z",
       "urls": [
         {
@@ -3098,23 +3083,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-27T04:51:00Z",
-      "urls": [
-        {
-          "sign": "61b792858dddd384fd9fa9e0b71185d951d6cebc3a098e75f178fb20df58b982",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Itsemurhayritys johti 22-vuotiaan Sini Suurmäen molempien jalkojen amputaatioon – hän kokee hoidon viivästyneen ja diagnoosin vääräksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-27T05:00:35Z",
@@ -15000,6 +14968,36 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T09:00:34Z",
+      "urls": [
+        {
+          "sign": "1ff69771abce0b475b0c6a30d741e5cfcd075aa8cf65016a2c3d305d33846f92",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Nosturionnettomuus viivästytti Tampereen ratikkakorjauksia – kolmoslinjan liikenne häiriintyy iltapäivään saakka",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T09:23:24Z",
+      "urls": [
+        {
+          "sign": "9e6ba3c8c2e9ec0188c2d4aa56d089a38278287d29ad447dae401a68b5f83d9e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "FIA:n puheenjohtaja ehdottaa kuljettajien palkkojen enimmäismäärää ja kritisoi tallien moottorikehityskuluja",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
