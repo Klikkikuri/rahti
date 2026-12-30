@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T13:15:00+02:00",
+  "updated": "2026-12-30T11:21:36Z",
   "entries": [
     {
       "updated": "2026-12-30T10:12:48Z",
@@ -1978,36 +1978,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-26T09:51:59Z",
-      "urls": [
-        {
-          "sign": "0947cddc83d2721205b181afaee7bf333b36e7040d09af08938470fd76fb2ad7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusvaliokunnan varapuheenjohtaja Savola: Risteilyohjuksesta tiedotettava valiokuntaa nopeammin",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T10:04:57Z",
-      "urls": [
-        {
-          "sign": "91ebe07254be9a23388658e236dabcd7213b71eae6d7881d895730642e534169",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ammattijärjestäjä Ilana Aalto: Tavaramäärä jakautuu selvästi tulotason ja asunnon koon mukaan",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-26T11:22:09Z",
       "urls": [
         {
@@ -2976,24 +2946,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-27T06:30:06Z",
-      "urls": [
-        {
-          "sign": "20b70332c95214e3c2f8b831eefd1b4fafe7e860d1359bc4c5cecb4bf4e0aa5d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "ISW: Venäjän Suomeen lentänyt ohjus ei todennäköisesti ollut vahinko",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -15007,6 +14959,51 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T11:14:24Z",
+      "urls": [
+        {
+          "sign": "51e788e722a31a49b74530f7f93e5e27618b8755534dc8120771936b0eb52f40",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "HJK hankkii keskikenttäpelaaja Florian Krebsin ja maalivahti Joe Walshin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T11:21:36Z",
+      "urls": [
+        {
+          "sign": "eb23e6583573306887d993f6af1b38ee22fac49b672d2ccd1c74efbb8eaa5927",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Rajavartiolaitos: Venäjän rajavaltuutettujen tapaaminen oli rutiininomaista, vaikka aiheena oli ohjus Pyhäjärvelle",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T11:15:19Z",
+      "urls": [
+        {
+          "sign": "bb38183038bf47d38f83ac175d306ef57562fdc3a48ad772dfa78f367faf05bf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ylen selvitys: Suomen kunnat vaihtavat ilotulituksia valoteoksiin tai peruvat uudenvuoden juhlat, mutta kustannukset eivät laske",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
