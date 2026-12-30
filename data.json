@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T12:15:24Z",
+  "updated": "2026-12-30T12:29:51Z",
   "entries": [
     {
       "updated": "2026-12-30T10:12:48Z",
@@ -2136,21 +2136,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-26T15:48:10Z",
-      "urls": [
-        {
-          "sign": "a94e6a7b369dbf6e05b819983d0a6b5dcd6cc691a5090159c65e00e06673b805",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusministeri Häkkänen: Venäjän ohjus Suomeen saattaa olla virhe, toiminta on eskalaatiota",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-27T11:00:00+02:00",
@@ -14990,6 +14975,23 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-30T12:29:51Z",
+      "urls": [
+        {
+          "sign": "bbb6132021dfe42c8faadd55b02adf4b70018adcfbd9159f9fe2bbe2dc226817",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Suomi lopettaa osallistumisensa YK:n rauhanturvaoperaatioon Libanonissa kesällä 2027",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
