@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T21:25:40Z",
+  "updated": "2026-12-30T21:35:32Z",
   "entries": [
     {
       "updated": "2026-12-30T14:26:07Z",
@@ -2059,23 +2059,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-27T09:56:00+02:00",
-      "urls": [
-        {
-          "sign": "07b51de8fac80212ff0c7329be3ee1670d84a4dfb0729b756e9d843ad68c1770",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-27T09:58:00+02:00",
       "urls": [
         {
@@ -2586,21 +2569,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-27T19:44:07Z",
-      "urls": [
-        {
-          "sign": "a6e6ff888a6e91d0ed80248ae979746b4ecce98a1b59378c79dd40739ca5cbbd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "MTV esittelee Big Brother Suomi -kauden 14 uutta asukasta",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-27T20:14:11Z",
@@ -14995,6 +14963,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T23:33:00+02:00",
+      "urls": [
+        {
+          "sign": "8b8470ca020403456bf082a799b2b1e7df69ef297b8f98efe0aafff8aad08c0a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pohjois-Argentiinassa äärimmäinen kuumuus on vaatinut kymmenien ihmisten hengen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-30T21:35:32Z",
+      "urls": [
+        {
+          "sign": "c2441b35b75d53d30cc6b03900ccdf616624d955035144465d3dcb5ca0b9f7bd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäjä ja Ukraina aloittivat sovitetun 48 tunnin uudenvuoden tulitaukon Ukrainassa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
