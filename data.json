@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T03:30:06Z",
+  "updated": "2026-12-30T03:34:05Z",
   "entries": [
     {
       "updated": "2026-12-30T00:29:29Z",
@@ -1983,21 +1983,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-25T08:33:43Z",
-      "urls": [
-        {
-          "sign": "dedfc9ee89d7fd8c08327f27bc0d99182bd08119de4c8677d983dd44e1326f7a",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Jake Paul hävisi teknisellä tyrmäyksellä Cedric Doumbellelle Dubaissa – promoottori vihjaa jatkosopimuksesta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-25T09:48:08Z",
       "urls": [
         {
@@ -2994,23 +2979,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-26T15:17:08Z",
-      "urls": [
-        {
-          "sign": "e807fa30dd5b54588b4c75a7bab4476f1a55b1bdc94189865a25dcf477f95f82",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläinen lentokone loukkasi joulupäivänä Suomen ilmatilaa Porvoon edustalla",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-26T15:48:10Z",
@@ -14939,6 +14907,36 @@
       ],
       "title": "Lounaistuuli tuo vesisateita etelään uudenvuodenaattona",
       "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T03:34:05Z",
+      "urls": [
+        {
+          "sign": "7ccc7253b80bd6e7e8dbda65da75d9c18ed51b5249f0de0c2dc707f2fe89a38f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain ilmailuviranomainen lieventää lentokieltoa Kuuban ilmatilassa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T03:30:35Z",
+      "urls": [
+        {
+          "sign": "1951e40fdead32f29acd74adf06ac5b2722240e26fb4297675e2d7ba5e50353a",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Aalto-yliopiston professori Matti Kuittinen vaatii rakentamisen päästöjen vähentämiseksi tiukkoja päästörajoja ja vähähiilisiä materiaaleja",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
     }
