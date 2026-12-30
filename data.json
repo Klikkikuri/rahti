@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T04:00:17Z",
+  "updated": "2026-12-30T04:08:33Z",
   "entries": [
     {
       "updated": "2026-12-30T00:29:29Z",
@@ -1968,21 +1968,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-25T09:48:08Z",
-      "urls": [
-        {
-          "sign": "327d0abddc5c7dc7f51cf96a8cde515c90e5c500790812e241e164a8b6339328",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kiina vaatii Yhdysvaltoja lopettamaan sotilaallisen uhkailun ja pakotteet Kuubaa vastaan",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-25T10:53:35Z",
       "urls": [
         {
@@ -2270,23 +2255,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "5320fba68066655c72c17f1116bbe7e1fac4fbd65dfe6b07a6f108cafbdb5353",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-26T01:23:12Z",
@@ -2979,23 +2947,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-26T15:38:12Z",
-      "urls": [
-        {
-          "sign": "029fa62f58bbc17edbe42d4186c4e42e09614dfa6ebf8fedaa867bfbc5503805",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Juhamatti Aaltonen kyseenalaistaa Jokerien sisäisen tiedottamisen kapteenin puheiden jälkeen",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-26T16:12:00Z",
@@ -7601,21 +7552,6 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2026-12-28T15:24:15Z",
-      "urls": [
-        {
-          "sign": "aaae3de2e22c7cfab0340b05297c9414c166f948fb1f041cec33eb935609ebd7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "42-vuotias mies epäiltynä kahdesta murhan yrityksestä Kouvolassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T17:37:00+02:00",
       "urls": [
         {
@@ -7663,21 +7599,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T15:30:35Z",
-      "urls": [
-        {
-          "sign": "c481aa6c4a8642133f5c0a85b1863d50a0a190fdac9ee4e8f1f2b4ce3370ccf7",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Iltalehden lyhinetesti testaa yleissivistystä seitsemällä kysymyksellä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T15:25:47Z",
@@ -14939,6 +14860,102 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T04:00:56Z",
+      "urls": [
+        {
+          "sign": "e6f359543a6b45b8942c6ad6cddbb7688e9b4002750d0ec66f5d30da3831b4b5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Äänekoski juhlii uutta vuotta uudella esiintymislavalla ja ilotulituksella",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Äks"
+    },
+    {
+      "updated": "2026-12-30T04:08:33Z",
+      "urls": [
+        {
+          "sign": "39e850a18bfda700f9c8434db03196c6bed67e6fbb99e7fc0e010f68064065e4",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehden kysely: vastustus uutta kiekkoliigaa kohtaan kasvoi – 69 prosenttia vastaajista vastustaa kuuden seuran hanketta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T06:00:00+02:00",
+      "urls": [
+        {
+          "sign": "3abc7dda55e582057325541f1dfe2a393f8bdd2d40952e8bcd61bd3f4d4570c8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Muotivuosi 2026: Värikkäät kuviot, hahmopukeutuminen ja leikkisyys määrittivät muotia",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-30T03:59:00Z",
+      "urls": [
+        {
+          "sign": "c63f9823757cafc2344cee92e388601dc886ee383c5beb73c7506a49c1438562",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Viranomaiset muistuttavat ilotulitteiden käytöstä uudenvuotena – pauke voi stressata eläimiä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2026-12-30T04:00:38Z",
+      "urls": [
+        {
+          "sign": "6a93a2d8a520022a61aa87b593e44c2c4f90025a5269403aac735b02570266de",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kymmenen talous- ja veromuutosta vaikuttaa kuluttajiin vuonna 2027",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T04:02:40Z",
+      "urls": [
+        {
+          "sign": "59a0c6a7eb97d6619c490c0f3a50483592d9153be5521f72095dd88ed27e5935",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Erna Husko yllättyi Jussi Halla-ahon tyttären ylioppilasjuhlissa Ruudun ohjelmassaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
