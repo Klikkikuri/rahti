@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T06:45:28Z",
+  "updated": "2026-12-30T07:00:28Z",
   "entries": [
     {
-      "updated": "2026-12-30T06:15:55Z",
+      "updated": "2026-12-30T06:47:11Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -6191,7 +6191,7 @@
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
-      "updated": "2026-12-29T12:24:14Z",
+      "updated": "2026-12-30T06:56:24Z",
       "urls": [
         {
           "sign": "57d39dda82790387456b978b4a86d833e5f4c4832cd1e4b35204661b57f43d61",
@@ -6200,8 +6200,8 @@
           ]
         }
       ],
-      "title": "Saksan Leverkusenissa asuintalo romahti – kuolonuhreja ja useita kateissa",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Leverkusenissa asuintalo romahti räjähtäen – poliisi epäilee tahallista tekoa",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -7574,21 +7574,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-28T17:28:31Z",
-      "urls": [
-        {
-          "sign": "00f5dd70ac497c4dc0973ee0c23f7b4055ae068b829778c747682c2a5bb634d2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Norjan hiihtäjä Martin Nyenget jättää Tour de Skin väliin sairastuttuaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-28T17:20:35Z",
       "urls": [
         {
@@ -7602,21 +7587,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T17:38:57Z",
-      "urls": [
-        {
-          "sign": "92e7c3bd47d8c414b60eb52af27a3279e17e04b51d53ca6a26a8f5be5129081f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Uusien DNA-todisteiden perusteella Coloradon viranomaiset pidättivät 75-vuotiaan William Lewisin epäiltynä 15-vuotiaan Marilee Burtin murhasta ja kidnappauksesta 56 vuotta tapauksen jälkeen.",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-28T17:18:31Z",
@@ -14980,6 +14950,38 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2026-12-30T07:00:28Z",
+      "urls": [
+        {
+          "sign": "2641ed27460a95d50359b58e92b13ac687d4f47bc5b59c7098b032bb44d1efcf",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Alkoholin kotiinkuljetus alkaa Suomessa 3. tammikuuta 2027",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T06:53:31Z",
+      "urls": [
+        {
+          "sign": "685d5b8b74f6cd24cd561af930355cd50cd3ddd100dca5fc38954c823acb2d35",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukon ex-kapteeni Éric Gélinas siirtyy TsSKA Moskovaan KHL-liigaan",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
