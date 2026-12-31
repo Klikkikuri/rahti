@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-31T02:00:00+02:00",
+  "updated": "2026-12-31T00:42:30Z",
   "entries": [
     {
       "updated": "2026-12-30T14:26:07Z",
@@ -2458,21 +2458,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-27T20:54:06Z",
-      "urls": [
-        {
-          "sign": "e83e831d9bcd29d4415cfc9e1615764e9ccda4186251b1806e8628e74c1a1eb4",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Serbian opiskelijaliike julisti Radomir Saičićin presidentinvaalien voittajaksi lähes 87 prosentin äänin",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-27T23:20:00+02:00",
@@ -14991,6 +14976,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-31T00:42:30Z",
+      "urls": [
+        {
+          "sign": "373d5bc109ecb8f13c9307d84ab1438c9570f91dc0ac6743935afa3ff8056418",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain presidentti Trump harkitsee laajamittaisia uusia iskuja Irania vastaan, uutisoi New York Times",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
