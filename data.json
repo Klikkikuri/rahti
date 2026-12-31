@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-31T01:25:47Z",
+  "updated": "2026-12-31T01:58:23Z",
   "entries": [
     {
       "updated": "2026-12-30T14:26:07Z",
@@ -7364,21 +7364,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T14:31:22Z",
-      "urls": [
-        {
-          "sign": "9fc47263ec99a34463021b29a20ee224aaa16ed50441b248898efaadb0626f2e",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Europarlamentaarikko Mika Aaltola kertoo perheeseen syntyneestä tyttärestä",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-29T14:47:35Z",
@@ -14989,6 +14974,23 @@
       ],
       "title": "WSJ: Venäjä uhkaili Elon Muskia Starlinkin sotilaskäytöstä",
       "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-31T01:58:23Z",
+      "urls": [
+        {
+          "sign": "0eeec4787383360df2dc0d38618f35c45c41739aa7ba31f3024992a467badbe3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Slovakia voitti Saksan jatkoaikalla 3–2 ja varmisti puolivälieräpaikan",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
