@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-30T23:42:29Z",
+  "updated": "2026-12-30T23:59:26Z",
   "entries": [
     {
       "updated": "2026-12-30T14:26:07Z",
@@ -2046,23 +2046,6 @@
       "urls": [
         {
           "sign": "98d6d4fb2f8169c58c50599b8d3936cc471bd5935a643e66b0f6df26ec055ccc",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-27T09:58:00+02:00",
-      "urls": [
-        {
-          "sign": "e1e482399cd1d2b667d96e0ee72259a41fb1bcdea6672f656c00b69a6a296e5a",
           "labels": [
             "com.github.klikkikuri/link-rel=canonical"
           ]
@@ -7220,23 +7203,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T14:12:29Z",
-      "urls": [
-        {
-          "sign": "4361365948e1b7b2e7cf67646ed2d026c11b4094c58568eeb98197dc7842e451",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäjä myönsi ohjuslennon olleen tekninen vika ja pyysi anteeksi Suomen ja Venäjän rajaviranomaisten tapaamisessa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-29T14:01:00Z",
       "urls": [
         {
@@ -7252,21 +7218,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-29T14:11:14Z",
-      "urls": [
-        {
-          "sign": "3acb37801a17c937ed204a929359f727942a4f38a1fc60ef65097e1ffce4c200",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pirkanmaan hyvinvointialue: TAYSin päivystys ruuhkautunut koronan ja influenssan vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-29T14:12:49Z",
@@ -14990,6 +14941,53 @@
       "title": "90-vuotias asiakas sai Lidlin myymälässä Ruotsissa ostoksensa laskutettua kahdesti",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-31T01:47:00+02:00",
+      "urls": [
+        {
+          "sign": "09eb2788c368519519546270ba4e88482c3e9e844535b1a178e00b59235dabca",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Emma Watson valmistui Oxfordin yliopistosta luovan kirjoittamisen maisteriksi",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2026-12-30T23:59:26Z",
+      "urls": [
+        {
+          "sign": "1b8439b5c1ab08d8418be6a6ba540cca9719821465ec977ab6df0b1bbf51ffbd",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehden horoskooppi tarjoaa viikoittaiset näkemykset kaikille eläinradan merkeille",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T23:49:17Z",
+      "urls": [
+        {
+          "sign": "68c282942e8592023a63947b4ee4492e9df051c7364c77d7d5109cb81e393ab0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Tampa Bay Lightning hyllytti Nikita Kutšerovin valmentajan kanssa käydyn riidan jälkeen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
