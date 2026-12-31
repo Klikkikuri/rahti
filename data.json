@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2026-12-31T01:58:23Z",
+  "updated": "2026-12-31T02:02:09Z",
   "entries": [
     {
-      "updated": "2026-12-30T14:26:07Z",
+      "updated": "2026-12-31T02:02:09Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -2492,21 +2492,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-27T22:30:42Z",
-      "urls": [
-        {
-          "sign": "778c320c6db7aaa04cdd36614faa7344852291220f2840d3be7f11fe40b4ed67",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Trump kieltäytyy allekirjoittamasta siruvientilakia, sallii rajoitusten voimaantulon 1. tammikuuta",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-28T02:00:00+02:00",
@@ -14591,7 +14576,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-30T23:09:00+02:00",
+      "updated": "2026-12-31T04:01:00+02:00",
       "urls": [
         {
           "sign": "2cf365eaa831ab4f469b7980097dee512f164e2de673f9106d1790866ae945b0",
@@ -14600,7 +14585,7 @@
           ]
         }
       ],
-      "title": "Herttoniemenrannassa nuoret ampuvat ilotulitteita holtittomasti kohti autoja ja poliiseja",
+      "title": "Herttoniemenrannassa nuoret ovat ampuneet ilotulitteita kohti autoja ja poliiseja, kertoo paikallinen asukas",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14995,6 +14980,23 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2026-12-30T11:33:53Z",
+      "urls": [
+        {
+          "sign": "e1a503430a7de84ddc9b0e8cf969ea903fb6683aa4cbd44b6ff56d1a105800c5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vaasan hallinto-oikeus: Kauhajoen Turjanlinna saa toimia kylmävarastona",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
