@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T18:00:43Z",
+  "updated": "2027-01-01T20:11:00+02:00",
   "entries": [
     {
       "updated": "2027-01-01T14:37:25Z",
@@ -1809,21 +1809,6 @@
       "outlet": "Äks"
     },
     {
-      "updated": "2026-12-29T10:22:00+02:00",
-      "urls": [
-        {
-          "sign": "e712ede017bcab60c18376c44633a74733d74bd67ae4f498d33a23c9395f01c1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Putin myönsi ohjuksen päätymisen Suomeen ja pahoitteli sitä – asiantuntijat: Venäjä testaa rajojaan",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-29T06:00:39Z",
       "urls": [
         {
@@ -1899,21 +1884,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T10:01:00+02:00",
-      "urls": [
-        {
-          "sign": "f7a9665f1683cb37038844cde456b89bc1fead45ace102d19f6c8c8101d366b2",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Puolustusministeriö hankkii 80 miljoonalla eurolla hollantilaisia droonitutkia",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-29T08:01:35Z",
       "urls": [
         {
@@ -1943,21 +1913,6 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-29T10:15:00+02:00",
-      "urls": [
-        {
-          "sign": "56f2f2a41caed416637893b9a8366d57645667311d88f66d8bb1279183925dfa",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mia Kavasto: Romaaneihin ei kuulu alaviitteitä, mutta tutkimukseen perustuviin teoksiin tulisi mainita lähteet",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
@@ -2795,24 +2750,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T14:00:11Z",
-      "urls": [
-        {
-          "sign": "6830ab65a9351bc36134dbc3cffd197fc75644845d0b926402ca379ba3e7ae3c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Presidentti Stubb ja UTVA saivat katsauksen venäläisohjuksen tutkinnasta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T14:07:32Z",
@@ -9714,7 +9651,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2027-01-01T07:56:00+02:00",
+      "updated": "2027-01-01T20:06:00+02:00",
       "urls": [
         {
           "sign": "4d7626ff9d9433c402937ec08bcf1fe572f88d04dbbcfbd43ddda346e019da62",
@@ -9723,8 +9660,8 @@
           ]
         }
       ],
-      "title": "Lumivyöry hautasi kylän Kashmirissa, kymmeniä ihmisiä pelätään kuolleen",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Kashmirin lumivyöryt vaativat kymmeniä hengen – pelastustyöt vaikeutuvat",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14719,6 +14656,70 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T18:07:33Z",
+      "urls": [
+        {
+          "sign": "1ff53fa65a04c6245ff4aa7c5d6cdf6b3d7ff5bc3c5ca03567e9ea1b5ef0b607",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Vaasan Sport hankki Kärppien hyökkääjän Aleksi Antti-Roikon loppukaudeksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-01T19:38:00+02:00",
+      "urls": [
+        {
+          "sign": "e5ee6329adecfe4dbc1db864b5521d602a20cc892c3a47172aaf01ed29988df2",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-01T20:11:00+02:00",
+      "urls": [
+        {
+          "sign": "41b92daf5f46c0a47da77ff424a2eb084eb78dac87c9bd0c027769a730c86e47",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain tiedustelu julkisti muistion Kuuban drooniohjelmasta – Kuuba väittää tehtaan droonit puolustuskäyttöön",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-01T20:00:00+02:00",
+      "urls": [
+        {
+          "sign": "2b1a84781fdf978e3bee1fabfed583b645bf63d50bedfd28a8b2ffb34e0cf700",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
