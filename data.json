@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T19:32:29Z",
+  "updated": "2027-01-01T21:53:00+02:00",
   "entries": [
     {
-      "updated": "2027-01-01T14:37:25Z",
+      "updated": "2027-01-01T19:51:55Z",
       "urls": [
         {
           "sign": "cf081cf9de0b6ff5637b4e17e91715250cb1ebc956ec823e75fbda968cf4ed37",
@@ -6444,23 +6444,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-30T16:19:43Z",
-      "urls": [
-        {
-          "sign": "71d747b9bd4240f20e2e774949dae077e9f36b937137faa3e07a346f50594bee",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Herttoniemen kaduilla ammutaan ilotulitteita ihmisiä ja liiketiloja kohti – poliisi kiristää valvontaa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T16:42:06Z",
@@ -14396,7 +14379,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-01T20:11:00+02:00",
+      "updated": "2027-01-01T21:53:00+02:00",
       "urls": [
         {
           "sign": "41b92daf5f46c0a47da77ff424a2eb084eb78dac87c9bd0c027769a730c86e47",
@@ -14405,8 +14388,8 @@
           ]
         }
       ],
-      "title": "Yhdysvaltain tiedustelu julkisti muistion Kuuban drooniohjelmasta – Kuuba väittää tehtaan droonit puolustuskäyttöön",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvaltain hallinto suunnittelee Floridan tutkintaa, joka kohdistuu Kuubaa kannattaviin aktivisteihin ja DSA-järjestöön",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14708,6 +14691,23 @@
       "title": "Daniel Ståhl sai puhelun tukholmalaisesta sairaalasta – isä Janne menehtyi verenmyrkytykseen, Ståhl aikoo jatkaa uraansa vuoden 2028 olympialaisiin",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T19:46:20Z",
+      "urls": [
+        {
+          "sign": "3bc0e8d5b37dcaf63661820c6d9d50f34a7bd1907be51359a5cd0888db0563f8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Käräjäoikeus tuomitsi lääkärin sakkoihin kuumepotilaan kuolemaan johtaneesta lääkevirheestä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
       "outlet": "Iltalehti"
     }
   ]
