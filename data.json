@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T21:35:31Z",
+  "updated": "2027-01-01T21:49:13Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2609,23 +2609,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T14:18:54Z",
-      "urls": [
-        {
-          "sign": "f5cf80aaf0a54abb1ec60d7b1975c1d6fc9cf57b6f7aad0b78ba2205f8680a14",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäjän ulkoministeri Lavrov torppaa pysyvän tulitauon: Venäjä pelkää Ukrainan joukkojen vahvistamista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-29T16:36:00+02:00",
       "urls": [
         {
@@ -2908,7 +2891,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-01T09:02:05Z",
+      "updated": "2027-01-01T21:47:53Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -2917,8 +2900,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel hyökkäsivät Iraniin – Iltalehti seuraa Lähi-idän sotaa ja sen seurauksia",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Iltalehti seuraa Iranin sotaa ja Lähi-idän tilannetta hetki hetkeltä",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14704,6 +14687,23 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T21:49:13Z",
+      "urls": [
+        {
+          "sign": "ffb21ee92d9fa199d96c9ec98a18d35d1723cba5c0141ba6eb18cd47de8e3272",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "WSJ: Yhdysvallat keskittää sotakalustoa mahdollisia uusia iskuja Kuubaan varten",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
