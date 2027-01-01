@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T19:00:23Z",
+  "updated": "2027-01-01T19:15:37Z",
   "entries": [
     {
       "updated": "2027-01-01T14:37:25Z",
@@ -1931,23 +1931,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-29T11:02:00+02:00",
-      "urls": [
-        {
-          "sign": "6f8da6e3a4232e51bb0aed35117a344cb65086b22aff4c9dd2ef7dd2699c5f91",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-29T09:07:59Z",
       "urls": [
         {
@@ -2607,23 +2590,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T14:01:00Z",
-      "urls": [
-        {
-          "sign": "66525ec84fda6b895f34615bd416c2122d5ef10bf578d4eb336108a8b6a187c3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Big Brotherin asukkaat valmistautuvat viikkotehtävässä uudenvuodenjuhliin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T14:12:49Z",
@@ -14703,7 +14669,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2027-01-01T18:28:31Z",
+      "updated": "2027-01-01T19:15:37Z",
       "urls": [
         {
           "sign": "e1a4c76bf4c3dfaf88ceb735fd7b47ae23f7ad3f8089a3bad4044d4394883852",
@@ -14719,6 +14685,38 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T19:06:39Z",
+      "urls": [
+        {
+          "sign": "f6fce48a319607c08b1f84db7e424d293b94c633c004f2cd7c01a098da27f741",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Puolustusministeri Häkkänen: Stubbin ja Putinin puhelu tärkeä, Suomi selvittää ohjusasiaa itsenäisesti",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-01T21:00:00+02:00",
+      "urls": [
+        {
+          "sign": "25cfbb626a95e536ecc84316e7573133f332abd28d5ff4b6bcdd5ae3f4225039",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Espanjalaiset nuoret viettävät yhä vähemmän aikaa ulkona myöhään iltaisin, kertoo kansallinen tilastokeskus",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
