@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T16:24:07Z",
+  "updated": "2027-01-01T16:36:03Z",
   "entries": [
     {
       "updated": "2027-01-01T14:37:25Z",
@@ -2692,23 +2692,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T12:50:29Z",
-      "urls": [
-        {
-          "sign": "c67f4d016fb9f8fd2990a3405ccc5775cd75b77d53a122dd8d32a3e1f0baf9c1",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Karkkilassa mies huijasi kotihoidon työntekijäksi ja varasti vanhukselta pankkikortin sekä korut",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T12:46:12Z",
@@ -6122,23 +6105,6 @@
       "title": "Volvo EX60 sijoittui toiseksi Vuoden sähköautot -kilpailussa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-30T13:59:12Z",
-      "urls": [
-        {
-          "sign": "5c98c13e12ab25785ba81f0ad2e5b2983bff28920eeeea987672125b49c3c3b3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kaksi raitiovaunua kolaroi Itä-Pasilassa keskiviikkona – vakavia loukkaantumisia ei sattunut",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14723,6 +14689,38 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T16:30:53Z",
+      "urls": [
+        {
+          "sign": "02c0756b34f323066d7e74be70f6ccc5c1c33f95ad59b00ce99201bd5d0593e1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Liikenne- ja viestintäministeri Lulu Ranne julkaisi kuvaparin samasta mekosta 16 vuoden takaa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T16:36:03Z",
+      "urls": [
+        {
+          "sign": "1c26c60d3d8a828d345bf1051562a1e5f408a3e00a388b53dbc89400f1d25d75",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Detroit Red Wings asettaa John Gibsonin siirtolistalle heikon torjuntaprosentin vuoksi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
