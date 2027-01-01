@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T21:53:00+02:00",
+  "updated": "2027-01-01T20:11:09Z",
   "entries": [
     {
       "updated": "2027-01-01T19:51:55Z",
@@ -1822,36 +1822,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-29T07:13:34Z",
-      "urls": [
-        {
-          "sign": "c30614f1eb98fe62f198f70cece048e25b48d55ad93a9f878c91dcaeb79a26c8",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Valokuitumyyjä solmi 84-vuotiaan Sisko Kallioniemen kanssa kuuden vuoden sopimuksen – poika löysi tilausvahvistuksen äidin sähköpostista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T07:33:39Z",
-      "urls": [
-        {
-          "sign": "862e12641256c1474b24961bbf8baaeb46a3e743344a071005bf99c805a72522",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuopiolainen äiti jättää sairaalaan neulottuja sukkia kiitollisuudesta terveydenhuollon tuesta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-29T08:01:35Z",
@@ -6399,21 +6369,6 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-30T16:24:23Z",
-      "urls": [
-        {
-          "sign": "f94d697dee37595d481aee9b16bb39c43cb03921f42ba5ed3ae1e752979ae18b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Brittiläinen matkailuvaikuttaja: \"En ole koskaan nähnyt näin monia sipsejä\" Lapin ruokakaupassa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T16:19:08Z",
@@ -14705,6 +14660,55 @@
       ],
       "title": "Käräjäoikeus tuomitsi lääkärin sakkoihin kuumepotilaan kuolemaan johtaneesta lääkevirheestä",
       "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T20:07:55Z",
+      "urls": [
+        {
+          "sign": "0eba0e50b23d30a1b7e3b5cf6e730396dd33902e4ff7049f80ab702cba33481f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Saksan urheiluvaltiosihteeri: Yksitoista maata ei pelaa Venäjää vastaan MM-jääkiekossa",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-01T20:11:09Z",
+      "urls": [
+        {
+          "sign": "31d815163087ab9ae67fab05e053b13379c30128d16ec3338cbad8830abc3d0d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Pelastuslaitos sammutti kuorma-auton tulipalon Kuhmoisissa – valtatie 24:n liikenne ohjataan ohi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-01T20:06:45Z",
+      "urls": [
+        {
+          "sign": "2c4a450b843990e4af62401275296d88eb8b3b5475a4519b462c72e1666b6e71",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "ECMWF:n kuukausiennuste: Tammikuun sää pysyy lauhkeana, stratosfäärin äkkilämpeneminen voi muuttaa tilannetta",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
