@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T20:11:09Z",
+  "updated": "2027-01-01T20:29:58Z",
   "entries": [
     {
       "updated": "2027-01-01T19:51:55Z",
@@ -6414,21 +6414,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-30T16:35:08Z",
-      "urls": [
-        {
-          "sign": "a308449e7b7d256c2b45864554adbcfb14b3f12a958d3aad698fb7bd78d348de",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Motonet varoittaa tietoturvaloukkauksen vuotaneiden asiakastietojen käytöstä huijausviesteissä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T18:38:00+02:00",
@@ -14554,7 +14539,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2027-01-01T19:15:37Z",
+      "updated": "2027-01-01T20:26:08Z",
       "urls": [
         {
           "sign": "e1a4c76bf4c3dfaf88ceb735fd7b47ae23f7ad3f8089a3bad4044d4394883852",
@@ -14563,11 +14548,11 @@
           ]
         }
       ],
-      "title": null,
-      "clickbaitiness": null,
+      "title": "Yhdistelmäajoneuvon tulipalo sulki valtatie 24:n Kuhmoisissa – kuljettajat selvisivät vahingoitta",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/type=video"
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Iltalehti"
     },
@@ -14712,6 +14697,21 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T20:29:58Z",
+      "urls": [
+        {
+          "sign": "b27994a9413ef3e9b677076cc4e06ac1845483fb67db06f664fdb0151f367be3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Entinen Masterchef-tuomari Gregg Wallace editoi alastonvideoltaan vahingossa näkyviin jääneen kuvan vedenkeittimen heijastuksesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
