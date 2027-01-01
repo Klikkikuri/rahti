@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T15:13:51Z",
+  "updated": "2027-01-01T15:27:17Z",
   "entries": [
     {
       "updated": "2027-01-01T14:37:25Z",
@@ -1826,21 +1826,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-29T02:00:00+02:00",
-      "urls": [
-        {
-          "sign": "f1b07e3d88b97bace96c0354d31f143cc21fc107da1b0522ffe0ae89dd0df7e6",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lahti sai uuden 70 metrin mäen 1978 hiihdon MM-kilpailuihin",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-29T03:30:35Z",
       "urls": [
         {
@@ -2602,23 +2587,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T11:15:50Z",
-      "urls": [
-        {
-          "sign": "97351ea77be0e6dacce799e4ff883d2a26b0e1dd0bc919f60ccdc9ddce9a6e04",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Big Brotherin asukas Nooa paljasti haastattelussa salaisuutensa: varvasfobia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-29T09:39:21Z",
       "urls": [
         {
@@ -2649,21 +2617,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-29T11:16:17Z",
-      "urls": [
-        {
-          "sign": "be43e8fc9ce6589aef9bf99441c25f9cd4e5a82bff0e80715563cf3cdb0d16ac",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Cristiano Ronaldo lähestyy 1 000 maalin rajaa, pitää sitä uransa merkittävimpänä saavutuksena",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T11:42:47Z",
@@ -14714,6 +14667,58 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-01T15:27:17Z",
+      "urls": [
+        {
+          "sign": "98f4894100428e5c38920c468df26e3365fc722e317fba2e6ae976b39a88e7e6",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Meteorologi Pekka Pouta: Ensi viikolla sää kylmenee ja etelässäkin saattaa tulla lunta tai loskaa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-01T17:17:00+02:00",
+      "urls": [
+        {
+          "sign": "067709b66293bd0b1c9646f4dff82f37e511fbd2e82d969b20696ad4bf8c612b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-01T15:12:00Z",
+      "urls": [
+        {
+          "sign": "51ad1a2f96cfebb82188b88218a4d59813b5a2bbea1b2bc8b93e9e2ec0667349",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Marttojen asiantuntija kertoo, kuinka kauan perunasalaatti säilyy jääkaapissa",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
