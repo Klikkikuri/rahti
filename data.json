@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T18:23:31Z",
+  "updated": "2027-01-01T18:38:55Z",
   "entries": [
     {
       "updated": "2027-01-01T14:37:25Z",
@@ -6082,21 +6082,6 @@
       ],
       "title": "CNN: Trump sanoi ettei Yhdysvallat auta Taiwania Kiinan hyökätessä",
       "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-30T14:53:52Z",
-      "urls": [
-        {
-          "sign": "e2b3bf0f474690a00fc5daa8d98f41a1c1b3db104b192b6b0f51b99686422d58",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Poliisi: Kouvolan murhan yritykset olivat suunnitelmallisia ja törkeitä",
-      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14714,6 +14699,23 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-01T18:38:55Z",
+      "urls": [
+        {
+          "sign": "8a07b52676a6db614c54d06dff54314c9fac1219637c6ba59eb888dffec751b0",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Bank of American analyytikko ennustaa kiinalaisautojen myynnin kasvavan Euroopassa 30 prosenttia vuonna 2027",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
