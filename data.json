@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T10:59:22Z",
+  "updated": "2027-01-01T13:11:00+02:00",
   "entries": [
     {
       "updated": "2027-01-01T08:05:50Z",
@@ -1916,21 +1916,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-28T16:40:35Z",
-      "urls": [
-        {
-          "sign": "2b4327d77a71bf2a7585920455ed7ffd3a4e56ddbed31b206715ba459fb4162f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Meteorologi ennustaa lauhkean sään ja suotuisat olosuhteet uudenvuodenaattona",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-28T16:59:17Z",
       "urls": [
         {
@@ -1976,21 +1961,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T19:11:00+02:00",
-      "urls": [
-        {
-          "sign": "65ce535cae1e6455aeeac363fa11f6f0a16e4539e8452bd72be57229e2738897",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin poliisi aloittaa Pasilan poliisiasemalla tammikuusta alkaen kaikkien asiakkaiden turvatarkastukset",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-28T17:16:12Z",
@@ -14522,7 +14492,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2027-01-01T09:54:33Z",
+      "updated": "2027-01-01T11:05:03Z",
       "urls": [
         {
           "sign": "949d79baa34cab622360c7cd248a60b35d9c5246a83673c0144cfa350fd103e0",
@@ -14531,8 +14501,8 @@
           ]
         }
       ],
-      "title": "Ukrainan armeija: Venäjän aseleporikkomukset surmasivat kuusi siviiliä",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Venäjä ja Ukraina syyttävät toisiaan aseleporikkomuksista, aseleppo päättyy tänään",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14775,6 +14745,36 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-01T11:05:58Z",
+      "urls": [
+        {
+          "sign": "3f71c14bdf29b94b715e4714a604f384ea90b15017bf6bf4bf17256c49c7c6b9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Venäläinen ohjus lensi Suomen ilmatilaan jouluaattona – ukrainalaiset pitävät iskua provokaationa",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-01T13:11:00+02:00",
+      "urls": [
+        {
+          "sign": "ab6e4213c8860bf3b20bd93395c8e7163f442583993309d25c4f46826756cd7c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat kielsi kiinalaisautojen tuonnin vuoteen 2042 – Kiina lupasi vastatoimia",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
