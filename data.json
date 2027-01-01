@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T16:41:00+02:00",
+  "updated": "2027-01-01T14:53:55Z",
   "entries": [
     {
       "updated": "2027-01-01T14:37:25Z",
@@ -1873,21 +1873,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-29T03:03:11Z",
-      "urls": [
-        {
-          "sign": "46960c1ee625893dc30893931687f68afa8ab31977aa68f3d47a63d5f95b3b36",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Uutissuomalaisen gallup: Lähes puolet suomalaisista toivoisi SDP:n seuraavaan hallitukseen",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-29T03:30:35Z",
       "urls": [
         {
@@ -2617,21 +2602,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T11:07:38Z",
-      "urls": [
-        {
-          "sign": "87dbedc39455da71d98ea8bed97d1800c29a69a6180f8ad0104743152fe169ef",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kuuban ex-presidentti Raúl Castro kertoi perheelleen surmaavansa itsensä, jos Yhdysvallat yrittää ottaa hänet kiinni",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T13:15:00+02:00",
@@ -6157,21 +6127,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-30T12:15:24Z",
-      "urls": [
-        {
-          "sign": "229249fb048cda3dec9f1a24e71d925fc1f94d51807ac968f0641096bd2f847d",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pagani-hyperauton kuva Levillä levisi viraliksi, kun kuvaaja paljasti revontulien olevan tekoälyä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T14:00:00+02:00",
@@ -14710,6 +14665,53 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-01T14:44:35Z",
+      "urls": [
+        {
+          "sign": "a661b002244733b60d2e50fb4da093dc8492d18982da068b1907bdce61ce6eaa",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Intian viranomaiset vahvistavat Kashmirin lumivyöryssä kuolleiden määrän nousseen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-01T14:49:39Z",
+      "urls": [
+        {
+          "sign": "79eb871e5bc26fb415c2640091ab896914044c6e4423d5241950501183350083",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Aselain muutos selkeyttää antiikkiaseiden sääntelyä ja keventää asekauppiaiden velvollisuuksia",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T14:53:55Z",
+      "urls": [
+        {
+          "sign": "57ff478336fc88b96013624291deaecc51e7af97b9477a82e73fe9cc4a41ebe8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Silmätautien ylilääkäri Tero Kivelä kannattaa ilotulitteiden myynnin rajoittamista, kun vammojen määrä ei ole pienentynyt",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
