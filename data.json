@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T13:00:21Z",
+  "updated": "2027-01-01T13:07:38Z",
   "entries": [
     {
       "updated": "2027-01-01T08:05:50Z",
@@ -1871,21 +1871,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-28T18:30:25Z",
-      "urls": [
-        {
-          "sign": "542fa6e16aba20ae738ac9cf2cca6c38850900e9f16c03159f32e3a4a2cf5e87",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "SVT: Ruotsin poliisi vapautti yhden avunannosta epäillyn Tukholman kaksoismurhaan liittyen",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-28T21:00:00+02:00",
       "urls": [
         {
@@ -2734,24 +2719,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-29T10:12:58Z",
-      "urls": [
-        {
-          "sign": "e4d8d911afab8a99d64c42cb228760fe2c3b5910c1655fc5e7aec2cb5e67e99f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "ECMWF ennustaa lauhan sään jatkuvan tammikuun puoliväliin, jolloin polaaripyörkeen heikkeneminen voi tuoda Suomeen kylmää ilmaa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T10:14:16Z",
@@ -14740,6 +14707,39 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T13:01:03Z",
+      "urls": [
+        {
+          "sign": "84cc0cd8e0475360f238d048b6494128e237d1dcc4862b6a2ed5194b45a5b516",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kotkan, Kymin ja Karhulan pakkoliitos täyttää 50 vuotta – vanhat kuntarajat elävät vahvana",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-01T13:07:38Z",
+      "urls": [
+        {
+          "sign": "d9e28e37f14c39a76d4c03239586c792b217f463842f6b00dfaaa7ca014d0c54",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ulkopoliittisen instituutin vanhempi tutkija Iro Särkkä arvioi: Stubbin uudenvuodenpuhe keskittyi turvallisuuteen ja oli aiempaa vakavampi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true",
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
