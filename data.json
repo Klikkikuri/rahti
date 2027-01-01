@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T12:26:41Z",
+  "updated": "2027-01-01T12:34:16Z",
   "entries": [
     {
       "updated": "2027-01-01T08:05:50Z",
@@ -20,21 +20,6 @@
         "com.github.klikkikuri/type=video"
       ],
       "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-11T12:41:40Z",
-      "urls": [
-        {
-          "sign": "d396b300bd79661885705f6c319d2b3b2282c246bbeb20424e794ee49e34dd33",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Äänekosken Perussuomalaiset valitsi Jarmo Ahon puheenjohtajaksi",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [],
-      "outlet": "Äks"
     },
     {
       "updated": "2026-12-12T03:00:55Z",
@@ -1929,21 +1914,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-28T20:15:00+02:00",
-      "urls": [
-        {
-          "sign": "afca944902f828d70775cfcfaf96ef4f97f3713e1ff721a14b982f68b009b61f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lukija Ari Björkqvist: Lemmikkien päästäminen väestönsuojiin on ongelma eläinallergikoille ja koirapelosta kärsiville – kysyy, kumpi suojaan pääsee: koira-allergikko vai koira",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-28T18:30:25Z",
@@ -6354,23 +6324,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-30T11:12:44Z",
-      "urls": [
-        {
-          "sign": "c0cf02d6d38ae68c0db577ad05bda4d6e46460b8a2cdda3f27d02211b19000be",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kansallisteatteri ja Tampereen Työväen Teatteri tarjoavat Seela Sellan muistoksi ilmaisen *Hitler ja Blondi* -esityksen Virta-kanavalla",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
-    },
-    {
       "updated": "2026-12-30T13:15:00+02:00",
       "urls": [
         {
@@ -6384,21 +6337,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-30T11:10:43Z",
-      "urls": [
-        {
-          "sign": "6484e604a898ee3935e246d6b38229ffea803af22f4c44e5cd20861d24b70dee",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Lätkäpodin toimittajat analysoivat SM-liigan kuuden seuran irtautumisyritystä ja kumovat väitteet katsojaluvuista",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T11:14:24Z",
@@ -13540,7 +13478,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-01T12:04:53Z",
+      "updated": "2027-01-01T12:34:16Z",
       "urls": [
         {
           "sign": "b4a1e33a928c51b68eeb47265ba728769fa5092068b1b84a3734a407be9b9673",
@@ -14768,6 +14706,55 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T12:31:55Z",
+      "urls": [
+        {
+          "sign": "7e4d310978b56cec983fb54e38be02904889cca0cf54abc4e627694800a6090b",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T12:31:11Z",
+      "urls": [
+        {
+          "sign": "c023871bcda9ee6c8a3d9b2e6c9d50f3264c1ab2859455b5ffd09d4ffec941be",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Gerwyn Price kritisoi dartsin maailmanlistausjärjestelmää: \"Yksi turnaus voi määrittää kaiken\"",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-01T14:33:00+02:00",
+      "urls": [
+        {
+          "sign": "e54b38efc1443ed9d1a4c2bd74bfae7e9d44fd7be44ebadecb08f5676cc46783",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
