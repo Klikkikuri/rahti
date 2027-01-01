@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T21:49:13Z",
+  "updated": "2027-01-01T22:24:12Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -1824,21 +1824,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-29T08:01:35Z",
-      "urls": [
-        {
-          "sign": "b89c5c45b73638e46250215f79ec4e84805c2d87db5c13330ea48a95ee2cb620",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Tuomioistuimet ovat hylänneet Tampereen asukkaan 161 valituksen, ja viranomaiset valmistelevat rajoituksia",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-29T08:35:46Z",
       "urls": [
         {
@@ -2891,7 +2876,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-01T21:47:53Z",
+      "updated": "2027-01-01T22:21:02Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -2900,8 +2885,8 @@
           ]
         }
       ],
-      "title": "Iltalehti seuraa Iranin sotaa ja Lähi-idän tilannetta hetki hetkeltä",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Iltalehti seuraa Iranin sotaa: Teheranissa kuultiin räjähdysääniä, Hormuzinsalmen laivaliikenne niukkaa",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14704,6 +14689,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-01T22:24:12Z",
+      "urls": [
+        {
+          "sign": "dc27e23d76c9d25bb18106e64f16681673b25899bf56ba2ef594c2729c1760b1",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Kolumbian asevoimat iski huumekuljetuksiin La Guajirassa, kymmeniä kuoli",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
