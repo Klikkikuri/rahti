@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T06:29:25Z",
+  "updated": "2027-01-02T06:42:25Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2470,24 +2470,6 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2026-12-29T16:09:00Z",
-      "urls": [
-        {
-          "sign": "10331aff91131974cb795881471dec61a4af07f3cc6dbd228997f9cc7851e98b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Prosessiväkivalta voi jatkua eron jälkeen – entinen kumppani voi pitkittää oikeusprosesseja vuosia",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true",
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-29T16:01:50Z",
       "urls": [
         {
@@ -2516,21 +2498,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-29T16:11:48Z",
-      "urls": [
-        {
-          "sign": "8716167b83bffdc30d52ba33e926731256cab4f905df483e32b1f480c9b3aa83",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "YK:n pääsihteeri Guterres vaatii hätäkokouksessa sotilaallisten toimien välttämistä Kuubassa",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T16:06:21Z",
@@ -6504,21 +6471,6 @@
         }
       ],
       "title": "New York Post: Donald Trumpin uudenvuodenjuhlat Mar-a-Lagossa maksavat jäsenlipuista 1 450 dollaria ja vierailta jopa 9 000 dollaria",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-30T20:17:35Z",
-      "urls": [
-        {
-          "sign": "826975ed44ec3ebebe2ecbf512515f1668145105f2c9b313cd498efd9ad70e20",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suvi Minkkinen ja Tero Seppälä pronssille ampumahiihdon World Team Challenge -kilpailussa",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -13899,7 +13851,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T06:29:25Z",
+      "updated": "2027-01-02T06:42:25Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -13908,9 +13860,11 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran uhkaa kostotoimilla",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iranin presidentti lupaa \"murskaavaa\" vastausta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -14668,6 +14622,53 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T06:33:00Z",
+      "urls": [
+        {
+          "sign": "18056135b2188a608570d9c3d5d4ede009921d2a0a09fcb27f0f82ac2c8c441d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "New Yorkin 52 euron ruisleipä herätti kiinnostuksen ruista kohtaan – leipuri Eliisa Kuusela iloitsee ja uskoo vientimahdollisuuksiin",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T06:38:21Z",
+      "urls": [
+        {
+          "sign": "a6b55d2da1c890bbca50206a674aaff0e47c18319ebd3a340c6bcfcc522d757c",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat ja Israel aloittivat sotilasoperaation Iranissa – suomalaiset poliitikot ja asiantuntijat arvioivat turvallisuuspoliittiset seuraukset",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T06:33:42Z",
+      "urls": [
+        {
+          "sign": "e6923dd88f8704dc14a58c5fcf572c2d6d4f8d75a911eef00892bbd3b45ec2e5",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ilari Kangasniemi pelasi kaksi täyttä ottelua Leicester Cityn Ykkösliigassa ja sai paikallislehden mukaan kauden parhaan arvosanan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
