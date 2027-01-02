@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T05:45:27Z",
+  "updated": "2027-01-02T06:00:06Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2438,23 +2438,6 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T15:33:25Z",
-      "urls": [
-        {
-          "sign": "0df4038ce508a46de1a1af2d778f7fffe26c550fda3086a8aa66dad1e9c2148b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Donald Trump kutsuu Yhdysvaltain keskuspankkia vihollisekseen sen kieltäydyttyä laskemasta korkoja",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T15:30:39Z",
@@ -6539,21 +6522,6 @@
       ],
       "title": "Brasilialainen jalkapallomaalivahti Diógenes ja hänen poikansa kuolivat veneonnettomuudessa",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-30T19:29:45Z",
-      "urls": [
-        {
-          "sign": "24d15ce04bd691bbe59f79386a6048d6d0c49fc0120d9e70821420cbfa9ebe88",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pohjois-Korean johtaja Kim Jong-un tuomitsee Yhdysvaltain iskun Kuubaan, kertoo ottaneensa käyttöön ohjusjärjestelmiä",
-      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
     },
@@ -14057,7 +14025,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T05:30:51Z",
+      "updated": "2027-01-02T05:56:49Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -14066,8 +14034,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran pyytää YK:n hätäkokousta",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – USA pudotti suurimman perinteisen pomminsa",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14665,6 +14633,38 @@
       "labels": [
         "com.github.klikkikuri/ai-slop=true"
       ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T06:00:06Z",
+      "urls": [
+        {
+          "sign": "9d66a6bdfdba6994fbd1a9503270fdfaca6c47bc2f7e9408faca8ee21d99f2d3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T05:50:39Z",
+      "urls": [
+        {
+          "sign": "d6e1f0766352881a40ee08419e7e9d9643559673d02ab05aa6ff530991fdf562",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Boston Celtics voitti Utah Jazzin 121–107 – Lauri Markkanen teki kaikki 12 pistettään ensimmäisellä neljänneksellä",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     }
   ]
