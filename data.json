@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T10:26:31Z",
+  "updated": "2027-01-02T10:37:07Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -1807,21 +1807,6 @@
       "outlet": "Yle news"
     },
     {
-      "updated": "2026-12-29T11:04:52Z",
-      "urls": [
-        {
-          "sign": "fa8b94fbd8c98d75e6613a8e6a201da199ec8751b073b640301c9074226bd6ea",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Väylävirasto haastaa kahvilayhtiön oikeuteen – vaatii E-18:n levähdysalueiden tyhjien kahvilarakennusten purkua",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
-    },
-    {
       "updated": "2026-12-29T11:23:56Z",
       "urls": [
         {
@@ -2639,21 +2624,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T19:16:03Z",
-      "urls": [
-        {
-          "sign": "caae0404fd07c7d77af21a005aa76b9af1239732882c1b6feddad7d8898cbd8b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vatikaanissa koiranpentu Max on herättänyt mielenkiintoa – se ei ole paavin lemmikki",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T19:37:55Z",
@@ -13129,7 +13099,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T10:26:31Z",
+      "updated": "2027-01-02T10:30:11Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -13138,8 +13108,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran laajensi vastaiskujaan, ydinlaitos ja silta vaurioituneet",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Yhdysvallat ja Israel iskevät Iraniin – Iranin ydinlaitos ja sotilaskohdat vaurioituneet, Iran uhkaa vastaiskuilla",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14345,7 +14315,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2027-01-02T11:22:00+02:00",
+      "updated": "2027-01-02T12:37:00+02:00",
       "urls": [
         {
           "sign": "f793dc20a5f37cc543e3571a626c940ba2a766024c789104c7e815ac2f6f4a29",
@@ -14354,8 +14324,8 @@
           ]
         }
       ],
-      "title": "Analyytikot: Iranin sodan kärjistyminen nostaa öljyn hinnan yli 100 dollariin",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Öljyn hinta kohoaa Iranin sodan kärjistyessä, osakkeet painuvat markkinoilla",
+      "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14677,6 +14647,36 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-02T10:37:07Z",
+      "urls": [
+        {
+          "sign": "bd1934a9c16de4312f402f5fe0ab87a3bc46d9aeaf3468ee3dd7be7df75bf045",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Johanna Matintalo hiihti 15:nneksi Tour de Skin naisten 20 kilometrin perinteisen hiihdossa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T10:31:20Z",
+      "urls": [
+        {
+          "sign": "e50ce104192877a89553c3561bc331637b96cf04fdfc3ce3fa13953f59678a3d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Maailmanpolitiikan asiantuntijat arvioivat vuoden 2026 perintöä: Trumpin Iran-kampanja ja Euroopan poliittiset muutokset",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
