@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T09:14:00+02:00",
+  "updated": "2027-01-02T07:22:29Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -1822,21 +1822,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-29T11:02:52Z",
-      "urls": [
-        {
-          "sign": "ed05dd20644f52c3bec4b903a0b3ff59485e45a90a86f28fa3e950cdec40d34b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Oikeusalan ammattilaiset varoittavat tekoälyn käytöstä oikeudenkäynneissä ja suosittelevat avustajan hankkimista",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-29T11:04:52Z",
@@ -13776,7 +13761,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T06:55:02Z",
+      "updated": "2027-01-02T07:22:29Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -13785,8 +13770,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskevät Iraniin – Iran uhkaa kostavalla vastauksella ja konflikti laajenee",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran uhkaa murskaavalla vastauksella, Lähi-idän ilmatilat suljetaan",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14673,6 +14658,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T07:09:13Z",
+      "urls": [
+        {
+          "sign": "93312975a86a0e0e3db39dd9b68b74b947da5e4d4e2bfec8da7cbc86f939b823",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lupa- ja valvontavirasto puuttui lääkäriopiskelijoiden valvomattomaan työhön Kuopion ja Joensuun päivystyksissä",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
