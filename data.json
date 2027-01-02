@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T13:31:03Z",
+  "updated": "2027-01-02T16:15:00+02:00",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2517,36 +2517,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-30T01:16:00+02:00",
-      "urls": [
-        {
-          "sign": "0b845c49d7c9f7dd9d7f4b505297a0f4996d89d1e870b0689b706e31975c68bf",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "The Guardian: Helsinki, Tukholma ja Kööpenhamina ainoat eurooppalaiskaupungit, jotka täyttävät jo EU:n vuoden 2030 ilmanlaatuvaatimukset",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-30T01:49:00+02:00",
-      "urls": [
-        {
-          "sign": "e26706ad645e8cb7c742ea5c992a8afb448ab61a6006af3f1ecf1112a6023d51",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Venäläiset ostavat elektroniikkaa ennen vuoden vaihtumista, kun uusi vero nostaa tuotteiden hintoja",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-30T02:00:00+02:00",
       "urls": [
         {
@@ -2782,23 +2752,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-30T03:57:56Z",
-      "urls": [
-        {
-          "sign": "d4c8bbb76966004399d823e149614e100e8ccdb59105619582b94f9bfb607a4f",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ukraina ja Venäjä vaihtavat tänään ja huomenna noin 1 400 sotavankia",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-30T03:55:48Z",
       "urls": [
         {
@@ -2844,23 +2797,6 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-30T03:59:00Z",
-      "urls": [
-        {
-          "sign": "c63f9823757cafc2344cee92e388601dc886ee383c5beb73c7506a49c1438562",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Viranomaiset muistuttavat ilotulitteiden käytöstä uudenvuotena – pauke voi stressata eläimiä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-30T04:00:38Z",
@@ -12489,7 +12425,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-02T14:54:00+02:00",
+      "updated": "2027-01-02T16:15:00+02:00",
       "urls": [
         {
           "sign": "61564f326e336f7bc506567edc52723f9297273166f6f16f7632e9f34cde7791",
@@ -12504,7 +12440,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T13:27:23Z",
+      "updated": "2027-01-02T13:55:24Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -12513,8 +12449,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran vastaa ohjusiskuin, Lähi-idän tilanne kärjistyy",
-      "clickbaitiness": "Moderately Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran vastaa ohjusiskuin ja Lähi-idän tilanne kärjistyy",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14678,6 +14614,72 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T16:00:00+02:00",
+      "urls": [
+        {
+          "sign": "d401480be9921c0a61f8b38f92b7c8bf0b9641eb17d86f6f71dac21d204712ad",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-02T16:15:00+02:00",
+      "urls": [
+        {
+          "sign": "cca7389f26129b2477f00c6dada0c142a3c7578ee0d9cafd83b8996c82ed2d77",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Lukijan mielipide | Lastenlääkäri Miika Arvonen ehdottaa valtakunnallista haastetta lasten arjen rytmin ja hyvinvoinnin parantamiseksi",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-02T13:45:00Z",
+      "urls": [
+        {
+          "sign": "813908ce150cac5b8bfdb81a5fa709747247a8bb9057ee2d78028521c1438e23",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Käsityönopettajan vinkeillä opit virkkaamaan",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T13:58:01Z",
+      "urls": [
+        {
+          "sign": "a2c4b748a1d0e980a281ac0a659a2b1d68b552d954976c04907ed3474422ce37",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ulkoministeri Valtonen: Lähi-idän tilanne kärjistyy, diplomaattinen ratkaisu ainoa keino",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "MTV Uutiset – Sitemap"
     }
