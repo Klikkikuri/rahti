@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T17:15:00+02:00",
+  "updated": "2027-01-02T15:26:44Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2083,7 +2083,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-02T12:44:42Z",
+      "updated": "2027-01-02T15:26:44Z",
       "urls": [
         {
           "sign": "173f2c90be6b67ce7037147397a30f651606e7a9da6738a4ec13123c3f9fd93a",
@@ -2093,7 +2093,7 @@
         }
       ],
       "title": "Yhdysvallat ja Israel hyökkäsivät Iraniin – Iltalehti seuraa tilannetta",
-      "clickbaitiness": "Slightly Clickbaity",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -2815,23 +2815,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-30T05:12:50Z",
-      "urls": [
-        {
-          "sign": "8713259ac1839683cca03fe27395970819890078268d0fc2a9119963624113c5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Mikael Granlund pelasi NHL-uransa tuhannen ottelun – kolme muuta suomalaista keräsi kaksi pistettä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-30T07:00:00+02:00",
@@ -14419,7 +14402,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2027-01-02T14:49:43Z",
+      "updated": "2027-01-02T15:20:27Z",
       "urls": [
         {
           "sign": "eddffc52740e7fa137b3d72e63660aecdbf11a008108fe08a47837a868fd78c3",
@@ -14428,7 +14411,7 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskevät Irania – Trump kertoo iskujen tavoitteista, Iran aloittaa vastaiskut",
+      "title": "Yhdysvallat ja Israel iskevät Irania – Iran aloittaa vastaiskut Israelia ja Saudi-Arabiaa vastaan",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14694,6 +14677,23 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T15:25:34Z",
+      "urls": [
+        {
+          "sign": "fedc78964005152a6967a2f5c738fdc296eaa4aab185afbfba723668f97372b8",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ässät kunnioitti Roope Talajan uraa irtisanoutumisjuhlassa Porissa",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
