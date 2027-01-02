@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T13:08:05Z",
+  "updated": "2027-01-02T13:31:03Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -1839,21 +1839,6 @@
         "com.github.klikkikuri/processing-failure=headline-language"
       ],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-29T12:01:23Z",
-      "urls": [
-        {
-          "sign": "2d5b4a5a92bcc4003c427f8dbf893dcaadd4dea9673da620546d9a762e8420b5",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Työsuhde-etujen ansiosta kalastajat ostavat Epassilla ennätysmäärän kalastonhoitomaksuja",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-29T12:43:41Z",
@@ -6495,21 +6480,6 @@
         }
       ],
       "title": "Venäjän hiihtoliitto: Bolšunov voi palata maailmancupiin toukokuussa",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
-    },
-    {
-      "updated": "2026-12-31T17:00:02Z",
-      "urls": [
-        {
-          "sign": "d26e3ac66d6aff3dd33eeac36a5a3c9040ad9629d799a989c2477b2c8faf9419",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Suomalaiset julkisuuden henkilöt jakavat sosiaalisessa mediassa uudenvuoden juhla- ja vuoden 2026 yhteenvetokuvia",
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
@@ -13767,7 +13737,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2027-01-02T12:37:00+02:00",
+      "updated": "2027-01-02T15:16:00+02:00",
       "urls": [
         {
           "sign": "f793dc20a5f37cc543e3571a626c940ba2a766024c789104c7e815ac2f6f4a29",
@@ -13776,8 +13746,8 @@
           ]
         }
       ],
-      "title": "Öljyn hinta kohoaa Iranin sodan kärjistyessä, osakkeet painuvat markkinoilla",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Analyytikot: Iranin sodan kärjistyminen nostaa öljyn hintaa ja painaa osakkeita",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14441,7 +14411,7 @@
       "outlet": "Iltalehti"
     },
     {
-      "updated": "2027-01-02T12:29:58Z",
+      "updated": "2027-01-02T13:20:22Z",
       "urls": [
         {
           "sign": "eb3abc922019cd66fa8c69496a4c18b806110998f4921f77ee3e446832e946ec",
@@ -14450,9 +14420,11 @@
           ]
         }
       ],
-      "title": "Suomen Lähi-idän instituutin johtaja Juha Mäkelä arvioi Trumpin Iran-väitteet – tulokset vaihtelevat",
+      "title": "Lähi-idän instituutin johtaja Juha Mäkelä arvioi Trumpin Iran-väitteet: osa pitää paikkansa, osa jää todentamatta",
       "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
       "outlet": "Iltalehti"
     },
     {
@@ -14678,6 +14650,36 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-02T13:21:12Z",
+      "urls": [
+        {
+          "sign": "8c7b73f3aa4ea7470aba30f8c0169df7390ca29592b904e8ea834fb88f47bf54",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Poliisi tutkii yöhön 1.1. sijoittuvaa hyökkäystä Hämeenlinnassa ja etsii todistajia",
+      "clickbaitiness": "Not Clickbait at all",
+      "labels": [],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T13:31:03Z",
+      "urls": [
+        {
+          "sign": "5168dd59d0f21e8805fc2b771099b57084b57594f9deaee296167e5119b140ba",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ranualla bussi suistui tieltä – 57 matkustajaa ei loukkaantunut",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
