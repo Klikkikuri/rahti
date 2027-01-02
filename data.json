@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T00:00:10Z",
+  "updated": "2027-01-02T00:23:11Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -6573,21 +6573,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-30T18:14:34Z",
-      "urls": [
-        {
-          "sign": "623aa1e01e86cf37e0efbafcb32536e23ecf720aa0cdaabbb232f453fff08f96",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Medvedev uhkaa eurooppalaisten johtajien polttamisella uudenvuoden viestissään",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T18:23:54Z",
@@ -14708,6 +14693,23 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-02T00:23:11Z",
+      "urls": [
+        {
+          "sign": "f6b8b351c4ce948867e7a80f1b546767b354b3b630cc82b4287ad98d9c33179e",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "NHL:n pelaajayhdistys jätti valituksen Tampa Bay Lightningin toiminnasta Nikita Kutšerovin puolesta",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
