@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T07:12:00+02:00",
+  "updated": "2027-01-02T05:30:51Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -1807,21 +1807,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Äks"
-    },
-    {
-      "updated": "2026-12-29T10:14:16Z",
-      "urls": [
-        {
-          "sign": "d4b08527d1b9773903a3b423a001ae8cf6a80ada97c13c81a5ef53792963ab6c",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Vimpelin Veto vaihtaa päävalmentajaa: Jussi Immonen ottaa vastuun sarjajumbosta",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-29T10:35:42Z",
@@ -6494,23 +6479,6 @@
       "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-30T19:07:58Z",
-      "urls": [
-        {
-          "sign": "2202e7606221c77398e3a0120457b20bf43e6ba71f9644a2d515bcea0bf8f8eb",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Zeekriä supistaa huoltoverkostoaan Ruotsissa – asiakkaat joutuvat matkustamaan kauas huollossa",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T19:08:54Z",
@@ -14170,7 +14138,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T05:06:56Z",
+      "updated": "2027-01-02T05:30:51Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -14179,8 +14147,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Trump vahvistaa iskut ja Iran pyytää YK:n hätäkokousta",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran pyytää YK:n hätäkokousta",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14666,6 +14634,36 @@
       "labels": [
         "com.github.klikkikuri/paywalled=true"
       ],
+      "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T05:23:19Z",
+      "urls": [
+        {
+          "sign": "39ad9eef973b677f9dc1e8b7c3576bd7b2eb4067595112aa968d08db67314345",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat ja Israel jatkavat iskuja Iraniin – Iran vastaa ohjuksilla, demokraatit pyrkivät estämään sotatoimien jatkumisen",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-02T05:21:52Z",
+      "urls": [
+        {
+          "sign": "e23a8fffa5cd7fcf69fa342629ac558857f21118b2596b7f4f87b1af5ef58578",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Aleksander Barkov teki upean rankkari maalin NHL-ottelussa Nashvillea vastaan, Florida hävisi 3–4",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
       "outlet": "Iltalehti"
     }
   ]
