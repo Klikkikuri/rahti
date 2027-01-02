@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T08:29:14Z",
+  "updated": "2027-01-02T08:41:41Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2250,21 +2250,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T17:21:00+02:00",
-      "urls": [
-        {
-          "sign": "a1fe2804a5c83406104cd557cd5d560cbc70d7183ab68a72304569f64360a7dd",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Baswaren tietomurto on vaarantanut Kiinteistö-Tahkolan asukkaiden henkilötiedot",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2027-01-02T07:41:52Z",
       "urls": [
         {
@@ -2611,23 +2596,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T17:35:34Z",
-      "urls": [
-        {
-          "sign": "74b5ddc01074349de3a3d421543a8563e86f53f8e4dd765b55fcbcd063b2a8ea",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Pohjanmaan joet noussevat kevättulvan tasolle runsaiden sateiden ja lumien sulamisen vuoksi",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
       "updated": "2026-12-29T19:32:00+02:00",
       "urls": [
         {
@@ -2641,23 +2609,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-29T17:58:19Z",
-      "urls": [
-        {
-          "sign": "68beae1badef00600bdbf9b4ccc691cb455da2d4f385e1882a069f4fd432e2a3",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilmasotaopin pääopettaja: Venäjän ohjuksen tekninen vika uskottava selitys",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T20:00:00+02:00",
@@ -13526,7 +13477,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-02T10:12:00+02:00",
+      "updated": "2027-01-02T10:34:00+02:00",
       "urls": [
         {
           "sign": "61564f326e336f7bc506567edc52723f9297273166f6f16f7632e9f34cde7791",
@@ -13535,7 +13486,7 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Trump käytti MOAB-pomminia, Iran aloitti vastaiskun",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin, Trump käytti MOAB-pomminia, Iran aloitti vastaiskun",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14672,6 +14623,55 @@
       ],
       "title": "Yhdysvallat ja Israel iskevät Iraniin uudelleen – Iran varoittaa rajat ylittävistä vastaiskuista",
       "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T08:41:41Z",
+      "urls": [
+        {
+          "sign": "278d3973f8fbef94b2018ee56f4835faefae75fe5da9bd2d1c4bfdbcc98d8acc",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – lähi-idän asiantuntija Toni Alaranta arvioi iskujen kestoa ja poliittista aikataulua",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T10:30:00+02:00",
+      "urls": [
+        {
+          "sign": "ac278edfe57177567734c0ca003aaf53c42caa9869facb7ee14c8644864324e3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-02T08:33:49Z",
+      "urls": [
+        {
+          "sign": "ae8a9eefd00b3c915628d490976d58f2064642191a97ca6720f6d1d08648644d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "NHL:n pelaajayhdistys valittaa Tampa Bayn päätöksestä asettaa Nikita Kutsherov palkattomalle pelikieltoon",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     }
