@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T08:00:03Z",
+  "updated": "2027-01-02T10:15:00+02:00",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2220,21 +2220,6 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2026-12-29T16:58:00+02:00",
-      "urls": [
-        {
-          "sign": "58f2d82e5cc7f5456b6e3c0ba9b104af99180bc6308b8a2b710d1d2bb8978bde",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvallat kiristää painetta Kuubaa kohtaan, mutta asiantuntijoiden mukaan vanhat keinot eivät onnistu",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
-    },
-    {
       "updated": "2026-12-29T13:00:17Z",
       "urls": [
         {
@@ -2591,23 +2576,6 @@
       "title": "Ilves voitti Spengler Cupin puolivälierän Davosista ja eteni välieriin",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
-    },
-    {
-      "updated": "2026-12-29T16:59:15Z",
-      "urls": [
-        {
-          "sign": "1e6f17d3fe1e1e86c7794553ca96b58b34960c7d9563a8b9fcfc11aaa2cd3773",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Yhdysvaltain YK-suurlähettiläs puolusti YK:n hätäkokouksessa Yhdysvaltain iskua Kuubaan",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
       "outlet": "MTV Uutiset – Sitemap"
     },
     {
@@ -13573,7 +13541,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-02T09:54:00+02:00",
+      "updated": "2027-01-02T10:12:00+02:00",
       "urls": [
         {
           "sign": "61564f326e336f7bc506567edc52723f9297273166f6f16f7632e9f34cde7791",
@@ -13582,13 +13550,13 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Yhdysvallat käytti MOAB-pomminia, Iran aloitti vastaiskun",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Trump käytti MOAB-pomminia, Iran aloitti vastaiskun",
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T07:52:35Z",
+      "updated": "2027-01-02T08:10:10Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -13597,8 +13565,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran laajensi vastaiskujaan, Lähi-idän ilmatilat suljettiin ja ydinlaitos vaurioitui",
-      "clickbaitiness": "Slightly Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran laajensi vastaiskujaan, ydinlaitos vaurioitui, maat sulkivat ilmatilansa",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14674,6 +14642,38 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T08:00:00Z",
+      "urls": [
+        {
+          "sign": "e63ef84b4ca81ea41f5d9e6cf7257cecf33431bf92073da0ebe8cf58b0ca250d",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Seitsemän Big Brother -asukasta joutuu ensimmäiseen häätöäänestykseen",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T10:15:00+02:00",
+      "urls": [
+        {
+          "sign": "93f14fd34dba264fdee8cd1269a9ca8bf00fc73b6f28d06064fc67791445448f",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Terveyskeskuslääkäri: Pitkäaikainen hoitosuhde on terveydenhuollon kivijalka, päättäjien on turvattava hoidon jatkuvuus",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/ai-slop=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
