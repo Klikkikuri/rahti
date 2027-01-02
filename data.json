@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T10:15:00+02:00",
+  "updated": "2027-01-02T08:29:14Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2562,21 +2562,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T17:16:48Z",
-      "urls": [
-        {
-          "sign": "d57526de0f0e9bcd26fd54b2f679792c0f78acf552166423436b1b93c3577885",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Ilves voitti Spengler Cupin puolivälierän Davosista ja eteni välieriin",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [],
-      "outlet": "MTV Uutiset – Sitemap"
     },
     {
       "updated": "2026-12-29T17:21:34Z",
@@ -13556,7 +13541,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T08:10:10Z",
+      "updated": "2027-01-02T08:29:14Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -13565,8 +13550,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran laajensi vastaiskujaan, ydinlaitos vaurioitui, maat sulkivat ilmatilansa",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran laajensi vastaiskujaan naapurimaihin",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
       ],
@@ -14674,6 +14659,21 @@
         "com.github.klikkikuri/ai-slop=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-02T08:22:38Z",
+      "urls": [
+        {
+          "sign": "a725b9435b2abcea2c58f289d3e66def20c0dc85425bc42768c9472de811d577",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat ja Israel iskevät Iraniin uudelleen – Iran varoittaa rajat ylittävistä vastaiskuista",
+      "clickbaitiness": "Very Clickbaity",
+      "labels": [],
+      "outlet": "MTV Uutiset – Sitemap"
     }
   ]
 }
