@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T09:00:21Z",
+  "updated": "2027-01-02T11:13:00+02:00",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -2357,21 +2357,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle Uutiset"
-    },
-    {
-      "updated": "2026-12-29T18:00:00+02:00",
-      "urls": [
-        {
-          "sign": "3a25d31694ebe3af24ff1e9f8827e9405f720d3b1d10cb5a72d17e6f70c59491",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Putin myönsi Venäjän ohjuksen osuneen Suomeen ja pahoitteli tapahtunutta, mutta Helsingin Sanomat varoittaa jatkuvista riskeistä",
-      "clickbaitiness": "Slightly Clickbaity",
-      "labels": [],
-      "outlet": "Helsingin Sanomat"
     },
     {
       "updated": "2026-12-29T16:06:21Z",
@@ -13364,7 +13349,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-02T10:58:00+02:00",
+      "updated": "2027-01-02T11:13:00+02:00",
       "urls": [
         {
           "sign": "61564f326e336f7bc506567edc52723f9297273166f6f16f7632e9f34cde7791",
@@ -13373,13 +13358,13 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin, Trump käytti MOAB-pommia",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin, Iran vastasi iskulla Yhdysvaltain suurlähetystöihin",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T08:29:14Z",
+      "updated": "2027-01-02T09:09:26Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -13388,7 +13373,7 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran laajensi vastaiskujaan naapurimaihin",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin, Iran laajensi vastaiskujaan Lähi-itään – iskut kohdistuivat Iranin johtajaan",
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [
         "com.github.klikkikuri/has-video=true"
@@ -14670,6 +14655,23 @@
       "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T11:00:00+02:00",
+      "urls": [
+        {
+          "sign": "991488dde4e9f87dedcdebf5ca2440c171328f0bbeecf21c8980a85eeff47913",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": null,
+      "clickbaitiness": null,
+      "labels": [
+        "com.github.klikkikuri/paywalled=true"
+      ],
+      "outlet": "Helsingin Sanomat"
     }
   ]
 }
