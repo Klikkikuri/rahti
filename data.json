@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T04:00:27Z",
+  "updated": "2027-01-02T06:14:00+02:00",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -1807,23 +1807,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-29T09:35:09Z",
-      "urls": [
-        {
-          "sign": "87e14e59df32bca64c17348df57fbf026d76a7399f6190394990ea083d6d2985",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Syyttäjä nostaa syytteet Hotelli Leikarin entisiä yrittäjiä vastaan talousrikoksista",
-      "clickbaitiness": "Not Clickbait at all",
-      "labels": [
-        "com.github.klikkikuri/ai-slop=true"
-      ],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-29T09:34:28Z",
@@ -14324,7 +14307,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-02T05:54:00+02:00",
+      "updated": "2027-01-02T06:14:00+02:00",
       "urls": [
         {
           "sign": "61564f326e336f7bc506567edc52723f9297273166f6f16f7632e9f34cde7791",
@@ -14333,13 +14316,13 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin, Trump käytti GBU-43-pommia, Iran aloitti vastaiskun",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin, Trump käytti GBU-43-pommia ja Iran aloitti vastaiskun",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-01T23:39:47Z",
+      "updated": "2027-01-02T04:09:22Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -14348,8 +14331,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel ovat suorittaneet yhteisiä iskuja Iraniin",
-      "clickbaitiness": "Not Clickbait at all",
+      "title": "Yhdysvallat ja Israel iskivät Iranin sotilaskohteisiin ja ydinlaitoksiin – Trumpin mukaan kohteena Iranin johtaja",
+      "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14678,6 +14661,21 @@
         "com.github.klikkikuri/has-video=true"
       ],
       "outlet": "Iltalehti"
+    },
+    {
+      "updated": "2027-01-02T04:05:25Z",
+      "urls": [
+        {
+          "sign": "f722217639fef6cc36d69a25acbc5200f51426c4db0da9b0eaeccea8fb188cb7",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat pudotti massiivisen ilma-pommin iranilaiselle saarelle – ensimmäinen käyttö kymmeneen vuoteen",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
     }
   ]
 }
