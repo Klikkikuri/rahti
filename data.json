@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-01T23:39:47Z",
+  "updated": "2027-01-02T00:00:10Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -6842,23 +6842,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-30T18:09:31Z",
-      "urls": [
-        {
-          "sign": "a92730124bf6c9ce4d7418634f3edce3ec58dbf7fe3237445491ce111c24026b",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": null,
-      "clickbaitiness": null,
-      "labels": [
-        "com.github.klikkikuri/paywalled=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T18:35:35Z",
@@ -14674,7 +14657,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-02T01:04:00+02:00",
+      "updated": "2027-01-02T01:44:00+02:00",
       "urls": [
         {
           "sign": "61564f326e336f7bc506567edc52723f9297273166f6f16f7632e9f34cde7791",
@@ -14683,7 +14666,7 @@
           ]
         }
       ],
-      "title": "Yhdysvallat, Israel iskivät useisiin kohteisiin Iranissa – räjähdyksiä kuultu Mashhadissa ja Teheranissa",
+      "title": "Yhdysvallat, Israel iskivät Iraniin – Trump varoitti Irania vastaiskuista",
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
@@ -14702,6 +14685,21 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
+    },
+    {
+      "updated": "2027-01-02T00:00:10Z",
+      "urls": [
+        {
+          "sign": "14c210e4a81af571a6a545c306f93e561199cb941fa91bd8d73ce57de9791fa9",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Iltalehden horoskooppi tarjoaa viikkoneuvoja kaikille eläinradan merkeille",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
