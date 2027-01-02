@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T05:23:00+02:00",
+  "updated": "2027-01-02T03:42:16Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -6526,23 +6526,6 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-30T18:23:54Z",
-      "urls": [
-        {
-          "sign": "e5c50d290f94aa97707f8155343b3bba5346818693571bd128ab313377401a13",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Kiekko-Vantaa kunnioitti jääkiekko-ottelussa kuollutta osaomistajaansa Antti Niemeä",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T18:09:35Z",
@@ -14437,7 +14420,7 @@
       "outlet": "Yle Uutiset"
     },
     {
-      "updated": "2027-01-02T05:23:00+02:00",
+      "updated": "2027-01-02T05:40:00+02:00",
       "urls": [
         {
           "sign": "61564f326e336f7bc506567edc52723f9297273166f6f16f7632e9f34cde7791",
@@ -14446,8 +14429,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iraniin, Iran aloitti vastaiskun",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin, Iran aloitti vastaiskun, Trump käytti valtavaa pommi-iskua",
+      "clickbaitiness": "Moderately Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
     },
@@ -14693,6 +14676,23 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-02T03:42:16Z",
+      "urls": [
+        {
+          "sign": "c6a7853b3dc2ca560ad60cbfb141c6454e9b565d4f54eb63ff3ca44052640605",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvallat ja Israel iskivät Iranin sotilas- ja ydinlaitoksiin – Iran aloitti vastaiskut",
+      "clickbaitiness": "Moderately Clickbaity",
+      "labels": [
+        "com.github.klikkikuri/has-video=true"
+      ],
+      "outlet": "Iltalehti"
     }
   ]
 }
