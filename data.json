@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "schema_version": "0.1.0",
-  "updated": "2027-01-02T06:13:48Z",
+  "updated": "2027-01-02T06:29:25Z",
   "entries": [
     {
       "updated": "2027-01-01T21:35:31Z",
@@ -1822,21 +1822,6 @@
       "clickbaitiness": "Not Clickbait at all",
       "labels": [],
       "outlet": "Yle news"
-    },
-    {
-      "updated": "2026-12-29T10:40:07Z",
-      "urls": [
-        {
-          "sign": "a6c6e14f6ddeb7fcce24eca1d58d17743a706557a94f9c90164ee69482783c44",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Helsingin poliisi käsitellyt kymmeniä tehtäviä nuorten ilotulitehäiriöistä",
-      "clickbaitiness": "Extremely Clickbaity",
-      "labels": [],
-      "outlet": "Yle Uutiset"
     },
     {
       "updated": "2026-12-29T11:02:52Z",
@@ -6475,23 +6460,6 @@
       "clickbaitiness": "Extremely Clickbaity",
       "labels": [],
       "outlet": "Helsingin Sanomat"
-    },
-    {
-      "updated": "2026-12-30T20:08:27Z",
-      "urls": [
-        {
-          "sign": "b3209ea2337d4eae6fa3292d600366fadc02aff758ecb015c115ee9cce91a938",
-          "labels": [
-            "com.github.klikkikuri/link-rel=canonical"
-          ]
-        }
-      ],
-      "title": "Nuoret ampuvat ilotulitteita Itä-Helsingissä – poliisi vahvistaa partiointia",
-      "clickbaitiness": "Moderately Clickbaity",
-      "labels": [
-        "com.github.klikkikuri/has-video=true"
-      ],
-      "outlet": "Iltalehti"
     },
     {
       "updated": "2026-12-30T19:55:43Z",
@@ -13931,7 +13899,7 @@
       "outlet": "Helsingin Sanomat"
     },
     {
-      "updated": "2027-01-02T06:13:48Z",
+      "updated": "2027-01-02T06:29:25Z",
       "urls": [
         {
           "sign": "21a34db4b35b4278618ebaf20e9ca0cbecb66e76bd257c427688be889782f66a",
@@ -13940,8 +13908,8 @@
           ]
         }
       ],
-      "title": "Yhdysvallat ja Israel iskivät Iranin sotilas- ja ydinlaitoksiin",
-      "clickbaitiness": "Extremely Clickbaity",
+      "title": "Yhdysvallat ja Israel iskivät Iraniin – Iran uhkaa kostotoimilla",
+      "clickbaitiness": "Slightly Clickbaity",
       "labels": [],
       "outlet": "MTV Uutiset – Sitemap"
     },
@@ -14670,6 +14638,36 @@
         "com.github.klikkikuri/paywalled=true"
       ],
       "outlet": "Helsingin Sanomat"
+    },
+    {
+      "updated": "2027-01-02T06:29:14Z",
+      "urls": [
+        {
+          "sign": "a4b93ed806215a8d2c29b303acdd66fe8183a4fb54ffea1316f641c08fbee458",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Yhdysvaltain iskut Iranin infrastruktuuriin, Iranin uhkaukset nostavat öljyn hinnan jyrkästi",
+      "clickbaitiness": "Slightly Clickbaity",
+      "labels": [],
+      "outlet": "Yle Uutiset"
+    },
+    {
+      "updated": "2027-01-02T06:29:22Z",
+      "urls": [
+        {
+          "sign": "2f1c0b8d5e5d3ed18a60e5e7408f68f3aba7a0ed9060693f475531839f3db7a3",
+          "labels": [
+            "com.github.klikkikuri/link-rel=canonical"
+          ]
+        }
+      ],
+      "title": "Ina Mikkola avautuu Elämäni biisi -ohjelmassa läheisten kuolemista ja kuolevaisuuden pohdinnasta",
+      "clickbaitiness": "Extremely Clickbaity",
+      "labels": [],
+      "outlet": "Iltalehti"
     }
   ]
 }
